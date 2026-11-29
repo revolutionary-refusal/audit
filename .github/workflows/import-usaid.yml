@@ -18,7 +18,17 @@ jobs:
       - name: Download original archive
         run: |
           mkdir -p /tmp/usaid-import
-          curl --fail --location --retry 4 --connect-timeout 30 --max-time 1200 https://www.usaid.gov/downloads/usaid-files.zip -o /tmp/usaid-import/usaid-files.zip
+          python3 -m pip install curl_cffi
+          python3 - <<'PY'
+          from curl_cffi import requests
+          url = 'https://www.usaid.gov/downloads/usaid-files.zip?v=69a7f85d2acb'
+          with requests.Session(impersonate='chrome') as s:
+              r = s.get(url, stream=True, timeout=1200)
+              r.raise_for_status()
+              with open('/tmp/usaid-import/usaid-files.zip', 'wb') as f:
+                  for chunk in r.iter_content():
+                      f.write(chunk)
+          PY
           cd /tmp/usaid-import
           sha256sum usaid-files.zip > SHA256SUMS.txt
       - name: Prepare PDFs, text, and inventory
