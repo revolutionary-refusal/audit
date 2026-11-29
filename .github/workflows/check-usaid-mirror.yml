@@ -45,7 +45,7 @@ jobs:
                   except Exception:
                       time.sleep(attempt + 1)
               with lock:
-                  gdown.download(url=row['drive'], output=str(path), quiet=True, fuzzy=True)
+                  gdown.download(id=row['drive'].split('/d/')[1].split('/')[0], output=str(path), quiet=True)
               verify(path, row)
               print('Verified Drive document ' + row['name'], flush=True)
           with ThreadPoolExecutor(max_workers=8) as pool:
