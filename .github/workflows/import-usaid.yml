@@ -30,10 +30,10 @@ jobs:
           def get_part(start):
               end = min(start + block, total) - 1
               path = Path(f'/tmp/usaid-import/part-{start:012d}')
-              for attempt in range(4):
+              for attempt in range(12):
                   try:
                       with requests.Session(impersonate='chrome') as s:
-                          r = s.get(url, headers={'Range': f'bytes={start}-{end}'}, timeout=180)
+                          r = s.get(url + f'&segment={start}&retry={attempt}', headers={'Range': f'bytes={start}-{end}'}, timeout=180)
                           r.raise_for_status()
                           assert r.status_code == 206, 'Server must honor byte ranges'
                           assert r.headers.get('content-range', '').startswith(f'bytes {start}-{end}/'), 'Incorrect byte range'
@@ -42,10 +42,10 @@ jobs:
                           print(f'Downloaded {start}-{end}', flush=True)
                           return path
                   except Exception:
-                      if attempt == 3:
+                      if attempt == 11:
                           raise
-                      time.sleep(2 ** attempt)
-          with ThreadPoolExecutor(max_workers=16) as pool:
+                      time.sleep(min(30, 3 * (attempt + 1)))
+          with ThreadPoolExecutor(max_workers=8) as pool:
               paths = list(pool.map(get_part, range(0, total, block)))
           with open('/tmp/usaid-import/usaid-files.zip', 'wb') as f:
               for path in paths:
