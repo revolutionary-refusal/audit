@@ -8,7 +8,14 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 2
+    timeout-minutes: 3
     steps:
-      - name: List public archive mirror
-        run: timeout 60 rsync --list-only rsync://172.239.129.211/_archive_/usaid/
+      - name: Inspect public video mirror
+        run: |
+          python3 -m pip install gdown
+          python3 - <<'PY'
+          import gdown
+          files = gdown.download_folder('https://drive.google.com/drive/folders/1GPFMjG_-xTFUnR8DUlcv5VVm-Sl69L7J', skip_download=True, quiet=True)
+          for f in files:
+              print(f)
+          PY
