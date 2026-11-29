@@ -8,7 +8,7 @@ permissions:
   contents: write
 concurrency:
   group: import-usaid
-  cancel-in-progress: false
+  cancel-in-progress: true
 jobs:
   import:
     runs-on: ubuntu-latest
@@ -21,13 +21,36 @@ jobs:
           python3 -m pip install curl_cffi
           python3 - <<'PY'
           from curl_cffi import requests
+          from concurrent.futures import ThreadPoolExecutor
+          from pathlib import Path
+          import time
           url = 'https://www.usaid.gov/downloads/usaid-files.zip?v=69a7f85d2acb'
-          with requests.Session(impersonate='chrome') as s:
-              r = s.get(url, stream=True, timeout=1200)
-              r.raise_for_status()
-              with open('/tmp/usaid-import/usaid-files.zip', 'wb') as f:
-                  for chunk in r.iter_content():
-                      f.write(chunk)
+          total = 1131015159
+          block = 8 * 1024 * 1024
+          def get_part(start):
+              end = min(start + block, total) - 1
+              path = Path(f'/tmp/usaid-import/part-{start:012d}')
+              for attempt in range(4):
+                  try:
+                      with requests.Session(impersonate='chrome') as s:
+                          r = s.get(url, headers={'Range': f'bytes={start}-{end}'}, timeout=180)
+                          r.raise_for_status()
+                          assert r.status_code == 206, 'Server must honor byte ranges'
+                          assert r.headers.get('content-range', '').startswith(f'bytes {start}-{end}/'), 'Incorrect byte range'
+                          assert len(r.content) == end-start+1, 'Incomplete segment'
+                          path.write_bytes(r.content)
+                          print(f'Downloaded {start}-{end}', flush=True)
+                          return path
+                  except Exception:
+                      if attempt == 3:
+                          raise
+                      time.sleep(2 ** attempt)
+          with ThreadPoolExecutor(max_workers=16) as pool:
+              paths = list(pool.map(get_part, range(0, total, block)))
+          with open('/tmp/usaid-import/usaid-files.zip', 'wb') as f:
+              for path in paths:
+                  f.write(path.read_bytes())
+                  path.unlink()
           PY
           cd /tmp/usaid-import
           sha256sum usaid-files.zip > SHA256SUMS.txt
@@ -47,7 +70,7 @@ jobs:
                       continue
                   row = {'archive_path': info.filename, 'bytes': info.file_size, 'crc32': f'{info.CRC:08x}'}
                   suffix = pathlib.PurePosixPath(info.filename).suffix.lower()
-                  if suffix in ('.pdf', '.txt', '.csv', '.json', '.md') and info.file_size < 90 * 1024 * 1024:
+                  if suffix in ('.pdf', '.txt', '.csv', '.json', '.md', '.xlsx') and info.file_size < 90 * 1024 * 1024:
                       data = z.read(info)
                       row['sha256'] = hashlib.sha256(data).hexdigest()
                       out = root / 'documents' / (f'{n:04d}' + suffix)
