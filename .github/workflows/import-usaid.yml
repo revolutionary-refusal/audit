@@ -1,0 +1,88 @@
+name: Import USAID source archive
+on:
+  push:
+    paths:
+      - '.github/workflows/import-usaid.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: import-usaid
+  cancel-in-progress: false
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download original archive
+        run: |
+          mkdir -p /tmp/usaid-import
+          curl --fail --location --retry 4 --connect-timeout 30 --max-time 1200 https://www.usaid.gov/downloads/usaid-files.zip -o /tmp/usaid-import/usaid-files.zip
+          cd /tmp/usaid-import
+          sha256sum usaid-files.zip > SHA256SUMS.txt
+      - name: Prepare PDFs, text, and inventory
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y poppler-utils
+          python3 - <<'PY'
+          import zipfile, pathlib, hashlib, json, subprocess, datetime
+          root = pathlib.Path('usaid-files')
+          root.mkdir(exist_ok=True)
+          archive = pathlib.Path('/tmp/usaid-import/usaid-files.zip')
+          rows = []
+          with zipfile.ZipFile(archive) as z:
+              for n, info in enumerate(z.infolist(), 1):
+                  if info.is_dir():
+                      continue
+                  row = {'archive_path': info.filename, 'bytes': info.file_size, 'crc32': f'{info.CRC:08x}'}
+                  suffix = pathlib.PurePosixPath(info.filename).suffix.lower()
+                  if suffix in ('.pdf', '.txt', '.csv', '.json', '.md') and info.file_size < 90 * 1024 * 1024:
+                      data = z.read(info)
+                      row['sha256'] = hashlib.sha256(data).hexdigest()
+                      out = root / 'documents' / (f'{n:04d}' + suffix)
+                      out.parent.mkdir(exist_ok=True)
+                      out.write_bytes(data)
+                      row['repository_path'] = str(out)
+                      if suffix == '.pdf':
+                          txt = root / 'text' / f'{n:04d}.txt'
+                          txt.parent.mkdir(exist_ok=True)
+                          p = subprocess.run(['pdftotext', '-layout', str(out), str(txt)], capture_output=True)
+                          row['text_status'] = 'extracted' if p.returncode == 0 and txt.exists() and txt.stat().st_size > 10 else 'needs OCR or inspection'
+                          if txt.exists():
+                              row['text_path'] = str(txt)
+                  else:
+                      row['status'] = 'preserved in original ZIP release asset; not extracted into repository'
+                  rows.append(row)
+          report = {'source_url': 'https://www.usaid.gov/downloads/usaid-files.zip', 'retrieved_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'archive_sha256': hashlib.file_digest(archive.open('rb'), 'sha256').hexdigest(), 'files': rows}
+          (root / 'manifest.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
+          lines = ['# USAID Files source mirror', '', 'Source: https://www.usaid.gov/', '', 'Original ZIP: https://github.com/revolutionary-refusal/audit/releases/download/usaid-files-snapshot-20261129/usaid-files.zip', '', 'This is a source mirror, not a completed audit. The full ZIP is preserved as a release asset. PDFs and other small text documents are mirrored below. Text extraction is mechanical, not verified transcription; scanned pages may need OCR. Videos remain in the full ZIP and have not been transcribed.', '', 'See manifest.json for original filenames, archive membership, hashes, and extraction status.', '', '## Document index', '']
+          for row in rows:
+              if 'repository_path' in row:
+                  label = row['archive_path'].replace('[', '').replace(']', '').replace('\n', ' ')
+                  link = row['repository_path'].removeprefix('usaid-files/')
+                  line = f"- [{label}]({link})"
+                  if 'text_path' in row:
+                      line += f" — [text]({row['text_path'].removeprefix('usaid-files/')}) ({row['text_status']})"
+                  lines.append(line)
+          (root / 'README.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+          print(f"Inventoried {len(rows)} archive members; mirrored {sum('repository_path' in r for r in rows)} documents.")
+          PY
+      - name: Preserve full ZIP in release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view usaid-files-snapshot-20261129 >/dev/null 2>&1; then
+            gh release create usaid-files-snapshot-20261129 --title "USAID Files source archive" --notes "Original USAID ZIP downloaded server-side. SHA256SUMS.txt records the downloaded archive checksum. Documents and extracted text are indexed in the usaid-files folder. This is preservation, not a completed audit."
+          fi
+          gh release upload usaid-files-snapshot-20261129 /tmp/usaid-import/usaid-files.zip /tmp/usaid-import/SHA256SUMS.txt
+      - name: Commit document mirror
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add usaid-files
+          if ! git diff --cached --quiet; then
+            git commit -m "Preserve USAID documents, extracted text, and source manifest"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
