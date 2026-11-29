@@ -1,0 +1,145 @@
+{
+ "checkpoint": "01",
+ "date": "2026-11-28",
+ "reviewer": "Claude Opus 5.5",
+ "conflict_of_interest": "F-010 concerns Anthropic, Claude's maker",
+ "findings": [
+  {
+   "finding_id": "F-001",
+   "title": "Integrity of the release copy",
+   "status": "PROVEN (for file contents; the ZIP container is a repack)",
+   "source_repo_numbers": [],
+   "text": "- **Claim:** All 248 files in the repack are byte-identical to the files USAID published.\n- **Evidence:** Section 1. Each filename embeds a SHA-256 prefix generated from the file's content, and all 248 match.\n- **Status:** PROVEN (for file contents; the ZIP container is a repack)\n- **Next:** none"
+  },
+  {
+   "finding_id": "F-002",
+   "title": "July 2024 GC talking points on platform contact",
+   "status": "PROVEN (text). How staff applied it: UNVERIFIED.",
+   "source_repo_numbers": [
+    "0016"
+   ],
+   "text": "- **Source:** `injunction-and-content-moderation-talking-points-for-the-committee-folks-6210bbd4bce2.pdf` (repo 0016). A compiled working draft with repeated sections. Speaker: \"Chioma Ayogu\u2026 acting Assistant General Counsel for Africa\"; \"July 8 Presentation.\"\n- **Claim:** The talking points instruct staff to keep their wording factual, to avoid coercing platforms, and to stay viewpoint-neutral.\n- **Supporting text:** \"Keep it factual. Keep it out of the Washington Post.\" (These words follow advice against \"buzzwords, especially in CNs and consult notes because It is likely to result in follow up questions and holds.\") Also: \"USAID cannot tell social media and tech companies what to do\"; \"USAID doesn't badger tech companies\"; \"People are allowed to say bad things about USAID and its work\"; \"If the conversation veers toward discussions about having specific posts or content removed, retained, posted, or promoted, USAID should redirect the conversation.\"\n- **Dating:** The text says the Supreme Court's Murthy v. Missouri decision came out on 26 June 2024, so the \"July 8\" presentation is 8 July 2024.\n- **Status:** PROVEN (text). How staff applied it: UNVERIFIED.\n- **Next:** Compare with platform-contact emails dated after July 2024."
+  },
+  {
+   "finding_id": "F-003",
+   "title": "Framing advice tied to the FY2024 appropriations act",
+   "status": "PROVEN (text). Which explanation applies: UNVERIFIED.",
+   "source_repo_numbers": [
+    "0016"
+   ],
+   "text": "- **Source:** repo 0016, \"Tips\" section.\n- **Text:** \"Recommend adding a reference to or framing in terms of foreign malign influence or foreign state or non-state actors abroad given limitations in the FY 2024 appropriations act.\" Earlier in the same file, the 2024 act is said to require that programs \"must counter foreign state and non-state actors abroad; just countering information manipulation in general is not good enough.\"\n- **Competing explanations:** (a) Compliance: describing programs accurately within new legal limits. (b) Relabeling: keeping the same activities under a new legally safe label. What would tell them apart: program descriptions and activities from before and after FY2024.\n- **Status:** PROVEN (text). Which explanation applies: UNVERIFIED.\n- **Next:** Find congressional notifications or program descriptions from both periods."
+  },
+  {
+   "finding_id": "F-004",
+   "title": "Records-hygiene guidance",
+   "status": "PROVEN (text). Effect on actual records: UNVERIFIED.",
+   "source_repo_numbers": [
+    "0016"
+   ],
+   "text": "- **Source:** repo 0016, \"HYGIENE.\"\n- **Text:** \"Only write things that pass the Washington Post Test\"; \"Do not write, 'this is too sensitive to discuss over email'\u2026\"; \"If in doubt, pick up the phone\"; \"Avoid language that might raise red flags (e.g., influence, change, shape).\" The same document also says: \"the default is disclosure\"; \"The fact that the release of a record would be personally embarrassing is not grounds to not disclose.\"\n- **Legal (separate from ethics):** The text does not instruct anyone to destroy records. Whether moving discussions to phone calls kept decisions out of the record under the Federal Records Act cannot be determined from this document.\n- **Ethical:** Advice that steers sensitive judgments away from writing reduces later accountability, whatever the intent.\n- **Status:** PROVEN (text). Effect on actual records: UNVERIFIED."
+  },
+  {
+   "finding_id": "F-005",
+   "title": "Internal date error in the talking points",
+   "status": "PROVEN (internal inconsistency). It suggests the file is an unedited working draft.",
+   "source_repo_numbers": [
+    "0016"
+   ],
+   "text": "- **Source:** repo 0016.\n- **Claim:** The document misdates the district court injunction. It says \"On July 4, 2024, a federal district court in Louisiana issued a preliminary injunction in Missouri v. Biden,\" but the next paragraph says \"On July 14, 2023, the Fifth Circuit granted a temporary administrative stay of the preliminary injunction.\" The injunction was issued 4 July 2023, and the document's own chronology requires that date.\n- **Status:** PROVEN (internal inconsistency). It suggests the file is an unedited working draft."
+  },
+  {
+   "finding_id": "F-006",
+   "title": "GC FAQ on communications with social media companies",
+   "status": "PROVEN (policy text). Compliance: UNVERIFIED.",
+   "source_repo_numbers": [
+    "0017"
+   ],
+   "text": "- **Source:** `faq-on-communications-with-social-media-companies-9a21916d6f11.pdf` (repo 0017). Marked \"FOR USAID INTERNAL USE ONLY,\" \"Last Updated: 09/27/2024.\"\n- **Rules stated:** Removal requests are allowed only for terms-of-service violations \"related to USAID staff, activities or objectives\" (Q7) and must be cleared by GC/RLO (Q8). Requests must not imply adverse consequences. \"Senior leadership\u2026 must not be engaged\" (Q8.3). Multiple offices must not pile on (Q12). Members of the public should contact the companies themselves (Q13). Staff \"should not tell social media companies what to do or how to deploy their resources\" (Q4.D).\n- **Status:** PROVEN (policy text). Compliance: UNVERIFIED.\n- **Next:** A per-request log of removal requests with GC clearance records. Not in the release (M-04)."
+  },
+  {
+   "finding_id": "F-007",
+   "title": "Two takedown requests in batch 1, both safety-related",
+   "status": "PROVEN (requests made; Libya content removed). The content of the posts is UNVERIFIED, because the screenshots were not released (M-02).",
+   "source_repo_numbers": [
+    "0148",
+    "0161"
+   ],
+   "text": "- **Source 1:** `sudan-facebook-post-removal-request-981da90fd94e.pdf` (repo 0148, scanned; read by OCR). Sent 16 August 2022 by Maureen Nealon, OTI Sudan, to a Facebook contact. It says a post published \"the full names, and a picture, of 38 of USAID's implementing partner (Chemonics) staff\u2026 falsely accusing them of being CIA operatives\" and asks that it be \"taken down immediately.\" It adds that the post \"appears to be a Russian disinformation page, but we don't have confirmation yet.\"\n- **Source 2:** `re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-\u2026pdf` (repo 0161, scanned; read by OCR). NDI asked on 2 July 2022. USAID/Libya's Brendan Wheeler wrote: \"We join NDI in requesting that Facebook take prompt action to remove these posts and suspend the page in question,\" and followed up on 4 July. Facebook's Teddy Wilhite confirmed on 19 July 2022: \"we've actioned them.\"\n- **Assessment:** Both are content-removal requests, so the critics' general claim that USAID asked for takedowns is supported for these cases. The stated grounds were threats to people's safety (doxxing and incitement), which fall within standard terms-of-service categories, not viewpoint. Both predate the October 2023 FAQ, so its follow-up rules did not yet apply.\n- **Status:** PROVEN (requests made; Libya content removed). The content of the posts is UNVERIFIED, because the screenshots were not released (M-02)."
+  },
+  {
+   "finding_id": "F-008",
+   "title": "GDI proposal to \"Defund,\" \"Downrank\" and \"Deplatform\"",
+   "status": "PROVEN (the proposal, and that USAID solicited it). Approval, funding or implementation: UNVERIFIED. No decision document was found (M-01). My reading of the January 2023 email is that there was no active collaboration at that point, but that is a reading.",
+   "source_repo_numbers": [
+    "0004",
+    "0074",
+    "0076",
+    "0077"
+   ],
+   "text": "- **Sources:** `re-great-talking-to-you-gdi-0b47157bcc73.pdf` (repo 0077); `gdi-usaid-concept-note-august-2022-293a61098fd0.pdf` (repo 0004); `re-gdi-redacted-16e879d98799.pdf` (repo 0074); `meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf` (repo 0076, OCR).\n- **Sequence:**\n  - 14 July 2022: Johnny Walsh, USAID Deputy Assistant Administrator for Democracy, Human Rights, and Governance, sends GDI ten countries and asks for \"a one-pager on whether/how we might collaborate.\"\n  - August 2022: GDI's concept note proposes Media Market Reviews in Moldova, Zambia and Armenia, plus a \"USAID / Platform Intervention Pilot\" to \"Defund\u2026 Downrank\u2026 Deplatform\" high-risk media, with platforms \"including Alphabet and Meta.\" The note attributes the platform opportunity to USAID: \"USAID has indicated that its growing relationships with the large online platforms\u2026 offer an opportunity\" (QUOTED, GDI's characterization).\n  - 13 September 2022: a USAID team lead asks for Rogers's email to \"follow up.\"\n  - 13 January 2023: the same team lead writes that GDI \"came in and met with us a few months ago - would be interesting to connect back with them again.\"\n- **Status:** PROVEN (the proposal, and that USAID solicited it). Approval, funding or implementation: UNVERIFIED. No decision document was found (M-01). My reading of the January 2023 email is that there was no active collaboration at that point, but that is a reading.\n- **Next:** Search USAspending and FAADS for any award to the Global Disinformation Index or Disinformation Index Ltd. OCR the 33 remaining scanned files."
+  },
+  {
+   "finding_id": "F-009",
+   "title": "Agency-wide speaker notice for GDI",
+   "status": "PROVEN. The video's content is unreviewed.",
+   "source_repo_numbers": [
+    "0085"
+   ],
+   "text": "- **Source:** `re-draft-notice-that-will-be-sent-to-all-usaid-sanitized-520c3aea4610.pdf` (repo 0085).\n- **Text:** The draft notice invites all staff to hear GDI's Danny Rogers, describing GDI as \"an NGO that aims to 'disrupt, defund and down-rank disinformation sites.'\" Drafted 14 December 2021. The event matches the released video `information-disorder-and-its-threat-to-democracy-2022-01-05\u2026mp4`.\n- **Status:** PROVEN. The video's content is unreviewed."
+  },
+  {
+   "finding_id": "F-010",
+   "title": "Anthropic contact request (conflict of interest: Claude)",
+   "status": "PROVEN (text). The event and outcome are UNVERIFIED. My reading is that it relates to the Summit for Democracy in Seoul in March 2024, but that is unconfirmed.",
+   "source_repo_numbers": [
+    "0100"
+   ],
+   "text": "- **Source:** `re-anthropic-23fda6519209.pdf` (repo 0100), 8 February 2024.\n- **Text:** NED's Lynn Lee wrote: \"they want to invite both Anthropic and YouTube. Could you share their contact information with us?\" and \"the names the Korean MOFA approved are Neal Mohan/Youtube and Dario Amodei/Anthropic.\" The NSC's Randi Michel replied: \"be super clear when you reach out that this is not a USG thing but rather we are helping make the connection for ROK.\"\n- **Status:** PROVEN (text). The event and outcome are UNVERIFIED. My reading is that it relates to the Summit for Democracy in Seoul in March 2024, but that is unconfirmed.\n- **Note:** A US official asking that a government-brokered introduction be described as \"not a USG thing\" is worth recording in its own right."
+  },
+  {
+   "finding_id": "F-011",
+   "title": "\"So we are not part of the conversation\"",
+   "status": "PROVEN (text). Which explanation applies: UNVERIFIED.",
+   "source_repo_numbers": [
+    "0020"
+   ],
+   "text": "- **Source:** `usaid-meta-engagement-1721f9590765.pdf` (repo 0020), \"Notes from 9/7/23 group meeting,\" marked \"DRAFT PREDECISIONAL.\"\n- **Text:** \"Encourage direct collaboration between platforms and partners, so we are not part of the conversation.\" In the same notes: \"We use reports about disinfo/etc. to inform platforms, but we're not involved in what they do with those. Is that clear with GC?\" and \"Use agendas and clear talking points with GC: that way we have a paper trail.\"\n- **Competing explanations:** (a) Legal distance, so USAID avoids \"significant encouragement.\" (b) Routing requests through funded partners, so pressure continues at one remove. What would tell them apart: what partners asked of platforms afterward, and whether USAID directed those asks.\n- **Status:** PROVEN (text). Which explanation applies: UNVERIFIED."
+  },
+  {
+   "finding_id": "F-012",
+   "title": "\"Get through the midterms without any leaks\"",
+   "status": "PROVEN (text). What \"leaks\" referred to is not stated, so it is UNVERIFIED.",
+   "source_repo_numbers": [
+    "0038"
+   ],
+   "text": "- **Source:** `re-you-may-be-interested-98add711d1bb.pdf` (repo 0038), 7 October 2022, Vera Zakem.\n- **Text:** She was replying to a forwarded White House OSTP email about researchers facing scrutiny: \"The one that is most implicated is Kate Starbird of UW. This is related to the election partnership initiative, tracking US 2020 election\u2026 This only confirms the point that we need to get through the midterms without any leaks!\"\n- **Status:** PROVEN (text). What \"leaks\" referred to is not stated, so it is UNVERIFIED."
+  },
+  {
+   "finding_id": "F-013",
+   "title": "Information Resilience Council kept \"extremely non-public\"",
+   "status": "PROVEN (text). Who gave the instructions is UNVERIFIED (M-03). My reading is that the \"PR disaster\" refers to DHS's Disinformation Governance Board, but the document doesn't name it.",
+   "source_repo_numbers": [
+    "0039"
+   ],
+   "text": "- **Source:** `acvfa-dis-misinformation-2dd981ce973d.pdf` (repo 0039), 5 October 2022, Johnny Walsh.\n- **Text:** \"we're under instructions to keep that extremely non-public (due to a PR disaster that DHS experienced over a similar body).\"\n- **Status:** PROVEN (text). Who gave the instructions is UNVERIFIED (M-03). My reading is that the \"PR disaster\" refers to DHS's Disinformation Governance Board, but the document doesn't name it."
+  },
+  {
+   "finding_id": "F-014",
+   "title": "The release names staff identified as targets of an espionage smear",
+   "status": "PROVEN. Ethically, republishing the names of people a campaign tried to tie to espionage raises their risk. Whether the Privacy Act was violated is UNVERIFIED. The names are deliberately left out of this record.",
+   "source_repo_numbers": [
+    "0092"
+   ],
+   "text": "- **Source:** `fmi-engagement-content-a-aid-e40fd4113259.pdf` (repo 0092), \"Tab 1, Due November 22, 2024.\"\n- **Claim:** The file names 12 USAID personnel whom USAID's Office of Security reported as \"mentioned in the false narratives\" accusing USAID staff of espionage, particularly in Yemen and the wider MENA region. The names appear unredacted in the public release.\n- **Status:** PROVEN. Ethically, republishing the names of people a campaign tried to tie to espionage raises their risk. Whether the Privacy Act was violated is UNVERIFIED. The names are deliberately left out of this record.\n- **Next:** Note for the disclosure audit and possible notification. Check whether other files expose similar details."
+  },
+  {
+   "finding_id": "F-015",
+   "title": "The Washington Post and ABC News listed as amplifiers",
+   "status": "QUOTED. The document cites no specific articles, so whether those outlets spread false claims or reported on the campaign is UNVERIFIED.",
+   "source_repo_numbers": [
+    "0092"
+   ],
+   "text": "- **Source:** repo 0092.\n- **Text:** \"Media Outlets Spreading False Messaging: SEC identified that the campaign against USAID has been amplified by both foreign and national news sites.\" The \"National News Sites\" listed are \"The Washington Post\" and \"ABC News\"; the document also says the narrative spreads \"primarily through foreign news outlets, with rare moments of national sites amplifying the stories.\"\n- **Status:** QUOTED. The document cites no specific articles, so whether those outlets spread false claims or reported on the campaign is UNVERIFIED."
+  }
+ ]
+}
