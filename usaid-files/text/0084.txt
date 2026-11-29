@@ -1,0 +1,45 @@
+                                                                                                              11
+
+
+
+
+Current Efforts to Combat
+Disinformation Face Challenges.
+
+
+
+• Fact checking is not enough, and can even             • Commercially driven efforts face conflicts when
+  exacerbate the problem by calling attention to and      profit and principle collide, and tech platforms face
+  inadvertently amplifying the adversarial narrative.     strong business model backlash in the face of
+                                                          intervention.
+• There is a chasm of mistrust between public
+  entities like governments and for-profit private     • Many solutions don’t scale due to lack of
+  entities like platform tech companies, and no one is   expertise or lack of technological sophistication.
+  clearly responsible.
+                                                                                                                                                                         16
+
+
+
+
+                                                                                                                    For more on this, see my 2021 Op-Ed:
+Policy Interventions to Counter                                                                                     https://time.com/5944432/how-to-fight-
+                                                                                                                    disinformation-online/
+Disinformation
+
+
+Antitrust Enforcement                                    Privacy Regulation                                         Platform Liability Reform
+
+Right now, the digital ad tech market is dominated by    Personal data is the fuel that powers the algorithmic      Section 230 essentially makes internet platforms
+two companies, Facebook and Google. Advertisers          distortion engine that is modern social media, which       immune to legal liability for both the content that
+from around the world pay on average two thirds of       at this point is creating a personalized, warped reality   users post and the decisions they make to remove
+their budget to just these two companies.                for each individual among over half the world’s            that content. Social media recommender algorithms
+                                                         population.                                                shape the reality of over half the world’s population.
+Yet advertisers have little to no say over where their
+ads are appearing. When the advertisers complain—        But targeted advertising has also robbed traditional       And yet, because of a specific legal carveout created
+as many did last summer as part of the                   media outlets of their primary asset: Their audience.      a quarter century ago, these platforms are immune
+#StopHateForProfit campaign—these companies              This effect has devastated publisher revenues and          from nearly all legal liability. Their algorithms can
+simply defy them. They have little incentive to better   destroyed the business models that previously              recommend users join white supremacist groups,
+serve their customers by blocking ads—and                supported quality journalism, leaving a news vacuum        amplify conspiracy theories, promote eating disorders
+funding—to sites peddling disinformation and hate.       that is being filled by disinformation.                    to teen girls, and even inspire genocide, yet they
+                                                                                                                    remain legally immune.
+

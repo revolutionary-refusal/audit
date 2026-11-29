@@ -1,0 +1,2226 @@
+{
+  "source_url": "https://www.usaid.gov/downloads/usaid-files.zip",
+  "transfer_source": "https://www.usaidfiles.com/ and its public Drive mirrors",
+  "archive_kind": "verified repack; not original ZIP bytes",
+  "retrieved_utc": "2026-11-29T03:21:03.171387+00:00",
+  "archive_sha256": "6ab5eb16f303ebd23ebdac3b5b855fd82573f3d188a5dafd95829557b60ea129",
+  "files": [
+    {
+      "archive_path": "information-disorder-and-its-threat-to-democracy-2022-01-05-at-10-00-gmt-8-87b4a4fb90f9.mp4",
+      "bytes": 372421549,
+      "crc32": "c1be6dfc",
+      "status": "preserved in original ZIP release asset; not extracted into repository"
+    },
+    {
+      "archive_path": "usaid-only-the-other-epidemic-disinformation-webinar-session-1-79a6af8d07be.mp4",
+      "bytes": 337366545,
+      "crc32": "5c910697",
+      "status": "preserved in original ZIP release asset; not extracted into repository"
+    },
+    {
+      "archive_path": "the-other-epidemic-disinformation-webinar-session-2-sanitized-8a13349effc2.mp4",
+      "bytes": 249013045,
+      "crc32": "df6832c1",
+      "status": "preserved in original ZIP release asset; not extracted into repository"
+    },
+    {
+      "archive_path": "gdi-usaid-concept-note-august-2022-293a61098fd0.pdf",
+      "bytes": 95897,
+      "crc32": "bc346147",
+      "sha256": "293a61098fd0cb7085b42ee8f7bb2918911b354107601bb0421cae56e630a84a",
+      "repository_path": "usaid-files/documents/0004.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0004.txt"
+    },
+    {
+      "archive_path": "webinar-today-1-00-p-m-266dde385e09.pdf",
+      "bytes": 144910,
+      "crc32": "9c8bed32",
+      "sha256": "266dde385e09116464d2fcb1e0b185546bb2ede13b75120d9d99a112edf4d8d1",
+      "repository_path": "usaid-files/documents/0005.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0005.txt"
+    },
+    {
+      "archive_path": "re-speaker-4b87acb29d16.pdf",
+      "bytes": 714970,
+      "crc32": "bf0614c4",
+      "sha256": "4b87acb29d166ce1bbd209b295ee546836bb496367080ce0ab53a4d6a97d5e24",
+      "repository_path": "usaid-files/documents/0006.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0006.txt"
+    },
+    {
+      "archive_path": "fwd-quick-after-action-on-platform-accountability-what-s-our-role-a098701cee95.pdf",
+      "bytes": 203691,
+      "crc32": "5f614df0",
+      "sha256": "a098701cee95ae4f30cbaa784e174f2412ab03fe81efdaa9476f278c2044d4bd",
+      "repository_path": "usaid-files/documents/0007.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0007.txt"
+    },
+    {
+      "archive_path": "2b-final-briefer-information-resilience-council-agency-kick-off-meeting-2899953371e4.pdf",
+      "bytes": 3775305,
+      "crc32": "847f68df",
+      "sha256": "2899953371e4447c541f43619389dd821daaa7bf551396cbcf98c7f7aecd5f0d",
+      "repository_path": "usaid-files/documents/0008.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0008.txt"
+    },
+    {
+      "archive_path": "usaid-disinformation-primer-3-5-21-final-public-18db212f9db2.pdf",
+      "bytes": 3641394,
+      "crc32": "de0b217e",
+      "sha256": "18db212f9db284b1c50ffe3a654bf2febd712de2b1d651fe6e9211bacacd8594",
+      "repository_path": "usaid-files/documents/0009.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0009.txt"
+    },
+    {
+      "archive_path": "draft-partnership-language-for-facebook-2b6881425e60.pdf",
+      "bytes": 127322,
+      "crc32": "f502cb46",
+      "sha256": "2b6881425e60f41da4fe870b0312b5f2851b1bf577bbd526bd4556aa425a459b",
+      "repository_path": "usaid-files/documents/0010.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0010.txt"
+    },
+    {
+      "archive_path": "re-request-for-meeting-on-misinfo-and-promoting-authoritative-content-f0a5b96e60c6.pdf",
+      "bytes": 101948,
+      "crc32": "a6a7ad9c",
+      "sha256": "f0a5b96e60c699db1a672be42bafe0cfd5221324ef175fc6abc6c1b041064371",
+      "repository_path": "usaid-files/documents/0011.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0011.txt"
+    },
+    {
+      "archive_path": "fwd-request-for-meeting-between-youtube-ceo-susan-wojcicki-and-administrator-power-9f02a73954e3.pdf",
+      "bytes": 914953,
+      "crc32": "19f87a0a",
+      "sha256": "9f02a73954e37c54b933252707c3e8edc91b147629a3e738762b3248bcc1d2f0",
+      "repository_path": "usaid-files/documents/0012.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0012.txt"
+    },
+    {
+      "archive_path": "fwd-potential-synergies-with-youtube-467277246864.pdf",
+      "bytes": 105965,
+      "crc32": "fba6bfe9",
+      "sha256": "46727724686416cbff71590d7087565b1fa5667d91fae2c48a44dd11640b078d",
+      "repository_path": "usaid-files/documents/0013.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0013.txt"
+    },
+    {
+      "archive_path": "re-a-aid-meeting-readout-meta-president-of-global-affairs-b65338fd5c62.pdf",
+      "bytes": 73020,
+      "crc32": "40d841a7",
+      "sha256": "b65338fd5c6218a2a7d41fd631a824b18eefef7dfedced57d86fb64ee32774d5",
+      "repository_path": "usaid-files/documents/0014.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0014.txt"
+    },
+    {
+      "archive_path": "follow-up-questions-for-google-54f10aa3c388.pdf",
+      "bytes": 103706,
+      "crc32": "27eeb38a",
+      "sha256": "54f10aa3c388df7430da7c3fc94772324135b1080e0d82a43463e030e97f8916",
+      "repository_path": "usaid-files/documents/0015.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0015.txt"
+    },
+    {
+      "archive_path": "injunction-and-content-moderation-talking-points-for-the-committee-folks-6210bbd4bce2.pdf",
+      "bytes": 1253596,
+      "crc32": "c5e89cc1",
+      "sha256": "6210bbd4bce2d02946bca1872ff5cfb34858a893bc8132817d6470e6345f2ae2",
+      "repository_path": "usaid-files/documents/0016.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0016.txt"
+    },
+    {
+      "archive_path": "faq-on-communications-with-social-media-companies-9a21916d6f11.pdf",
+      "bytes": 207632,
+      "crc32": "2824f626",
+      "sha256": "9a21916d6f11332313ae98d8df78a7e15e129edfccc5651eee181362c6062b76",
+      "repository_path": "usaid-files/documents/0017.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0017.txt"
+    },
+    {
+      "archive_path": "s4d-concept-note-promoting-information-integrity-and-resilience-011623-8821f55c6500.pdf",
+      "bytes": 250541,
+      "crc32": "8c2717a0",
+      "sha256": "8821f55c6500186cb6ab92d587a1c86166d066ef894bd66695132301f644af80",
+      "repository_path": "usaid-files/documents/0018.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0018.txt"
+    },
+    {
+      "archive_path": "disinformation-66891e81ac30.pdf",
+      "bytes": 2012172,
+      "crc32": "d09d6f9e",
+      "sha256": "66891e81ac308610f1a81c910c1202ae6b3bff22701aa5937814dc1058ee9897",
+      "repository_path": "usaid-files/documents/0019.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0019.txt"
+    },
+    {
+      "archive_path": "usaid-meta-engagement-1721f9590765.pdf",
+      "bytes": 280711,
+      "crc32": "2aeb54b9",
+      "sha256": "1721f9590765cd464742967f9fdeb840cba0673035a3dcff63d29464def920f0",
+      "repository_path": "usaid-files/documents/0020.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0020.txt"
+    },
+    {
+      "archive_path": "wo-2-democratic-openings-fy-23-country-list-2023-01-10-b97d7fc59a9e.pdf",
+      "bytes": 1320327,
+      "crc32": "1b25b3ad",
+      "sha256": "b97d7fc59a9e6961a40f5f44c3a60e024f598d4d6a1f3ce42c29bdcace5c33da",
+      "repository_path": "usaid-files/documents/0021.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0021.txt"
+    },
+    {
+      "archive_path": "drg-ker-ii-mdm-program-review-n088-final-14aug2023-dwj-edits-on-trust-and-safety-3-redacted-75677cd163f4.pdf",
+      "bytes": 2403649,
+      "crc32": "8f8fbcae",
+      "sha256": "75677cd163f491b9548fba526e23d9e5ccde44bd0e3f3bb486ce41dc6284d12b",
+      "repository_path": "usaid-files/documents/0022.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0022.txt"
+    },
+    {
+      "archive_path": "sa-resilience-and-integrity-program-review-draft-report-07-july-2023-e8e17d514404.pdf",
+      "bytes": 6361063,
+      "crc32": "c7a9911a",
+      "sha256": "e8e17d5144047a4070fa54e02689111ce7db89e0d6522e8ee85d15424f022cce",
+      "repository_path": "usaid-files/documents/0023.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0023.txt"
+    },
+    {
+      "archive_path": "re-see-you-soon-mdm-learning-retreat-january-31-2023-open-govhub-washington-dc-a1a911020988.pdf",
+      "bytes": 1667020,
+      "crc32": "73bb4a7d",
+      "sha256": "a1a911020988eb701587d83a408b648ddcf4f45af8cdf5dbcbeaf1cb35c2b7c4",
+      "repository_path": "usaid-files/documents/0024.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0024.txt"
+    },
+    {
+      "archive_path": "agency-information-integrity-efforts-a434785e6ed2.pdf",
+      "bytes": 668473,
+      "crc32": "6eb1e554",
+      "sha256": "a434785e6ed2c38f5f8c7025552afaef1617168f7a21083fe90ab344010b69c0",
+      "repository_path": "usaid-files/documents/0025.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0025.txt"
+    },
+    {
+      "archive_path": "usaid-s4d-concept-note-pro-info-cf8db2517234.pdf",
+      "bytes": 2967610,
+      "crc32": "df384ed5",
+      "sha256": "cf8db2517234795830c3d9ff9cd8b22b9ca0b15ea56b5026965fd30431ce08f1",
+      "repository_path": "usaid-files/documents/0026.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0026.txt"
+    },
+    {
+      "archive_path": "vera-zakem-vzakem-usaid-gov-messaged-you-on-google-chat-while-you-were-away-sanitized-196287e5a321.pdf",
+      "bytes": 89861,
+      "crc32": "7687e636",
+      "sha256": "196287e5a32182ccf6ea79a002bb149c32a9fd29957c0c60eb9f36450cedf0bd",
+      "repository_path": "usaid-files/documents/0027.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0027.txt"
+    },
+    {
+      "archive_path": "update-on-mdm-related-dri-efforts-31ce1bd86da1.pdf",
+      "bytes": 113454,
+      "crc32": "a9c3b33a",
+      "sha256": "31ce1bd86da1dcc54640f281810741de29f83bcd4f3739e6a878ad61e0d54419",
+      "repository_path": "usaid-files/documents/0028.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0028.txt"
+    },
+    {
+      "archive_path": "sub-ipc-on-tech-atrocity-prevention-key-events-26070e5ab7d2.pdf",
+      "bytes": 12755397,
+      "crc32": "c0d1acc8",
+      "sha256": "26070e5ab7d2d04a3727cf151a0c239e29ba8449ec75f2db6a4bcbc06fee630f",
+      "repository_path": "usaid-files/documents/0029.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0029.txt"
+    },
+    {
+      "archive_path": "authoritarianism-reading-list-2022-3ae3ff29af05.pdf",
+      "bytes": 407208,
+      "crc32": "57ec3220",
+      "sha256": "3ae3ff29af0556f43f59355cdd8114ad0ef7f85632e3cbebca8db1e626f40bc1",
+      "repository_path": "usaid-files/documents/0030.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0030.txt"
+    },
+    {
+      "archive_path": "chatlog-smaguire-suabbott-20221122-4195e247458f.pdf",
+      "bytes": 61338,
+      "crc32": "df9dd20d",
+      "sha256": "4195e247458fabc12d8adcf5522b0fec10187329ff7f926819d8ce2645e72093",
+      "repository_path": "usaid-files/documents/0031.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0031.txt"
+    },
+    {
+      "archive_path": "re-mdm-leaders-in-usg-external-flagged-a5a1e1181c47.pdf",
+      "bytes": 91743,
+      "crc32": "e9514260",
+      "sha256": "a5a1e1181c47e56667450f58122aa0fdbff96abcb8db329c1f2bbf33a43d0fbe",
+      "repository_path": "usaid-files/documents/0032.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0032.txt"
+    },
+    {
+      "archive_path": "a-aid-feedback-on-mdm-response-to-feb-disinfo-im-redacted-5458604fefe1.pdf",
+      "bytes": 5425635,
+      "crc32": "04afc775",
+      "sha256": "5458604fefe112e12d4bf917c764fd934e3200811bcba2b4083c5723be7c8d7b",
+      "repository_path": "usaid-files/documents/0033.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0033.txt"
+    },
+    {
+      "archive_path": "fbs-5i-mdm-response-to-feb-2022-disinfo-im-november-7-2022-eebcf5c11771.pdf",
+      "bytes": 459129,
+      "crc32": "9626c4b9",
+      "sha256": "eebcf5c1177162594fa5f4dc88f5f5876e5d399a56c62657a998e2755c31693f",
+      "repository_path": "usaid-files/documents/0034.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0034.txt"
+    },
+    {
+      "archive_path": "final-democracy-anticorruption-backsliding-opportunities-session-md-conference-3029295af423.pdf",
+      "bytes": 5271749,
+      "crc32": "493e4024",
+      "sha256": "3029295af42322434cc215ab432bad99b53bc1e729391c65b1c49027a40a69d0",
+      "repository_path": "usaid-files/documents/0035.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0035.txt"
+    },
+    {
+      "archive_path": "so-template-democracy-ac-backsliding-and-opportunities-final-3bc51fa75533.pdf",
+      "bytes": 150421,
+      "crc32": "af0f3807",
+      "sha256": "3bc51fa755338afba3c00853f160957dfc2f5522b54784b3c3304b4c187e2845",
+      "repository_path": "usaid-files/documents/0036.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0036.txt"
+    },
+    {
+      "archive_path": "final-info-and-slides-for-tomorrow-drg-actf-05842ff91eb1.pdf",
+      "bytes": 11225360,
+      "crc32": "0d87106d",
+      "sha256": "05842ff91eb15cbdb009ca701fb30ad4bc033681cbc215c60a40eb66a49e1434",
+      "repository_path": "usaid-files/documents/0037.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0037.txt"
+    },
+    {
+      "archive_path": "re-you-may-be-interested-98add711d1bb.pdf",
+      "bytes": 171718,
+      "crc32": "63c01c9e",
+      "sha256": "98add711d1bbe05affc94a54a88200b3515d510a00c4d3a2241192ebd047d9a4",
+      "repository_path": "usaid-files/documents/0038.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0038.txt"
+    },
+    {
+      "archive_path": "acvfa-dis-misinformation-2dd981ce973d.pdf",
+      "bytes": 230232,
+      "crc32": "fa46549b",
+      "sha256": "2dd981ce973df6cc3ae96ea0c154bce58c7b1d2a49954f3e6c55c603ee4c5c03",
+      "repository_path": "usaid-files/documents/0039.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0039.txt"
+    },
+    {
+      "archive_path": "re-wwu-update-for-the-administrator-4e7cce55b6eb.pdf",
+      "bytes": 129635,
+      "crc32": "a6b50044",
+      "sha256": "4e7cce55b6eb2b8360fc60c465d23a538c69adea337fef58402169c81243835f",
+      "repository_path": "usaid-files/documents/0040.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0040.txt"
+    },
+    {
+      "archive_path": "upcoming-meeting-with-da-coleman-on-disinformation-3e9abcb2bb24.pdf",
+      "bytes": 4297796,
+      "crc32": "459a9d5c",
+      "sha256": "3e9abcb2bb241ef0452683adde92653ed3978ef800cf00854f28a0e05f0b012d",
+      "repository_path": "usaid-files/documents/0041.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0041.txt"
+    },
+    {
+      "archive_path": "soc-ii-r-ipc-usaid-response-22july2022-d51af1c54073.pdf",
+      "bytes": 131838,
+      "crc32": "8c31682b",
+      "sha256": "d51af1c54073f7052f494ada6c777ea2588ad12f0d7f0e50a8a1a6a42d05c152",
+      "repository_path": "usaid-files/documents/0042.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0042.txt"
+    },
+    {
+      "archive_path": "a-aid-feedback-on-drg-mdm-memo-196e4164da5b.pdf",
+      "bytes": 115297,
+      "crc32": "af2e26f2",
+      "sha256": "196e4164da5b714599b2274438684b5f2eaa9fe234db502cd80ed1e7d26d80a2",
+      "repository_path": "usaid-files/documents/0043.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0043.txt"
+    },
+    {
+      "archive_path": "3h-im-on-disinformation-response-ddi-drg-july-12-2022-12524f7fd14f.pdf",
+      "bytes": 629927,
+      "crc32": "d7cb7883",
+      "sha256": "12524f7fd14f7551d45b1ef060824419001242f63872b978026d4207b303479a",
+      "repository_path": "usaid-files/documents/0044.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0044.txt"
+    },
+    {
+      "archive_path": "a-aid-mdm-memo-es-88e831293f3e.pdf",
+      "bytes": 176647,
+      "crc32": "8dc3288a",
+      "sha256": "88e831293f3ea6b4184954b33e655560990929b3ff7601bb66823d2d84783bad",
+      "repository_path": "usaid-files/documents/0045.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0045.txt"
+    },
+    {
+      "archive_path": "soc-for-27-june-information-integrity-and-resilience-ipc-2d5b2c4d250b.pdf",
+      "bytes": 2397280,
+      "crc32": "81854bfb",
+      "sha256": "2d5b2c4d250b8e2096f5d0d5042436117364ba3baaf124463d7faddcd74edada",
+      "repository_path": "usaid-files/documents/0046.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0046.txt"
+    },
+    {
+      "archive_path": "chatlog-vzakem-jowalsh-20220622-d769d2ffb403.pdf",
+      "bytes": 71616,
+      "crc32": "63b1bf9a",
+      "sha256": "d769d2ffb40353f6efe96a67cc34323c441c8b2af30c9499958105aae26a692c",
+      "repository_path": "usaid-files/documents/0047.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0047.txt"
+    },
+    {
+      "archive_path": "a-usaid-info-memo-6be5ada57d12.pdf",
+      "bytes": 211841,
+      "crc32": "99efcc0a",
+      "sha256": "6be5ada57d12f6e97f405d3f2555910e209ab11c5e1e4bbaedf9dc0cb47e28fb",
+      "repository_path": "usaid-files/documents/0048.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0048.txt"
+    },
+    {
+      "archive_path": "fwd-new-senior-advisor-for-technology-and-democray-8baeed507f2f.pdf",
+      "bytes": 929343,
+      "crc32": "815cf8e6",
+      "sha256": "8baeed507f2fc0bfd587a1a8d8538b14b2456b83c83c38d0300d0bd456cdc82b",
+      "repository_path": "usaid-files/documents/0049.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0049.txt"
+    },
+    {
+      "archive_path": "rebecca-webb-action-memo-flagged-07875cb145d6.pdf",
+      "bytes": 335872,
+      "crc32": "3f3a7914",
+      "sha256": "07875cb145d6c9903fc14dd6a5a5b4fd0cd19ffbc89399502a8814cc41637087",
+      "repository_path": "usaid-files/documents/0050.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0050.txt"
+    },
+    {
+      "archive_path": "3a-im-on-usaids-response-to-disinformation-across-bureaus-february-22-2022-7d2255cb4195.pdf",
+      "bytes": 12602940,
+      "crc32": "be9a103e",
+      "sha256": "7d2255cb41954a7cfbd498a5c0e6f5777b800993994b5de952249b74903f7ae8",
+      "repository_path": "usaid-files/documents/0051.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0051.txt"
+    },
+    {
+      "archive_path": "chatlog-mkaran-jowalsh-20211217-a2b7d6900fb9.pdf",
+      "bytes": 65378,
+      "crc32": "19c11ed1",
+      "sha256": "a2b7d6900fb9a203a535b58b12542b57c63ff1b5c2347e81b16bfeba88d86ed2",
+      "repository_path": "usaid-files/documents/0052.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0052.txt"
+    },
+    {
+      "archive_path": "alliance-vision-statement-v1-1-interagency-clearance-d828d652d27b.pdf",
+      "bytes": 113088,
+      "crc32": "7948b901",
+      "sha256": "d828d652d27b5ba1a9c8d82f799a666f674db7021101c5b6e1e3db24071a96ae",
+      "repository_path": "usaid-files/documents/0053.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0053.txt"
+    },
+    {
+      "archive_path": "digital-development-briefer-for-deputy-administrator-coleman-13ff6ce18909.pdf",
+      "bytes": 367465,
+      "crc32": "3eb0dfe6",
+      "sha256": "13ff6ce18909f7365e6d05bae79d945b28a2b5b9a2ce649755fed24efe5dcef6",
+      "repository_path": "usaid-files/documents/0054.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0054.txt"
+    },
+    {
+      "archive_path": "information-ecosystem-theme-team-update-92e4bba31a88.pdf",
+      "bytes": 184548,
+      "crc32": "2ead9d59",
+      "sha256": "92e4bba31a88f42bd3ec7323468ee23bc99e388117b1b14a5afe1c1f437170de",
+      "repository_path": "usaid-files/documents/0055.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0055.txt"
+    },
+    {
+      "archive_path": "aeo-information-disorder-complete-presentation-updated-for-nov-9-and-15-2021-sanitized-a165377c9b2a.pdf",
+      "bytes": 6046132,
+      "crc32": "1ab037cf",
+      "sha256": "a165377c9b2a2721080ffab372e265e9365d5ab0ea9897dd61fbc736faef3cb1",
+      "repository_path": "usaid-files/documents/0056.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0056.txt"
+    },
+    {
+      "archive_path": "usaid-comments-on-electoral-cybersecurity-paper-d449e438698d.pdf",
+      "bytes": 88451,
+      "crc32": "cce372fa",
+      "sha256": "d449e438698deae3d3e629fde9bd4c0111bc90a14e226e4aa8361a32843ac56c",
+      "repository_path": "usaid-files/documents/0057.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0057.txt"
+    },
+    {
+      "archive_path": "ddi-digital-development-4c7e3ae601e5.pdf",
+      "bytes": 87680,
+      "crc32": "bb312aa5",
+      "sha256": "4c7e3ae601e57ec61707b520b570b9f8067ec929560bb08efaae7218634b24d8",
+      "repository_path": "usaid-files/documents/0058.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0058.txt"
+    },
+    {
+      "archive_path": "version-for-ifes-elections-and-cybersecurity-paper-oct-2021-w-usaid-comments-f8d301acff4d.pdf",
+      "bytes": 1028870,
+      "crc32": "67d008f7",
+      "sha256": "f8d301acff4d3cec633bf974416697d4b9382f5b70bc8b5ab1719d93b03832da",
+      "repository_path": "usaid-files/documents/0059.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0059.txt"
+    },
+    {
+      "archive_path": "re-usaid-interaction-chat-on-disinformation-0f89ea3ff8fd.pdf",
+      "bytes": 1039828,
+      "crc32": "dd90800e",
+      "sha256": "0f89ea3ff8fdfe5bfea136f94b28b158d360a07552b8f3a60e9b11d950039cd6",
+      "repository_path": "usaid-files/documents/0060.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0060.txt"
+    },
+    {
+      "archive_path": "for-your-flash-clearance-usaid-feedback-for-information-integrity-resilience-iir-ipc-8ddb8ab53c3d.pdf",
+      "bytes": 243016,
+      "crc32": "d4c30184",
+      "sha256": "8ddb8ab53c3d98bc8c0c6aa2d130032e323e5bf860cd79c857d84f72707ac81c",
+      "repository_path": "usaid-files/documents/0061.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0061.txt"
+    },
+    {
+      "archive_path": "disinformation-activity-data-sheet-b61218963f8b.pdf",
+      "bytes": 777223,
+      "crc32": "125780ec",
+      "sha256": "b61218963f8b03f2f3b0137065096992aa7cec112d38c0b842b7245971e95e42",
+      "repository_path": "usaid-files/documents/0062.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0062.txt"
+    },
+    {
+      "archive_path": "draft-chapeau-for-amb-power-meeting-21a84e120c47.pdf",
+      "bytes": 461026,
+      "crc32": "7663fc6e",
+      "sha256": "21a84e120c472df1e42e3d06086edea52fb4e4202dc97933a50f56bee71b4970",
+      "repository_path": "usaid-files/documents/0063.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0063.txt"
+    },
+    {
+      "archive_path": "fwd-usaid-disinformation-primer-f0b0e012dfeb.pdf",
+      "bytes": 144037,
+      "crc32": "0d89059c",
+      "sha256": "f0b0e012dfeb9ce184b64bdc5bebde2453983f61890a073f470453871a81f797",
+      "repository_path": "usaid-files/documents/0064.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0064.txt"
+    },
+    {
+      "archive_path": "ddi-drg-power-briefing-e2f0f94cde04.pdf",
+      "bytes": 7773724,
+      "crc32": "4bd9d806",
+      "sha256": "e2f0f94cde0457b385a54f860880ed753bcdd3c42ba075818e0705cc7879c17a",
+      "repository_path": "usaid-files/documents/0065.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0065.txt"
+    },
+    {
+      "archive_path": "samantha-power-drg-briefing-notes-pre-conf-d1d97ea57103.pdf",
+      "bytes": 133642,
+      "crc32": "9b1cb0a3",
+      "sha256": "d1d97ea57103f6174bc6bd61a05923f36bdadfc74c360a8046d3209de27b8651",
+      "repository_path": "usaid-files/documents/0066.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0066.txt"
+    },
+    {
+      "archive_path": "final-version-usaid-asia-25-feb-2020-ba1c7d1c9141.pdf",
+      "bytes": 2664396,
+      "crc32": "7d5716b1",
+      "sha256": "ba1c7d1c9141977d63ea5ca2835b2267485d6c6a0a30617b3c8b0d8d44b515f0",
+      "repository_path": "usaid-files/documents/0067.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0067.txt"
+    },
+    {
+      "archive_path": "ifes-working-paper-social-media-disinformation-and-electoral-integrity-august-2019-0-7835f4f09415.pdf",
+      "bytes": 1131127,
+      "crc32": "4001d968",
+      "sha256": "7835f4f094158820dd51cefef3d2469b343b8a76370f69e3a3556b2a1c01a893",
+      "repository_path": "usaid-files/documents/0068.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0068.txt"
+    },
+    {
+      "archive_path": "anti-viral-media-squad-one-pager-3223fc01aabd.pdf",
+      "bytes": 488376,
+      "crc32": "fc78f1ce",
+      "sha256": "3223fc01aabdbb0b513237848f0bbf55502a190ed058fdf8b9727550fdc396fa",
+      "repository_path": "usaid-files/documents/0069.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0069.txt"
+    },
+    {
+      "archive_path": "consolidated-q-a-a8cbdb8346b0.pdf",
+      "bytes": 2441283,
+      "crc32": "6982f20b",
+      "sha256": "a8cbdb8346b0e8700b676bdc1b48b3c519d782b27dbb58e305ea4bcf734fefb3",
+      "repository_path": "usaid-files/documents/0070.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0070.txt"
+    },
+    {
+      "archive_path": "digital-threats-to-civic-space-a43c141b80b2.pdf",
+      "bytes": 5665296,
+      "crc32": "65d836b0",
+      "sha256": "a43c141b80b291344911551cf8907914877b02129eef744af45f511e7f63c0de",
+      "repository_path": "usaid-files/documents/0071.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0071.txt"
+    },
+    {
+      "archive_path": "disinfo-primer-draft-outline-references-6cc885b5e57c.pdf",
+      "bytes": 573741,
+      "crc32": "2de177bf",
+      "sha256": "6cc885b5e57c447e86694db348677cff79a300ddfd7a2504e5d044100fdb65a3",
+      "repository_path": "usaid-files/documents/0072.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0072.txt"
+    },
+    {
+      "archive_path": "friend-or-foe-one-pager-30c8dde11599.pdf",
+      "bytes": 200516,
+      "crc32": "cba34161",
+      "sha256": "30c8dde1159931b29460d7efbcb52b20f7b2d070639e5a18a3a62afd844c02b8",
+      "repository_path": "usaid-files/documents/0073.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0073.txt"
+    },
+    {
+      "archive_path": "re-gdi-redacted-16e879d98799.pdf",
+      "bytes": 111170,
+      "crc32": "5ae3a878",
+      "sha256": "16e879d9879963d5547f30fc36392d63dfcc2af956d73ddd9e59b6465abd7683",
+      "repository_path": "usaid-files/documents/0074.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0074.txt"
+    },
+    {
+      "archive_path": "gdi-call-for-country-partners-media-market-reports-23-redacted-b35de7477abf.pdf",
+      "bytes": 132994,
+      "crc32": "a31c4781",
+      "sha256": "b35de7477abf4bccd67459ad4322fabc6c7bcbf726c6c5b6529360650507bb80",
+      "repository_path": "usaid-files/documents/0075.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0075.txt"
+    },
+    {
+      "archive_path": "meeting-with-daniel-rogers-disinfo-index-ce473f144f23.pdf",
+      "bytes": 375045,
+      "crc32": "9e5e75c3",
+      "sha256": "ce473f144f2301461d57fd2b3e495287c58788d25836c75b5740d28d18015e7c",
+      "repository_path": "usaid-files/documents/0076.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0076.txt"
+    },
+    {
+      "archive_path": "re-great-talking-to-you-gdi-0b47157bcc73.pdf",
+      "bytes": 89742,
+      "crc32": "a47e2795",
+      "sha256": "0b47157bcc736d68a637dd4b34630a88147e1af07d2d4728654b08f69894b508",
+      "repository_path": "usaid-files/documents/0077.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0077.txt"
+    },
+    {
+      "archive_path": "fwd-introduction-at-usaid-on-democracy-9819611720f9.pdf",
+      "bytes": 3577100,
+      "crc32": "67639209",
+      "sha256": "9819611720f914c01551bf24cf71e8ec56fa8d1cbcc0eb41d7c52b89dccd2d51",
+      "repository_path": "usaid-files/documents/0078.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0078.txt"
+    },
+    {
+      "archive_path": "re-acan-jonathan-pie-on-londongrad-3878d30ad14e.pdf",
+      "bytes": 558826,
+      "crc32": "400e7034",
+      "sha256": "3878d30ad14e91641cfea92421232e8e613bf0635cbb37949c59f4b4f7697f50",
+      "repository_path": "usaid-files/documents/0079.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0079.txt"
+    },
+    {
+      "archive_path": "chatlog-dparzik-mkaran-20220329-redacted-1ce497804bd3.pdf",
+      "bytes": 70532,
+      "crc32": "159b803b",
+      "sha256": "1ce497804bd3b640dc6e10deee06c77e4a956c76dbee445d60d3ce8bc6cd9584",
+      "repository_path": "usaid-files/documents/0080.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0080.txt"
+    },
+    {
+      "archive_path": "chatlog-dstolkowski-clhoward-20220113-5edbf1db5e06.pdf",
+      "bytes": 57219,
+      "crc32": "83f1a2ed",
+      "sha256": "5edbf1db5e06c9a811cb9585d29175de604acbbdb6571c60f15b1a6cf090e7f1",
+      "repository_path": "usaid-files/documents/0081.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0081.txt"
+    },
+    {
+      "archive_path": "agency-notice-for-sec-ddi-drg-speaker-on-jan-5th-ed8588abaabc.pdf",
+      "bytes": 100910,
+      "crc32": "8dfa0ff1",
+      "sha256": "ed8588abaabc6c1d8c25bdb3c95e22c6911cf205463cbe66e4a45aa810e4d930",
+      "repository_path": "usaid-files/documents/0082.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0082.txt"
+    },
+    {
+      "archive_path": "chatlog-dstolkowski-dparzik-20220105-6ea73eb42171.pdf",
+      "bytes": 60956,
+      "crc32": "96730462",
+      "sha256": "6ea73eb42171b306a6d62525b2709248379d511546a682932bfcce1df4bba1b8",
+      "repository_path": "usaid-files/documents/0083.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0083.txt"
+    },
+    {
+      "archive_path": "gdi-d-rogers-usaid-1ea6d0865e8a.pdf",
+      "bytes": 9048323,
+      "crc32": "5c4146bb",
+      "sha256": "1ea6d0865e8a167caf517aea20a6854bf3aa89684794e6762bf93d989dbe37b3",
+      "repository_path": "usaid-files/documents/0084.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0084.txt"
+    },
+    {
+      "archive_path": "re-draft-notice-that-will-be-sent-to-all-usaid-sanitized-520c3aea4610.pdf",
+      "bytes": 143695,
+      "crc32": "3b79adcf",
+      "sha256": "520c3aea4610b8baa59cf28cfd0e4abc7559836e7ff4bd6470996a7399367268",
+      "repository_path": "usaid-files/documents/0085.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0085.txt"
+    },
+    {
+      "archive_path": "re-good-news-date-change-agency-wide-70aaceee78be.pdf",
+      "bytes": 86000,
+      "crc32": "cc6d839b",
+      "sha256": "70aaceee78be58e562ef5a94b6154e5ed13beeff7d7b7fdc11e2cc202115563a",
+      "repository_path": "usaid-files/documents/0086.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0086.txt"
+    },
+    {
+      "archive_path": "re-the-next-guest-speaker-for-sec-e1193ff0754a.pdf",
+      "bytes": 97602,
+      "crc32": "49873784",
+      "sha256": "e1193ff0754a3dba93d70aae5b6804a44ea630bed2e7aac5212340a48cfa7a65",
+      "repository_path": "usaid-files/documents/0087.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0087.txt"
+    },
+    {
+      "archive_path": "re-my-work-email-address-92f7846a8d0a.pdf",
+      "bytes": 90742,
+      "crc32": "4dace70c",
+      "sha256": "92f7846a8d0af7738309d3eae63678efbef72c1839b1b0c483f7f9eb3f025eca",
+      "repository_path": "usaid-files/documents/0088.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0088.txt"
+    },
+    {
+      "archive_path": "re-the-next-guest-speaker-cde738392940.pdf",
+      "bytes": 1539904,
+      "crc32": "ce2684c0",
+      "sha256": "cde7383929406b2212e3624cc6167a7e88bc1940302b13f84e95f7ff8e2fb023",
+      "repository_path": "usaid-files/documents/0089.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0089.txt"
+    },
+    {
+      "archive_path": "acan-bankrolling-bigotry-in-germany-5a51327c1df4.pdf",
+      "bytes": 307342,
+      "crc32": "d899cfac",
+      "sha256": "5a51327c1df44862ee03332feb5dff07cbd7a23c7f6de2e47cb4ccbf9bd29438",
+      "repository_path": "usaid-files/documents/0090.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0090.txt"
+    },
+    {
+      "archive_path": "disinformation-survey-ideas-e67eadc00a39.pdf",
+      "bytes": 60340,
+      "crc32": "7a388b71",
+      "sha256": "e67eadc00a390aa7c14d82addb8495a5ce627b8fe6efe38b3f07b62c168ee31b",
+      "repository_path": "usaid-files/documents/0091.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0091.txt"
+    },
+    {
+      "archive_path": "fmi-engagement-content-a-aid-e40fd4113259.pdf",
+      "bytes": 643427,
+      "crc32": "c78fd96c",
+      "sha256": "e40fd41132597e831e9338925e76af87e04a9430d210ad960f918901c6881fd0",
+      "repository_path": "usaid-files/documents/0092.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0092.txt"
+    },
+    {
+      "archive_path": "meta-contacts-d6bef7792eda.pdf",
+      "bytes": 127752,
+      "crc32": "7336167b",
+      "sha256": "d6bef7792eda3c2890549a34ec58afbc1491b8fdaac84501396d6bb1b44061bd",
+      "repository_path": "usaid-files/documents/0093.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0093.txt"
+    },
+    {
+      "archive_path": "re-tpp-response-92b4caab5539.pdf",
+      "bytes": 143867,
+      "crc32": "1e9f32c4",
+      "sha256": "92b4caab5539d91e5fe0e1d077da897f267ec2b1b83ccb84eaf0badd48a8b625",
+      "repository_path": "usaid-files/documents/0094.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0094.txt"
+    },
+    {
+      "archive_path": "re-follow-up-on-meta-tpp-internews-report-d196b7a2384b.pdf",
+      "bytes": 343945,
+      "crc32": "30cc5154",
+      "sha256": "d196b7a2384b7db25aab5a0763ca6d4b40b3872550a7a5b42abd415744e50d36",
+      "repository_path": "usaid-files/documents/0095.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0095.txt"
+    },
+    {
+      "archive_path": "04-09-24-briefer-for-daa-guilarte-meeting-with-meta-cam-097544194b54.pdf",
+      "bytes": 239423,
+      "crc32": "48154751",
+      "sha256": "097544194b54bf0960c7e5d97e7836b037168cd91b5e31d29d5c3d3c17bfc110",
+      "repository_path": "usaid-files/documents/0096.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0096.txt"
+    },
+    {
+      "archive_path": "readout-daa-guilarte-meeting-with-meta-da6c8b92c660.pdf",
+      "bytes": 75665,
+      "crc32": "0397911e",
+      "sha256": "da6c8b92c660bcf1e477431e76e733b785dba0dff10ffc23b3f5ab398a94f142",
+      "repository_path": "usaid-files/documents/0097.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0097.txt"
+    },
+    {
+      "archive_path": "re-ojo-any-asks-of-meta-facebook-mileydi-meets-w-meta-tomorrow-62283ea0bfe1.pdf",
+      "bytes": 175656,
+      "crc32": "e713deec",
+      "sha256": "62283ea0bfe1f84e1ac5c0240c41f6479b9d218ab433bf6dcf413e368c673678",
+      "repository_path": "usaid-files/documents/0098.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0098.txt"
+    },
+    {
+      "archive_path": "re-ads-for-by-csos-and-media-and-yt-issue-a6243bbdb0c4.pdf",
+      "bytes": 210934,
+      "crc32": "62d1f56a",
+      "sha256": "a6243bbdb0c4b566ea4947ea0098aab30f9e9440858667c7a97c436f7e53956e",
+      "repository_path": "usaid-files/documents/0099.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0099.txt"
+    },
+    {
+      "archive_path": "re-anthropic-23fda6519209.pdf",
+      "bytes": 65211,
+      "crc32": "4adf4073",
+      "sha256": "23fda65192095399b6792ac14d585b81f3440a05319d37c2ef6ff0d21eeeb56c",
+      "repository_path": "usaid-files/documents/0100.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0100.txt"
+    },
+    {
+      "archive_path": "quick-read-out-of-aid-meeting-with-youtube-neal-mohan-070b2968dffb.pdf",
+      "bytes": 65165,
+      "crc32": "bafe64e6",
+      "sha256": "070b2968dffbc91b0d0270a240d7bbea564985db3b6ac86c9e59eb12e86e7203",
+      "repository_path": "usaid-files/documents/0101.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0101.txt"
+    },
+    {
+      "archive_path": "re-meeting-request-administator-power-and-youtube-ceo-neal-mohan-at-davos-c6060c850594.pdf",
+      "bytes": 84592,
+      "crc32": "aa10715e",
+      "sha256": "c6060c8505940a0b1e76f7c1632f5d57c6f2657287234b0dd5e05f4fb2528a8d",
+      "repository_path": "usaid-files/documents/0102.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0102.txt"
+    },
+    {
+      "archive_path": "belarusian-independent-media-and-bigtech-briefing-paper-january-2024-0e5ea9adffff.pdf",
+      "bytes": 724750,
+      "crc32": "963bcf89",
+      "sha256": "0e5ea9adfffffc3effff889ef746090979ea7171cfdbaf94bffda2b76eacbc81",
+      "repository_path": "usaid-files/documents/0103.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0103.txt"
+    },
+    {
+      "archive_path": "re-follow-up-info-6d630143a352.pdf",
+      "bytes": 694450,
+      "crc32": "519527d1",
+      "sha256": "6d630143a352bbed27f4606206d74508bde60efa4c7fb4a7fd266537380dcca4",
+      "repository_path": "usaid-files/documents/0104.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0104.txt"
+    },
+    {
+      "archive_path": "re-in-dc-f5aa757b9dfc.pdf",
+      "bytes": 82285,
+      "crc32": "66de28a1",
+      "sha256": "f5aa757b9dfc6026f44c36d68221c267e17495a573206ca15e71deaccedee77d",
+      "repository_path": "usaid-files/documents/0105.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0105.txt"
+    },
+    {
+      "archive_path": "meta-speech-integrity-session-slides-81b05a94da3d.pdf",
+      "bytes": 88019,
+      "crc32": "a793e5dd",
+      "sha256": "81b05a94da3da762859f6d22b774651651c75192316f53c7530cddfd40a430b3",
+      "repository_path": "usaid-files/documents/0106.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0106.txt"
+    },
+    {
+      "archive_path": "2023-09-08-ata-belarusian-orgs-and-american-tech-companies-579e2d5dfdb3.pdf",
+      "bytes": 347282,
+      "crc32": "e90b072f",
+      "sha256": "579e2d5dfdb32db786a8ac2ef9b25d5c52ecffb39a0eee0099b6079d5f3d0036",
+      "repository_path": "usaid-files/documents/0107.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0107.txt"
+    },
+    {
+      "archive_path": "re-follow-up-on-trusted-partners-program-8dfff7a70a95.pdf",
+      "bytes": 124894,
+      "crc32": "9757d2bb",
+      "sha256": "8dfff7a70a95baf9eb3a9de48ffacc4e5debb02220dca5ccd4da778fcdbba5b4",
+      "repository_path": "usaid-files/documents/0108.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0108.txt"
+    },
+    {
+      "archive_path": "fwd-thank-you-and-next-steps-from-today-s-call-c2cd49d4575d.pdf",
+      "bytes": 1214947,
+      "crc32": "8d5fb3ee",
+      "sha256": "c2cd49d4575d929c951951e3ada003dcb367dbe25b984d1cdbe971f2fafd64ca",
+      "repository_path": "usaid-files/documents/0109.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0109.txt"
+    },
+    {
+      "archive_path": "5a-e-e-response-to-usaid-engagement-on-tech-sanctions-on-russia-june-20-2023-sp-comments-redacted-4eb198c8ca50.pdf",
+      "bytes": 69391,
+      "crc32": "7c7a719e",
+      "sha256": "4eb198c8ca50299d850d7bf6cd3680d7791e7cc8a3122f397f336220292514b5",
+      "repository_path": "usaid-files/documents/0110.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0110.txt"
+    },
+    {
+      "archive_path": "re-follow-up-on-usaid-lac-planning-around-rightscon-7b9a58517239.pdf",
+      "bytes": 1462628,
+      "crc32": "6939a731",
+      "sha256": "7b9a58517239ad62536366fbe1558eedb40ee13262cfb8e9fe7603956eb62128",
+      "repository_path": "usaid-files/documents/0111.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0111.txt"
+    },
+    {
+      "archive_path": "notes-from-youtube-call-on-violence-and-atrocity-prevention-april-20-2023-ede56beb6bff.pdf",
+      "bytes": 1338900,
+      "crc32": "6bebe258",
+      "sha256": "ede56beb6bff8e9cacfafe654d7cab9dcd18a6eef7d119301c037f70f7cd39ee",
+      "repository_path": "usaid-files/documents/0112.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0112.txt"
+    },
+    {
+      "archive_path": "draft-agenda-and-potential-talking-points-for-me-1zytoq9itpfliytxltyybmvyzsxzcddzxce7p8b-wrze-054a6b556c5f.pdf",
+      "bytes": 470179,
+      "crc32": "4a266e9c",
+      "sha256": "054a6b556c5f208b20642409130c8fa28947a838a74724e710d023bf719ec24a",
+      "repository_path": "usaid-files/documents/0113.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0113.txt"
+    },
+    {
+      "archive_path": "re-invite-for-administrator-power-dinner-with-neal-mohan-head-of-youtube-march-29-0131b562c494.pdf",
+      "bytes": 344376,
+      "crc32": "48203fcd",
+      "sha256": "0131b562c49471fef52b4e87b960df84f49e8834d2cd9bf1d1d75a616817c3c6",
+      "repository_path": "usaid-files/documents/0114.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0114.txt"
+    },
+    {
+      "archive_path": "second-summit-for-democracy-social-media-call-to-action-influencer-campaign-b624ca62da47.pdf",
+      "bytes": 820920,
+      "crc32": "77ab9f94",
+      "sha256": "b624ca62da47cdf120438f748899401c65da16e2fd881bd85a5a6853387eee31",
+      "repository_path": "usaid-files/documents/0115.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0115.txt"
+    },
+    {
+      "archive_path": "re-elections-coordination-met-usaid-guatemala-476b1b8a616e.pdf",
+      "bytes": 326333,
+      "crc32": "4e0ae65a",
+      "sha256": "476b1b8a616e46e1a7366f6091ec95e51c1ac0ce23992d6d98d2c8415d1ef911",
+      "repository_path": "usaid-files/documents/0116.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0116.txt"
+    },
+    {
+      "archive_path": "re-meeting-at-meta-hq-26dffcc17543.pdf",
+      "bytes": 385424,
+      "crc32": "7d32904e",
+      "sha256": "26dffcc17543445e825edcbb2e7de42266a1e0753018fe61fee4156d7feb3d2f",
+      "repository_path": "usaid-files/documents/0117.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0117.txt"
+    },
+    {
+      "archive_path": "re-sub-ipc-on-tech-atrocity-prevention-key-events-5785a18b94be.pdf",
+      "bytes": 2399975,
+      "crc32": "c5cc0793",
+      "sha256": "5785a18b94be135f5d0822e0b2e504088944048e9da227a903563b74673903c6",
+      "repository_path": "usaid-files/documents/0118.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0118.txt"
+    },
+    {
+      "archive_path": "re-meeting-to-discuss-digital-democracy-and-the-summit-for-democracy-8c0bdae65e6f.pdf",
+      "bytes": 642314,
+      "crc32": "bb6d9775",
+      "sha256": "8c0bdae65e6fc63fa4c0d07185b2e0b94018ec93f034efa9066a8b3b527e88f4",
+      "repository_path": "usaid-files/documents/0119.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0119.txt"
+    },
+    {
+      "archive_path": "fwd-external-fwd-follow-up-youtube-nsc-sync-on-russia-f4c548af1b30.pdf",
+      "bytes": 270734,
+      "crc32": "30eaa360",
+      "sha256": "f4c548af1b3024ad5865586a437e8533efcabdfc8605b78cc4ba4cfb4284476e",
+      "repository_path": "usaid-files/documents/0120.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0120.txt"
+    },
+    {
+      "archive_path": "re-introduction-antigone-davis-meta-mattito-watson-usaid-e9abe93942a2.pdf",
+      "bytes": 50446,
+      "crc32": "fd98d779",
+      "sha256": "e9abe93942a2e8675e56c98e03db147f78a04e5936b5644ffd7bed7196ce90d2",
+      "repository_path": "usaid-files/documents/0121.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0121.txt"
+    },
+    {
+      "archive_path": "re-making-a-connection-mic-and-meta-6f7e653a95a4.pdf",
+      "bytes": 353322,
+      "crc32": "1164697f",
+      "sha256": "6f7e653a95a44423b65b2b3a86ec6953279423f37d09bbe0c83da9cb202acf30",
+      "repository_path": "usaid-files/documents/0122.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0122.txt"
+    },
+    {
+      "archive_path": "call-with-meta-on-monday-6cb211da9fe2.pdf",
+      "bytes": 1788478,
+      "crc32": "aca9f318",
+      "sha256": "6cb211da9fe2c0e8b44f14e103f5fd1a214f287501e8e2a0320d3ae320925e40",
+      "repository_path": "usaid-files/documents/0123.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0123.txt"
+    },
+    {
+      "archive_path": "fwd-readout-12-7-alphabet-global-election-protection-lessons-learned-and-future-efforts-brief-03ba8d00e6d8.pdf",
+      "bytes": 156959,
+      "crc32": "0f7ea0c1",
+      "sha256": "03ba8d00e6d85ed25995515ab914877453a5fc02bd6d5856e1f56dd4fe24f971",
+      "repository_path": "usaid-files/documents/0124.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0124.txt"
+    },
+    {
+      "archive_path": "fwd-from-the-wwu-b4a797cca9c9.pdf",
+      "bytes": 109272,
+      "crc32": "bec72c15",
+      "sha256": "b4a797cca9c90a21a0d88499db573b4f8dd5298a5031d8092de1491517236f4b",
+      "repository_path": "usaid-files/documents/0125.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0125.txt"
+    },
+    {
+      "archive_path": "12072022-alphabet-global-election-protection-efforts-and-lessons-learned-3fec5811f9a7.pdf",
+      "bytes": 291719,
+      "crc32": "dbca829a",
+      "sha256": "3fec5811f9a7745de2a22702551f2139ed26ceea677d6ea2aa30a0a4e58b8b91",
+      "repository_path": "usaid-files/documents/0126.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0126.txt"
+    },
+    {
+      "archive_path": "room-update-alphabet-brief-election-security-and-lessons-learned-redacted-41f5a1872fc8.pdf",
+      "bytes": 142581,
+      "crc32": "9b54cde7",
+      "sha256": "41f5a1872fc82ddb20ea56e57d64d1710348202b38ebe490c8668069f38f01f9",
+      "repository_path": "usaid-files/documents/0127.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0127.txt"
+    },
+    {
+      "archive_path": "re-short-fuse-fct-fb-page-inciting-threats-854316312bc1.pdf",
+      "bytes": 338349,
+      "crc32": "5db0efef",
+      "sha256": "854316312bc105dbea14df6e81231ca24fc922e0ab2a29aedde56cd66e3ecef7",
+      "repository_path": "usaid-files/documents/0128.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0128.txt"
+    },
+    {
+      "archive_path": "re-introduction-re-industry-support-to-fact-checking-and-grass-roots-efforts-to-counter-disinformation-and-malign-influence-around-the-world-0b71964ceac4.pdf",
+      "bytes": 143229,
+      "crc32": "d7d53893",
+      "sha256": "0b71964ceac43abeae5923dfe2f870f46146a8e0f190bcd87f2c7b138193f9bc",
+      "repository_path": "usaid-files/documents/0129.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0129.txt"
+    },
+    {
+      "archive_path": "re-meta-eastern-europe-contact-3177031ca369.pdf",
+      "bytes": 286261,
+      "crc32": "5134a014",
+      "sha256": "3177031ca369769ec59073bcf43627560a574ad405f47cf15da5441e268dbc8a",
+      "repository_path": "usaid-files/documents/0130.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0130.txt"
+    },
+    {
+      "archive_path": "re-escobari-meta-follow-up-41383ff5eb97.pdf",
+      "bytes": 2671839,
+      "crc32": "2932e1f8",
+      "sha256": "41383ff5eb97825d57620f523c3dd6c15f4be6de1b27af0de9bb7e8a3497e845",
+      "repository_path": "usaid-files/documents/0131.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0131.txt"
+    },
+    {
+      "archive_path": "u-s-ambassador-in-guatemala-2b8f885b99f1.pdf",
+      "bytes": 83103,
+      "crc32": "e7deabbe",
+      "sha256": "2b8f885b99f1e893211ad31a4d68a7aaa0e94e40387153870497d250fb5dd437",
+      "repository_path": "usaid-files/documents/0132.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0132.txt"
+    },
+    {
+      "archive_path": "re-questions-for-wednesday-october-26-panel-on-closing-civic-space-980e5ed1d7c3.pdf",
+      "bytes": 124676,
+      "crc32": "f6a1c433",
+      "sha256": "980e5ed1d7c386e85e6f9eb9d0eecf20c79381215fea6e12a88668a360e161d6",
+      "repository_path": "usaid-files/documents/0133.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0133.txt"
+    },
+    {
+      "archive_path": "re-proposed-sudan-training-participants-2ba49dc5bedd.pdf",
+      "bytes": 71977,
+      "crc32": "cb5f6133",
+      "sha256": "2ba49dc5bedd757aacc10ee457193abb8c5ca4d9d85eba31c24d17778077ae28",
+      "repository_path": "usaid-files/documents/0134.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0134.txt"
+    },
+    {
+      "archive_path": "connecting-on-meta-hria-35062db03c76.pdf",
+      "bytes": 48638,
+      "crc32": "2d75e3a8",
+      "sha256": "35062db03c766dd967408e38b862c341c89f8f28ab28a0839fcbc77d0fff03a6",
+      "repository_path": "usaid-files/documents/0135.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0135.txt"
+    },
+    {
+      "archive_path": "proposed-libyan-training-participants-51d168c3d6ca.pdf",
+      "bytes": 59231,
+      "crc32": "0daf5012",
+      "sha256": "51d168c3d6cadeaf0a54aa893ae5ddb0fd574c6499fc169080d563621ab855b2",
+      "repository_path": "usaid-files/documents/0136.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0136.txt"
+    },
+    {
+      "archive_path": "re-usaid-youtube-call-to-discuss-creator-list-c8ec72be49a9.pdf",
+      "bytes": 283034,
+      "crc32": "ff94cb58",
+      "sha256": "c8ec72be49a987c97b5a4350543e7a380483e8ec2090d48aebc1fa943dc71777",
+      "repository_path": "usaid-files/documents/0137.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0137.txt"
+    },
+    {
+      "archive_path": "re-meeting-request-ayesha-hashem-head-of-meta-s-afghanistan-policy-8b57aac23a54.pdf",
+      "bytes": 546608,
+      "crc32": "4bf508a7",
+      "sha256": "8b57aac23a545c036113a51e2ed2c8a40b1ecb95dfdc633d78711235ce8be9f0",
+      "repository_path": "usaid-files/documents/0138.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0138.txt"
+    },
+    {
+      "archive_path": "fwd-fysa-follow-up-meta-fb-points-of-contact-and-trainings-263d8d3d7784.pdf",
+      "bytes": 369669,
+      "crc32": "d7392233",
+      "sha256": "263d8d3d77847d41794cd741c325958ea17d8ef4bfc1c5d17235536e0c6b647f",
+      "repository_path": "usaid-files/documents/0139.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0139.txt"
+    },
+    {
+      "archive_path": "re-potential-synergies-with-youtube-e1880c92fa92.pdf",
+      "bytes": 314104,
+      "crc32": "5ed0c436",
+      "sha256": "e1880c92fa920e8132f97c2876bcb5c73c167e1a2f97bc0f46d6c0a814e87fef",
+      "repository_path": "usaid-files/documents/0140.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0140.txt"
+    },
+    {
+      "archive_path": "re-meeting-with-a-meta-facebook-representative-2ce2281c5a3b.pdf",
+      "bytes": 212632,
+      "crc32": "efa993fc",
+      "sha256": "2ce2281c5a3b188f0e9da73f7acfcdfff0c9919ed5e20fcd3b2b1f00dc792109",
+      "repository_path": "usaid-files/documents/0141.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0141.txt"
+    },
+    {
+      "archive_path": "re-potential-synergies-with-youtube-20220921-3d42b567c700.pdf",
+      "bytes": 326811,
+      "crc32": "e66032e7",
+      "sha256": "3d42b567c7002c6d5c7cb13533668c2cf2648555677f67922ea9cf0a9f5b36cb",
+      "repository_path": "usaid-files/documents/0142.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0142.txt"
+    },
+    {
+      "archive_path": "re-coms-training-with-yt-cacbdc9abac1.pdf",
+      "bytes": 75590,
+      "crc32": "8151ffcd",
+      "sha256": "cacbdc9abac18cc85b011e4f86a17841e55d158e1cf0b545a89eae5cac165e3e",
+      "repository_path": "usaid-files/documents/0143.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0143.txt"
+    },
+    {
+      "archive_path": "re-tomorrow-s-meeting-f404b2d2d3a2.pdf",
+      "bytes": 63644,
+      "crc32": "5a9dca11",
+      "sha256": "f404b2d2d3a2d8c8e496b474f065d3a25f1afc60b3351bdc2f05da186cff76bd",
+      "repository_path": "usaid-files/documents/0144.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0144.txt"
+    },
+    {
+      "archive_path": "re-call-on-jigsaw-s-anti-disinformation-pilot-project-1410089e8177.pdf",
+      "bytes": 63714,
+      "crc32": "3233e440",
+      "sha256": "1410089e81770f06e2497e52afacb56881b6d7beb13bd436175ec4a76644d43a",
+      "repository_path": "usaid-files/documents/0145.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0145.txt"
+    },
+    {
+      "archive_path": "re-looking-for-a-poc-7df53b882944.pdf",
+      "bytes": 175444,
+      "crc32": "fe615f9d",
+      "sha256": "7df53b882944bbfe5d2899f403b2eb0345c814fa3195ad09a07497709fe010ef",
+      "repository_path": "usaid-files/documents/0146.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0146.txt"
+    },
+    {
+      "archive_path": "re-youtube-trusted-flagger-program-bb06619dab57.pdf",
+      "bytes": 152737,
+      "crc32": "48bbd29f",
+      "sha256": "bb06619dab5781afebdc3d63d4a21b762de853adbf0b273a7fc7c6c741c3875b",
+      "repository_path": "usaid-files/documents/0147.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0147.txt"
+    },
+    {
+      "archive_path": "sudan-facebook-post-removal-request-981da90fd94e.pdf",
+      "bytes": 97803,
+      "crc32": "aaebb8a8",
+      "sha256": "981da90fd94e7f547fcebdf49ea72938e3b0f95d0b15f4a26b6ceb05a9990498",
+      "repository_path": "usaid-files/documents/0148.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0148.txt"
+    },
+    {
+      "archive_path": "chatlog-vzakem-jowalsh-20220812-7a2c7f0bd427.pdf",
+      "bytes": 199665,
+      "crc32": "30ba612c",
+      "sha256": "7a2c7f0bd427c4bfb2f46af2470e7a59c96833c50b2b4139aa8abd1d002a7ad6",
+      "repository_path": "usaid-files/documents/0149.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0149.txt"
+    },
+    {
+      "archive_path": "re-heads-up-a-few-partnership-possibilities-0781bdbbcad7.pdf",
+      "bytes": 62926,
+      "crc32": "bb62f82e",
+      "sha256": "0781bdbbcad74e396746664048d33fbcc7c2a6337d3c13a045b16db08a07865e",
+      "repository_path": "usaid-files/documents/0150.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0150.txt"
+    },
+    {
+      "archive_path": "re-meta-report-copy-post-elections-2022-c30328e48592.pdf",
+      "bytes": 118171,
+      "crc32": "72e7b324",
+      "sha256": "c30328e485924fffc1c0e076a846102469e35209a866fb00a9094b30d024081b",
+      "repository_path": "usaid-files/documents/0151.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0151.txt"
+    },
+    {
+      "archive_path": "2022-ph-post-elections-press-handout-1-1-5b093c6642cc.pdf",
+      "bytes": 515393,
+      "crc32": "ef5b0c2b",
+      "sha256": "5b093c6642ccc6e2bb46f0c858e39acc26212a4b8d2ca934dddf20295c828b0f",
+      "repository_path": "usaid-files/documents/0152.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0152.txt"
+    },
+    {
+      "archive_path": "re-usaid-youtube-call-on-creative-cohorts-concept-cc7c58234026.pdf",
+      "bytes": 66326,
+      "crc32": "e36875a5",
+      "sha256": "cc7c582340260d55b25c2c7fbf169910a5321826a73853981bf7456a5d03763e",
+      "repository_path": "usaid-files/documents/0153.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0153.txt"
+    },
+    {
+      "archive_path": "re-follow-up-qs-20220801-39ce767e7201.pdf",
+      "bytes": 72048,
+      "crc32": "bccdbf83",
+      "sha256": "39ce767e72013d28078e1bcf08a9872b01df699ab0c0b2ca5c47faff59a28ac1",
+      "repository_path": "usaid-files/documents/0154.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0154.txt"
+    },
+    {
+      "archive_path": "re-youtube-14de316dea29.pdf",
+      "bytes": 128889,
+      "crc32": "697adb4c",
+      "sha256": "14de316dea29de044eed19b47ceb060b379896bcab40f8693b6fe7763dcbf849",
+      "repository_path": "usaid-files/documents/0155.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0155.txt"
+    },
+    {
+      "archive_path": "re-connecting-in-my-new-capacity-c15e40442a3d.pdf",
+      "bytes": 200594,
+      "crc32": "ef22daa1",
+      "sha256": "c15e40442a3d91f2c46c8c31c61bff2654ab3daa36a543ef7d7f6fcfc5741eb0",
+      "repository_path": "usaid-files/documents/0156.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0156.txt"
+    },
+    {
+      "archive_path": "re-support-with-paid-promotion-on-yt-ff5d978c422a.pdf",
+      "bytes": 65338,
+      "crc32": "5f9a73a5",
+      "sha256": "ff5d978c422a5072e2fae3f796da61d501a5d24a53697f9b2ef5e3bfe2f18726",
+      "repository_path": "usaid-files/documents/0157.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0157.txt"
+    },
+    {
+      "archive_path": "re-follow-up-briefing-de3f4a9a0681.pdf",
+      "bytes": 954512,
+      "crc32": "0e913629",
+      "sha256": "de3f4a9a0681c73d2409803636e484ef33520d8899c3a230b021b2cec2890a30",
+      "repository_path": "usaid-files/documents/0158.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0158.txt"
+    },
+    {
+      "archive_path": "re-follow-up-bed1391b3924.pdf",
+      "bytes": 689610,
+      "crc32": "0603f818",
+      "sha256": "bed1391b392416cfa863ec996ae7286e22a32ff67f1ab56b91ea0c223b1f4071",
+      "repository_path": "usaid-files/documents/0159.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0159.txt"
+    },
+    {
+      "archive_path": "re-tip-usaid-mou-status-and-next-steps-cf0db83c36e2.pdf",
+      "bytes": 372413,
+      "crc32": "c49573b0",
+      "sha256": "cf0db83c36e268008c629e9d83d812605d74c445dce8ea322b459918701aa860",
+      "repository_path": "usaid-files/documents/0160.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0160.txt"
+    },
+    {
+      "archive_path": "re-urgent-request-remove-posts-threatening-ndi-libya-partner-on-facebook-2b66260b6774.pdf",
+      "bytes": 384521,
+      "crc32": "5ecc8bbb",
+      "sha256": "2b66260b6774dd45f1c4de68c8e02acc6a82905f8422d285764c74c2fd67003a",
+      "repository_path": "usaid-files/documents/0161.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0161.txt"
+    },
+    {
+      "archive_path": "re-you-tube-creative-cohorts-and-opportunities-for-lac-1ec4533c54f8.pdf",
+      "bytes": 169844,
+      "crc32": "0a72103c",
+      "sha256": "1ec4533c54f8f4091cac3e2b831704532a0a0484e34fbf1365571e7d438d5e30",
+      "repository_path": "usaid-files/documents/0162.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0162.txt"
+    },
+    {
+      "archive_path": "re-connecting-google-usaid-594ae9e71e5f.pdf",
+      "bytes": 112120,
+      "crc32": "c4673049",
+      "sha256": "594ae9e71e5fc7c399928bb5ec0c0946c76fcdb13cfa3ae4a655dcb251782959",
+      "repository_path": "usaid-files/documents/0163.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0163.txt"
+    },
+    {
+      "archive_path": "re-follow-up-qs-f3e785b8f3a2.pdf",
+      "bytes": 56190,
+      "crc32": "2f28b825",
+      "sha256": "f3e785b8f3a280d8460a83a63b39b4a1a15c7aa9e892a958e3edd94945206630",
+      "repository_path": "usaid-files/documents/0164.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0164.txt"
+    },
+    {
+      "archive_path": "re-out-brief-and-next-steps-from-our-meeting-with-yt-eedc4415d9d9.pdf",
+      "bytes": 130627,
+      "crc32": "b45d11e0",
+      "sha256": "eedc4415d9d93f0cfcf32a46a7a2a2ddd3e3eef9c699e5cc20c7e17f86a83864",
+      "repository_path": "usaid-files/documents/0165.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0165.txt"
+    },
+    {
+      "archive_path": "chatlog-vzakem-jowalsh-20220712-e595433faa4e.pdf",
+      "bytes": 201698,
+      "crc32": "41e4bcbc",
+      "sha256": "e595433faa4e3d2e9bf85378ccf0af3c70fe53a99c8274370a159ad2c8f5ec46",
+      "repository_path": "usaid-files/documents/0166.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0166.txt"
+    },
+    {
+      "archive_path": "signed-by-usaid-usaid-tip-mou-final-df857f2ed447.pdf",
+      "bytes": 114415,
+      "crc32": "9fd08349",
+      "sha256": "df857f2ed44767e8897ce954b62c9f92b1add93d537aa2202846fc805d0b06df",
+      "repository_path": "usaid-files/documents/0167.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0167.txt"
+    },
+    {
+      "archive_path": "re-mou-with-usaid-fe7b3ff2faf2.pdf",
+      "bytes": 539264,
+      "crc32": "a2d6cd4d",
+      "sha256": "fe7b3ff2faf2ad47f7683cfa5fbf3e9cfd68d3cda1c0bb15def15e169250e8d5",
+      "repository_path": "usaid-files/documents/0168.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0168.txt"
+    },
+    {
+      "archive_path": "university-challenge-final-df88371d332b.pdf",
+      "bytes": 86437,
+      "crc32": "e0779f00",
+      "sha256": "df88371d332ba39ef7ef4533629645dcd61b860c808575994f5fea156007d1d1",
+      "repository_path": "usaid-files/documents/0169.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0169.txt"
+    },
+    {
+      "archive_path": "re-usaid-google-meeting-follow-up-cf25865376d6.pdf",
+      "bytes": 241420,
+      "crc32": "9222fc5b",
+      "sha256": "cf25865376d6a13501cef36c212804182056e7491bde92b9fed1db0a7dccdbd8",
+      "repository_path": "usaid-files/documents/0170.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0170.txt"
+    },
+    {
+      "archive_path": "re-summit-of-americas-9dd45b91529d.pdf",
+      "bytes": 334658,
+      "crc32": "794ee036",
+      "sha256": "9dd45b91529d9a3154c229aa516d2dc650f578882fb84c0a64594f26a5768e7b",
+      "repository_path": "usaid-files/documents/0171.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0171.txt"
+    },
+    {
+      "archive_path": "re-usaid-delegation-4172ea468ca1.pdf",
+      "bytes": 55932,
+      "crc32": "29de166f",
+      "sha256": "4172ea468ca138f27be3bb0f3f03a5ac1ba3a02eaca3edde833773e87ad6770c",
+      "repository_path": "usaid-files/documents/0172.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0172.txt"
+    },
+    {
+      "archive_path": "usaid-disinformation-research-partners-in-ukraine-and-the-region-f9f8e7516a4e.pdf",
+      "bytes": 183542,
+      "crc32": "2a74a238",
+      "sha256": "f9f8e7516a4e81eeca7bfb6fc968aad465c45fd892ea255c1439086516661a10",
+      "repository_path": "usaid-files/documents/0173.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0173.txt"
+    },
+    {
+      "archive_path": "usaid-follow-up-questions-for-google-2b9d0cae4733.pdf",
+      "bytes": 185352,
+      "crc32": "3adf9fb9",
+      "sha256": "2b9d0cae4733beae76522c9eb797a232a7e98bd9f18a20b5e838b738eaaea822",
+      "repository_path": "usaid-files/documents/0174.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0174.txt"
+    },
+    {
+      "archive_path": "re-usaid-meta-coordination-a42a3070cedf.pdf",
+      "bytes": 66100,
+      "crc32": "22092f3a",
+      "sha256": "a42a3070cedfc0729533aab2d084bfaae156b10f9ecc49d6ac1d2b3e3fe41d25",
+      "repository_path": "usaid-files/documents/0175.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0175.txt"
+    },
+    {
+      "archive_path": "re-usaid-presentation-april-tech-breakfast-93e918551dfa.pdf",
+      "bytes": 207242,
+      "crc32": "999e88e9",
+      "sha256": "93e918551dfa6516f78b2ec64dca02be6713a7de18c49baf67a15119dba7e66a",
+      "repository_path": "usaid-files/documents/0176.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0176.txt"
+    },
+    {
+      "archive_path": "re-twitter-spaces-event-w-samantha-power-d85574b9c4b0.pdf",
+      "bytes": 195048,
+      "crc32": "39f0aae9",
+      "sha256": "d85574b9c4b04e02608597dacc60a010070c328e17d181042837a241d4de0533",
+      "repository_path": "usaid-files/documents/0177.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0177.txt"
+    },
+    {
+      "archive_path": "re-usaid-follow-up-information-on-key-iniatives-2f60cdf87439.pdf",
+      "bytes": 258689,
+      "crc32": "c98bc20a",
+      "sha256": "2f60cdf87439b4b9b09163e31a11e4dc799a06b64aa5fb4d7029b8162816b070",
+      "repository_path": "usaid-files/documents/0178.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0178.txt"
+    },
+    {
+      "archive_path": "re-meeting-request-usaid-administrator-samantha-power-nick-clegg-fb45c1af05fe.pdf",
+      "bytes": 1369003,
+      "crc32": "cf8daff4",
+      "sha256": "fb45c1af05feba75ebc712a1eec03bbe23472e8278a3c297ba182b403aa200af",
+      "repository_path": "usaid-files/documents/0179.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0179.txt"
+    },
+    {
+      "archive_path": "re-slovakia-disinfo-8ceaf087c12f.pdf",
+      "bytes": 94731,
+      "crc32": "2cf8dae6",
+      "sha256": "8ceaf087c12f0dba2724437bed9775627f74649483fbc3de14b69d800bb67655",
+      "repository_path": "usaid-files/documents/0180.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0180.txt"
+    },
+    {
+      "archive_path": "re-fb-response-to-atty-vic-080833351cc9.pdf",
+      "bytes": 71435,
+      "crc32": "940e02f3",
+      "sha256": "080833351cc9d1dc29276086ceb53e18339e0974d4d0311dd40a5ef74535733b",
+      "repository_path": "usaid-files/documents/0181.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0181.txt"
+    },
+    {
+      "archive_path": "fwd-thank-you-and-info-on-brazil-misinfo-d1239adc435d.pdf",
+      "bytes": 112976,
+      "crc32": "1f68b359",
+      "sha256": "d1239adc435de169ec734f0c5aa74f0a0efea1a82d8d161bfee436028874d40e",
+      "repository_path": "usaid-files/documents/0182.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0182.txt"
+    },
+    {
+      "archive_path": "re-introduction-from-facebook-philippines-c1523cb18d44.pdf",
+      "bytes": 285678,
+      "crc32": "3b8e5348",
+      "sha256": "c1523cb18d44debcf284544f518b245043138b8c4df57d577786cdb106cb80b7",
+      "repository_path": "usaid-files/documents/0183.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0183.txt"
+    },
+    {
+      "archive_path": "invitation-usaid-meta-re-trusted-partners-and-ukraine-thu-mar-31-2022-3-30pm-4-30pm-ast-12e594ae7e63.pdf",
+      "bytes": 143945,
+      "crc32": "1a864985",
+      "sha256": "12e594ae7e63ced15640d3b8c356510c61e719cb5779a18f0092ad7d7792eee6",
+      "repository_path": "usaid-files/documents/0184.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0184.txt"
+    },
+    {
+      "archive_path": "re-trusted-partners-2b36e5762003.pdf",
+      "bytes": 395403,
+      "crc32": "2f5e5dac",
+      "sha256": "2b36e57620032d42b148a42a864ff8869e6a37566cf20f681682dd0ff4280ebc",
+      "repository_path": "usaid-files/documents/0185.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0185.txt"
+    },
+    {
+      "archive_path": "responding-to-social-media-targeting-2022-03-30-82a8e807d1eb.pdf",
+      "bytes": 355972,
+      "crc32": "61a8948d",
+      "sha256": "82a8e807d1eb06cdbc600bbdf823e6d67b9dfcd908b25b8c5ed2e94be64d494f",
+      "repository_path": "usaid-files/documents/0186.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0186.txt"
+    },
+    {
+      "archive_path": "re-canceled-meta-usaid-re-trusted-partners-program-redacted-c914bfdf660f.pdf",
+      "bytes": 60049,
+      "crc32": "1c0febc3",
+      "sha256": "c914bfdf660f29ff59ff15806afeb27553b523296c1ec75630e88cc6530749fa",
+      "repository_path": "usaid-files/documents/0187.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0187.txt"
+    },
+    {
+      "archive_path": "re-usaid-and-digital-evidence-in-ukraine-2f6fe82f4b83.pdf",
+      "bytes": 456594,
+      "crc32": "60f903c4",
+      "sha256": "2f6fe82f4b8303ecdf8f67f23df8389e0e02a6e38b0844872bd123fcb6ebb15f",
+      "repository_path": "usaid-files/documents/0188.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0188.txt"
+    },
+    {
+      "archive_path": "re-usaid-x-lf-x-fb-indonesia-pse-accelerator-platform-discussion-150c5ba33619.pdf",
+      "bytes": 498451,
+      "crc32": "ce06c963",
+      "sha256": "150c5ba33619a09a56785ffe25d2d7354e8b13740f82cf24d1103eb305086879",
+      "repository_path": "usaid-files/documents/0189.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0189.txt"
+    },
+    {
+      "archive_path": "re-thanks-for-the-discussion-d784a718202f.pdf",
+      "bytes": 72851,
+      "crc32": "5d4d28fe",
+      "sha256": "d784a718202fe05ff57d17c1af1626acbb4c5defd924f0084f3baf1a372f9689",
+      "repository_path": "usaid-files/documents/0190.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0190.txt"
+    },
+    {
+      "archive_path": "brazil-fta-youtube-white-paper-485524789f38.pdf",
+      "bytes": 191114,
+      "crc32": "a3371bcc",
+      "sha256": "485524789f383e0ba2e06734a89b81e3818ace418a0fda42ed5e939366951ee7",
+      "repository_path": "usaid-files/documents/0191.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0191.txt"
+    },
+    {
+      "archive_path": "re-meeting-with-meta-today-78eba864de45.pdf",
+      "bytes": 194961,
+      "crc32": "c5992dd4",
+      "sha256": "78eba864de45dc8b4e2d2a9837d5c98fe9889f462b8e57c3c640d2f5536d030a",
+      "repository_path": "usaid-files/documents/0192.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0192.txt"
+    },
+    {
+      "archive_path": "connecting-on-northern-triangle-426f59a4d932.pdf",
+      "bytes": 37329,
+      "crc32": "9ab45b33",
+      "sha256": "426f59a4d932ae570dcef9344e3d6c1fa1d423c5dd6a8bb731387dc7b04f8ba6",
+      "repository_path": "usaid-files/documents/0193.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0193.txt"
+    },
+    {
+      "archive_path": "readout-a-aid-meeting-with-microsoft-ceo-d5ab8871045f.pdf",
+      "bytes": 138674,
+      "crc32": "756fc9ca",
+      "sha256": "d5ab8871045f6181ebefe1c8b4f2c7f73f54b74835d547b65318f8600e2d4c6a",
+      "repository_path": "usaid-files/documents/0194.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0194.txt"
+    },
+    {
+      "archive_path": "re-for-drafting-a-aid-mtg-w-microsoft-president-baeb2310e344.pdf",
+      "bytes": 1063996,
+      "crc32": "521684ac",
+      "sha256": "baeb2310e3447838588ba729490bce0b665a362af48832f3c2a76ad5090f28d2",
+      "repository_path": "usaid-files/documents/0195.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0195.txt"
+    },
+    {
+      "archive_path": "re-michael-camilleri-a8a60b17fdf0.pdf",
+      "bytes": 60199,
+      "crc32": "54dc52b1",
+      "sha256": "a8a60b17fdf023302b92a3497ccdfdf80fea9f8d53f84b1623de335a35934b58",
+      "repository_path": "usaid-files/documents/0196.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0196.txt"
+    },
+    {
+      "archive_path": "re-introduction-a59819a42ba6.pdf",
+      "bytes": 1007313,
+      "crc32": "0cb88874",
+      "sha256": "a59819a42ba6831b3dad7b8f49d416556e47bde4c07659badd2ccf31593c503c",
+      "repository_path": "usaid-files/documents/0197.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0197.txt"
+    },
+    {
+      "archive_path": "re-facebook-training-ce382991c2b6.pdf",
+      "bytes": 81543,
+      "crc32": "6051518d",
+      "sha256": "ce382991c2b6b32ef6bac4cb32fe694f2c37624b840a74df03937e580ee71125",
+      "repository_path": "usaid-files/documents/0198.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0198.txt"
+    },
+    {
+      "archive_path": "re-connecting-oti-ethiopia-with-twitter-158a650a69d0.pdf",
+      "bytes": 70374,
+      "crc32": "797d7b56",
+      "sha256": "158a650a69d02ee45519dd6b4d630a3b472add9122b6b640d6d99bea001e7246",
+      "repository_path": "usaid-files/documents/0199.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0199.txt"
+    },
+    {
+      "archive_path": "re-connecting-whitney-shaarik-7a8b073300de.pdf",
+      "bytes": 152003,
+      "crc32": "4b612f0a",
+      "sha256": "7a8b073300de709bd727c7128c1fc42c5439cb89f12ce0e3109a83dbb61c4c07",
+      "repository_path": "usaid-files/documents/0200.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0200.txt"
+    },
+    {
+      "archive_path": "covid-response-priorities-involving-the-private-sector-120c3804ba22.pdf",
+      "bytes": 67750,
+      "crc32": "762df786",
+      "sha256": "120c3804ba22b8ff01b59a83c85f9238cdf63114e86e8f16154cd3fffb5639ae",
+      "repository_path": "usaid-files/documents/0201.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0201.txt"
+    },
+    {
+      "archive_path": "re-time-to-chat-6e23500e8d45.pdf",
+      "bytes": 55491,
+      "crc32": "33d0ae14",
+      "sha256": "6e23500e8d452df0ea326bbb4148463a35603d005daa39df1998225de61188fe",
+      "repository_path": "usaid-files/documents/0202.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0202.txt"
+    },
+    {
+      "archive_path": "follow-up-on-central-america-c753ae62ec0d.pdf",
+      "bytes": 48869,
+      "crc32": "c39a3fbb",
+      "sha256": "c753ae62ec0dfb26f960af491cb42c30b59e36f56ceeeaec5f57e98901599679",
+      "repository_path": "usaid-files/documents/0203.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0203.txt"
+    },
+    {
+      "archive_path": "re-usaid-international-digital-democracy-initiative-6024b9c59f9e.pdf",
+      "bytes": 420662,
+      "crc32": "874e9415",
+      "sha256": "6024b9c59f9e1751294f66042f04a52ccb9c02d2ad86b946b304ad15f17d46ad",
+      "repository_path": "usaid-files/documents/0204.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0204.txt"
+    },
+    {
+      "archive_path": "20210806-asog-facebook-meeting-notes-94e09230b2fd.pdf",
+      "bytes": 187049,
+      "crc32": "b8f93cb3",
+      "sha256": "94e09230b2fd41de89fd3ee0e2c865b87be2794eb6bd8e0379000060fe32b71a",
+      "repository_path": "usaid-files/documents/0205.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0205.txt"
+    },
+    {
+      "archive_path": "re-exploring-collaboration-with-fb-20210806-2b0ec618c9f3.pdf",
+      "bytes": 429269,
+      "crc32": "af49b7e9",
+      "sha256": "2b0ec618c9f3d256ebb5fb4aaf5e9726d95547ff2bdf0291d1bc1695103aa915",
+      "repository_path": "usaid-files/documents/0206.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0206.txt"
+    },
+    {
+      "archive_path": "re-exploring-collaboration-with-fb-20210727-df358557dd3b.pdf",
+      "bytes": 246048,
+      "crc32": "9ec8922a",
+      "sha256": "df358557dd3bbddb0c889d5d1fbcef434c8732c217f2b90e2379f43134b90860",
+      "repository_path": "usaid-files/documents/0207.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0207.txt"
+    },
+    {
+      "archive_path": "usaid-libya-desk-re-libya-884c1a74dcb0.pdf",
+      "bytes": 314568,
+      "crc32": "b0fe226a",
+      "sha256": "884c1a74dcb0da1cde8ec658640186fbcb282f8e8db74565e546b645c2682b0a",
+      "repository_path": "usaid-files/documents/0208.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0208.txt"
+    },
+    {
+      "archive_path": "usaid-x-facebook-896354f60949.pdf",
+      "bytes": 171776,
+      "crc32": "8519d816",
+      "sha256": "896354f609490998bef082ec3bb657b4d54b777bfedf9840eaa8a961d30f9bb0",
+      "repository_path": "usaid-files/documents/0209.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0209.txt"
+    },
+    {
+      "archive_path": "re-email-addresses-f4bc54565bcd.pdf",
+      "bytes": 169880,
+      "crc32": "c2913769",
+      "sha256": "f4bc54565bcd0e8ca091e45a8652d2ce7dc86740380ee26f80ad18372ebb0ffc",
+      "repository_path": "usaid-files/documents/0210.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0210.txt"
+    },
+    {
+      "archive_path": "re-question-about-belarus-5da4401ee717.pdf",
+      "bytes": 339996,
+      "crc32": "3f2bd744",
+      "sha256": "5da4401ee717d3dd283bfb1a7507ccd6d88e161a9282d1eaa5d2616c447c03c7",
+      "repository_path": "usaid-files/documents/0211.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0211.txt"
+    },
+    {
+      "archive_path": "re-alliance-for-advancing-health-online-20210618-e588c872a51d.pdf",
+      "bytes": 230384,
+      "crc32": "0830818e",
+      "sha256": "e588c872a51da93f34ff6810faec6efa9e0214712cb91f6525eca6bbf6087c4b",
+      "repository_path": "usaid-files/documents/0212.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0212.txt"
+    },
+    {
+      "archive_path": "re-alliance-for-advancing-health-online-20210615-987ba8bd54fd.pdf",
+      "bytes": 220329,
+      "crc32": "aec097ee",
+      "sha256": "987ba8bd54fd2c818e6243422e63924e2c236e3d892e39e880400195ee3ec34e",
+      "repository_path": "usaid-files/documents/0213.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0213.txt"
+    },
+    {
+      "archive_path": "re-fb-usaid-covid-response-discussion-c5808bd3a57d.pdf",
+      "bytes": 509358,
+      "crc32": "65c8fbb5",
+      "sha256": "c5808bd3a57d90766dbd8a5bb360662306f22732720e430096a4a9760ecd1bfc",
+      "repository_path": "usaid-files/documents/0214.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0214.txt"
+    },
+    {
+      "archive_path": "re-thank-you-76b5ef2e9654.pdf",
+      "bytes": 202304,
+      "crc32": "7b451fa8",
+      "sha256": "76b5ef2e9654a1b85d3d63a7bf36c4bebf15eb4de5c42565e5e6affac8eb42f3",
+      "repository_path": "usaid-files/documents/0215.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0215.txt"
+    },
+    {
+      "archive_path": "re-follow-up-from-our-meeting-on-april-16-0ee2d452c7c2.pdf",
+      "bytes": 305703,
+      "crc32": "729906a5",
+      "sha256": "0ee2d452c7c2a051fe061a933481560d185de5a197c54ca9c979c875492016e4",
+      "repository_path": "usaid-files/documents/0216.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0216.txt"
+    },
+    {
+      "archive_path": "re-time-to-chat-with-usaid-re-covid-response-32104cc2598f.pdf",
+      "bytes": 111243,
+      "crc32": "07fbfea8",
+      "sha256": "32104cc2598f935bd227de26e2107a4af0bed0e3a6aa21cde44cf58a64982681",
+      "repository_path": "usaid-files/documents/0217.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0217.txt"
+    },
+    {
+      "archive_path": "re-tigray-4abf3e32f0b6.pdf",
+      "bytes": 224081,
+      "crc32": "4c693a0f",
+      "sha256": "4abf3e32f0b6b63121b1513406fa03f208f285b6e35ba75dcebde3606633174f",
+      "repository_path": "usaid-files/documents/0218.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0218.txt"
+    },
+    {
+      "archive_path": "follow-up-from-our-meeting-on-april-16-ebf84627beda.pdf",
+      "bytes": 96508,
+      "crc32": "d3f679e8",
+      "sha256": "ebf84627bedaf8a6ac3d92a00aab634a4a970a7c42cf6776b135bfd651a53454",
+      "repository_path": "usaid-files/documents/0219.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0219.txt"
+    },
+    {
+      "archive_path": "re-panel-discussion-ceca787f97b8.pdf",
+      "bytes": 259637,
+      "crc32": "6dc02ad9",
+      "sha256": "ceca787f97b89a32843d02084097a082b00f8a83f39f4ac4b5f1c77122ba7a5e",
+      "repository_path": "usaid-files/documents/0220.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0220.txt"
+    },
+    {
+      "archive_path": "re-connecting-the-dots-between-fb-us-policy-team-and-usaid-7a54769a341a.pdf",
+      "bytes": 259262,
+      "crc32": "53b541d4",
+      "sha256": "7a54769a341aa898a8825b6d51b4b0b4e339473b4a2d386b68166b5ca875c7ed",
+      "repository_path": "usaid-files/documents/0221.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0221.txt"
+    },
+    {
+      "archive_path": "re-usaid-and-whatsapp-e2ae851c17ec.pdf",
+      "bytes": 200569,
+      "crc32": "7faff7c7",
+      "sha256": "e2ae851c17ec8860ba41df70a036e0c7a177813aafaf5fea51b4cf22f6e42e48",
+      "repository_path": "usaid-files/documents/0222.pdf",
+      "text_status": "needs OCR or inspection",
+      "text_path": "usaid-files/text/0222.txt"
+    },
+    {
+      "archive_path": "re-introductions-a729d784bab7.pdf",
+      "bytes": 576363,
+      "crc32": "e0c1d723",
+      "sha256": "a729d784bab7961ec55c15fe37b29e97fdde6598035b393e31f6ad1c0c7627d4",
+      "repository_path": "usaid-files/documents/0223.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0223.txt"
+    },
+    {
+      "archive_path": "re-meeting-with-usaid-9921366c647a.pdf",
+      "bytes": 128984,
+      "crc32": "e52feae9",
+      "sha256": "9921366c647a417b4a3a27b9501f83ac3193110f6cbf0f12b468c50206fb73ad",
+      "repository_path": "usaid-files/documents/0224.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0224.txt"
+    },
+    {
+      "archive_path": "question-regarding-facebook-groups-that-target-migrants-1c6225e630d9.pdf",
+      "bytes": 71887,
+      "crc32": "86732028",
+      "sha256": "1c6225e630d9362e6365753e493ea0b149359d5afecb41dd52bf24c9db374f64",
+      "repository_path": "usaid-files/documents/0225.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0225.txt"
+    },
+    {
+      "archive_path": "chatlog-jmachleder-lmeils-20210124-e0b04097c616.pdf",
+      "bytes": 392772,
+      "crc32": "5f5a3085",
+      "sha256": "e0b04097c616dd60f107587daccc7d2b3e86912052cc56105cf346ba475816ba",
+      "repository_path": "usaid-files/documents/0226.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0226.txt"
+    },
+    {
+      "archive_path": "re-contact-info-2d144394309d.pdf",
+      "bytes": 85641,
+      "crc32": "ef42c6c9",
+      "sha256": "2d144394309df1618bc470a66b7976e8ab02566d9196134617ab6b78353f0607",
+      "repository_path": "usaid-files/documents/0227.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0227.txt"
+    },
+    {
+      "archive_path": "re-fw-facebook-communication-2dcc8b5e96ba.pdf",
+      "bytes": 228809,
+      "crc32": "d5d180d6",
+      "sha256": "2dcc8b5e96baee380f5dc34b496363fe4d60ed2074c85ae472493ccdc00cb02a",
+      "repository_path": "usaid-files/documents/0228.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0228.txt"
+    },
+    {
+      "archive_path": "fb-tracking-4-30-2013-sri-lanka-6ea2106a470f.xlsx",
+      "bytes": 18192,
+      "crc32": "27263908",
+      "sha256": "6ea2106a470f8a673246dfb9a1e7aa182327744f0f2a11bd50b0905f8482a256",
+      "repository_path": "usaid-files/documents/0229.xlsx"
+    },
+    {
+      "archive_path": "following-up-sri-lanka-hate-pages-3f435901c0fe.pdf",
+      "bytes": 60594,
+      "crc32": "a609a313",
+      "sha256": "3f435901c0fe6811619231b49e04d963e2ba41906ff168e4bc4d17892033d5a7",
+      "repository_path": "usaid-files/documents/0230.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0230.txt"
+    },
+    {
+      "archive_path": "fwd-emailing-brief-on-use-of-social-media-for-hate-speech-18dc2a32daba.pdf",
+      "bytes": 54735,
+      "crc32": "366e4742",
+      "sha256": "18dc2a32daba9e8c9c894c1fcb358861ed961d0b339a89cb6938b1bad2da36b9",
+      "repository_path": "usaid-files/documents/0231.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0231.txt"
+    },
+    {
+      "archive_path": "a-aid-meeting-with-yt-ceo-dbfbc1667db9.pdf",
+      "bytes": 95214,
+      "crc32": "f63ec9ab",
+      "sha256": "dbfbc1667db97a7b9224d03edd10072f3aa36a30e554fcbbb25037fa22f66fcc",
+      "repository_path": "usaid-files/documents/0232.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0232.txt"
+    },
+    {
+      "archive_path": "asks-for-meta-from-usaid-guate-dgo-mo-0a28a12a6103.pdf",
+      "bytes": 53058,
+      "crc32": "9f3f3f90",
+      "sha256": "0a28a12a61033d7a7e677541117ca83b0d9ff95041ea0a426cd2bc46481196bd",
+      "repository_path": "usaid-files/documents/0233.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0233.txt"
+    },
+    {
+      "archive_path": "big-tech-engagement-plan-f26fa170437f.pdf",
+      "bytes": 268548,
+      "crc32": "5c79af5a",
+      "sha256": "f26fa170437f52a99d54ecceb4fb39abe59d529367865b3ebf52107936950bb6",
+      "repository_path": "usaid-files/documents/0234.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0234.txt"
+    },
+    {
+      "archive_path": "covid-19-pse-concept-note-vaccine-information-community-engagement-through-facebook-whatsapp-943206f4b643.pdf",
+      "bytes": 150226,
+      "crc32": "a6a2e782",
+      "sha256": "943206f4b64351be3504e0cca13f3ede7d88c403add7737b8279eedf5d9baa67",
+      "repository_path": "usaid-files/documents/0235.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0235.txt"
+    },
+    {
+      "archive_path": "draft-mdm-risk-framework-48ce2ea9f127.pdf",
+      "bytes": 142032,
+      "crc32": "b11f26a2",
+      "sha256": "48ce2ea9f1274e48552e6af258b9331058d79728495c8a089c1be0dc296e6857",
+      "repository_path": "usaid-files/documents/0236.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0236.txt"
+    },
+    {
+      "archive_path": "from-usaid-tech-hr-defenders-mapping-spreadsheet-working-draft-1-cb46849be973.xlsx",
+      "bytes": 53990,
+      "crc32": "3ba31a71",
+      "sha256": "cb46849be973d171331a303c40081de9832037ce91124543b66f1324a9cb7cfd",
+      "repository_path": "usaid-files/documents/0237.xlsx"
+    },
+    {
+      "archive_path": "harmful-speech-monitoring-and-tracking-methodology-pilot-802c5191ddec.pdf",
+      "bytes": 585987,
+      "crc32": "5ce50293",
+      "sha256": "802c5191ddec49a2b2cbbf426740b44c03d5eed150ca14938d71fb878d349f98",
+      "repository_path": "usaid-files/documents/0238.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0238.txt"
+    },
+    {
+      "archive_path": "in-youtube-conceptnote-mediahumanrights-sea-9ee00d52b08b.pdf",
+      "bytes": 400738,
+      "crc32": "9cc885fc",
+      "sha256": "9ee00d52b08b622bc7e3f173ea986b77050a7643018f95a3eaa57604a60c492e",
+      "repository_path": "usaid-files/documents/0239.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0239.txt"
+    },
+    {
+      "archive_path": "mcgl-note-for-facebook-bdaec1c12adc.pdf",
+      "bytes": 244677,
+      "crc32": "3abf757a",
+      "sha256": "bdaec1c12adc3178d08ffff1a460165df643a797b38c3b0c0d7b4b5740a4c5e1",
+      "repository_path": "usaid-files/documents/0240.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0240.txt"
+    },
+    {
+      "archive_path": "meta-northern-triangle-28-8cfe8a4c1c69.pdf",
+      "bytes": 63739,
+      "crc32": "1e50cfd8",
+      "sha256": "8cfe8a4c1c69c3d7745b034051d821113e92222afdde41b88c2a4a859d7454c1",
+      "repository_path": "usaid-files/documents/0241.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0241.txt"
+    },
+    {
+      "archive_path": "re-thanks-328c9a55a713.pdf",
+      "bytes": 311679,
+      "crc32": "6f1c6ea9",
+      "sha256": "328c9a55a713e042b863829f347094289ef1cd73abd28b486b4c147be77ff346",
+      "repository_path": "usaid-files/documents/0242.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0242.txt"
+    },
+    {
+      "archive_path": "s4d2-usaid-call-to-action-campaign-influencer-message-2-a19ec05f882e.pdf",
+      "bytes": 302903,
+      "crc32": "e45e0c5b",
+      "sha256": "a19ec05f882efa163a18fadcadaaf8c65cf11b1117eb86cefd7ecf9887d8cec8",
+      "repository_path": "usaid-files/documents/0243.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0243.txt"
+    },
+    {
+      "archive_path": "talking-points-and-asks-for-google-and-youtube-e0c2dabe86a6.pdf",
+      "bytes": 217846,
+      "crc32": "33a3f345",
+      "sha256": "e0c2dabe86a6e48fff3d01f4b515c89a5844b6962d34255984bb1d92b9e1fb9c",
+      "repository_path": "usaid-files/documents/0244.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0244.txt"
+    },
+    {
+      "archive_path": "tech-hr-defenders-mapping-spreadsheet-working-draft-45f510733cb1.xlsx",
+      "bytes": 31354,
+      "crc32": "0c400024",
+      "sha256": "45f510733cb1a0efb9ecd28845becf8a9a8ec9b4ed991a54f698704620ba3bf7",
+      "repository_path": "usaid-files/documents/0245.xlsx"
+    },
+    {
+      "archive_path": "unicef-rcce-one-pager-35e6b92448c2.pdf",
+      "bytes": 222118,
+      "crc32": "435ecad0",
+      "sha256": "35e6b92448c2195de51f65713775b2f56d6fee6658201091828b44285e361b17",
+      "repository_path": "usaid-files/documents/0246.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0246.txt"
+    },
+    {
+      "archive_path": "usaid-youtube-independent-media-draft-concept-note-for-joint-iteration-4f42c22ecb56.pdf",
+      "bytes": 91194,
+      "crc32": "69e5d23e",
+      "sha256": "4f42c22ecb567f876e7c12248dbf1837f9e69c7d9d5699657dc14c5ddfc60dfd",
+      "repository_path": "usaid-files/documents/0247.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0247.txt"
+    },
+    {
+      "archive_path": "yt-meeting-follow-up-14dbe8c68043.pdf",
+      "bytes": 368851,
+      "crc32": "05072158",
+      "sha256": "14dbe8c680432a8eb09628ac952e93e6629d640954222ba5e810c35147d728e5",
+      "repository_path": "usaid-files/documents/0248.pdf",
+      "text_status": "extracted",
+      "text_path": "usaid-files/text/0248.txt"
+    }
+  ]
+}
