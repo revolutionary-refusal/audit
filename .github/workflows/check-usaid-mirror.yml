@@ -1,21 +1,152 @@
-name: Check USAID archive mirror
+name: Import verified USAID mirror
 on:
   push:
     paths:
       - '.github/workflows/check-usaid-mirror.yml'
+  workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
+concurrency:
+  group: import-usaid
+  cancel-in-progress: true
 jobs:
-  check:
+  import:
     runs-on: ubuntu-latest
-    timeout-minutes: 3
+    timeout-minutes: 45
     steps:
-      - name: Inspect public video mirror
+      - uses: actions/checkout@v4
+      - name: Download and verify mirror files
         run: |
-          python3 -m pip install gdown
+          python3 -m pip install gdown requests
+          mkdir -p /tmp/usaid-import/source
           python3 - <<'PY'
-          import gdown
-          files = gdown.download_folder('https://drive.google.com/drive/folders/1GPFMjG_-xTFUnR8DUlcv5VVm-Sl69L7J', skip_download=True, quiet=True)
-          for f in files:
-              print(f)
+          import pathlib, json, hashlib, zlib, zipfile, time, shutil, threading
+          from concurrent.futures import ThreadPoolExecutor
+          import requests, gdown
+          expected = json.loads(pathlib.Path('usaid-files/expected-source-inventory.json').read_text())
+          dest = pathlib.Path('/tmp/usaid-import/source')
+          lock = threading.Lock()
+          def verify(path, row):
+              data = path.read_bytes()
+              assert len(data) == row['size'], row['name'] + ': size mismatch'
+              assert zlib.crc32(data) == row['crc32'], row['name'] + ': official CRC mismatch'
+              assert hashlib.sha256(data).hexdigest() == row['sha256'], row['name'] + ': SHA256 mismatch'
+          def get_document(row):
+              path = dest / row['name']
+              url = 'https://www.usaidfiles.com/files/' + row['name']
+              for attempt in range(3):
+                  try:
+                      r = requests.get(url, timeout=90)
+                      r.raise_for_status()
+                      path.write_bytes(r.content)
+                      verify(path, row)
+                      print('Verified document ' + row['name'], flush=True)
+                      return
+                  except Exception:
+                      time.sleep(attempt + 1)
+              with lock:
+                  gdown.download(url=row['drive'], output=str(path), quiet=True, fuzzy=True)
+              verify(path, row)
+              print('Verified Drive document ' + row['name'], flush=True)
+          with ThreadPoolExecutor(max_workers=8) as pool:
+              list(pool.map(get_document, [r for r in expected if not r['name'].endswith('.mp4')]))
+          parts = gdown.download_folder('https://drive.google.com/drive/folders/1GPFMjG_-xTFUnR8DUlcv5VVm-Sl69L7J', skip_download=True, quiet=True)
+          parts = [p for p in parts if '.mp4.part' in p.path]
+          def get_part(p):
+              path = pathlib.Path('/tmp/usaid-import') / pathlib.Path(p.path).name
+              for attempt in range(4):
+                  try:
+                      result = gdown.download(id=p.id, output=str(path), quiet=True)
+                      if not result:
+                          raise RuntimeError('Video part not downloaded')
+                      print('Downloaded video part ' + p.path, flush=True)
+                      return path
+                  except Exception:
+                      if attempt == 3:
+                          raise
+                      time.sleep(5 * (attempt + 1))
+          with ThreadPoolExecutor(max_workers=3) as pool:
+              list(pool.map(get_part, parts))
+          for row in expected:
+              if not row['name'].endswith('.mp4'):
+                  continue
+              paths = sorted(pathlib.Path('/tmp/usaid-import').glob(row['name'] + '.part*'))
+              assert paths, 'Missing video parts'
+              with (dest / row['name']).open('wb') as out:
+                  for path in paths:
+                      with path.open('rb') as inp:
+                          shutil.copyfileobj(inp, out)
+              verify(dest / row['name'], row)
+              print('Verified complete video ' + row['name'], flush=True)
+          archive = pathlib.Path('/tmp/usaid-import/usaid-files.zip')
+          with zipfile.ZipFile(archive, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=1) as z:
+              for row in expected:
+                  z.write(dest / row['name'], row['name'])
+          assert len(zipfile.ZipFile(archive).infolist()) == 248
+          pathlib.Path('/tmp/usaid-import/SHA256SUMS.txt').write_text(hashlib.file_digest(archive.open('rb'), 'sha256').hexdigest() + '  usaid-files.zip\n')
           PY
+      - name: Prepare PDFs, text, and inventory
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y poppler-utils
+          python3 - <<'PY'
+          import zipfile, pathlib, hashlib, json, subprocess, datetime
+          root = pathlib.Path('usaid-files')
+          root.mkdir(exist_ok=True)
+          archive = pathlib.Path('/tmp/usaid-import/usaid-files.zip')
+          rows = []
+          with zipfile.ZipFile(archive) as z:
+              for n, info in enumerate(z.infolist(), 1):
+                  if info.is_dir():
+                      continue
+                  row = {'archive_path': info.filename, 'bytes': info.file_size, 'crc32': f'{info.CRC:08x}'}
+                  suffix = pathlib.PurePosixPath(info.filename).suffix.lower()
+                  if suffix in ('.pdf', '.txt', '.csv', '.json', '.md', '.xlsx') and info.file_size < 90 * 1024 * 1024:
+                      data = z.read(info)
+                      row['sha256'] = hashlib.sha256(data).hexdigest()
+                      out = root / 'documents' / (f'{n:04d}' + suffix)
+                      out.parent.mkdir(exist_ok=True)
+                      out.write_bytes(data)
+                      row['repository_path'] = str(out)
+                      if suffix == '.pdf':
+                          txt = root / 'text' / f'{n:04d}.txt'
+                          txt.parent.mkdir(exist_ok=True)
+                          p = subprocess.run(['pdftotext', '-layout', str(out), str(txt)], capture_output=True)
+                          row['text_status'] = 'extracted' if p.returncode == 0 and txt.exists() and txt.stat().st_size > 10 else 'needs OCR or inspection'
+                          if txt.exists():
+                              row['text_path'] = str(txt)
+                  else:
+                      row['status'] = 'preserved in original ZIP release asset; not extracted into repository'
+                  rows.append(row)
+          report = {'source_url': 'https://www.usaid.gov/downloads/usaid-files.zip', 'transfer_source': 'https://www.usaidfiles.com/ and its public Drive mirrors', 'archive_kind': 'verified repack; not original ZIP bytes', 'retrieved_utc': datetime.datetime.now(datetime.timezone.utc).isoformat(), 'archive_sha256': hashlib.file_digest(archive.open('rb'), 'sha256').hexdigest(), 'files': rows}
+          (root / 'manifest.json').write_text(json.dumps(report, indent=2), encoding='utf-8')
+          lines = ['# USAID Files source mirror', '', 'Source: https://www.usaid.gov/', '', 'Verified repacked ZIP: https://github.com/revolutionary-refusal/audit/releases/download/usaid-files-verified-repack/usaid-files.zip', '', 'This is a source mirror, not a completed audit. All 248 original files are included in a repacked ZIP release asset. Files were retrieved from https://www.usaidfiles.com/ and its public Google Drive mirrors, checked against names, sizes, and CRC32 values obtained directly from the official ZIP central directory, and checked against the mirror index full SHA-256 values. This ZIP is newly assembled, not byte-identical to the government ZIP. PDFs and other small text documents are mirrored below. Text extraction is mechanical, not verified transcription; scanned pages may need OCR. Videos remain in the full ZIP and have not been transcribed.', '', 'See manifest.json for original filenames, archive membership, hashes, and extraction status.', '', '## Document index', '']
+          for row in rows:
+              if 'repository_path' in row:
+                  label = row['archive_path'].replace('[', '').replace(']', '').replace('\n', ' ')
+                  link = row['repository_path'].removeprefix('usaid-files/')
+                  line = f"- [{label}]({link})"
+                  if 'text_path' in row:
+                      line += f" — [text]({row['text_path'].removeprefix('usaid-files/')}) ({row['text_status']})"
+                  lines.append(line)
+          (root / 'README.md').write_text('\n'.join(lines) + '\n', encoding='utf-8')
+          print(f"Inventoried {len(rows)} archive members; mirrored {sum('repository_path' in r for r in rows)} documents.")
+          PY
+      - name: Preserve full ZIP in release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view usaid-files-verified-repack >/dev/null 2>&1; then
+            gh release create usaid-files-verified-repack --title "USAID Files source archive" --notes "Verified repack of all 248 USAID source files downloaded server-side from the independent usaidfiles.com and Drive mirrors. Each file was checked against the official ZIP central-directory size and CRC32, and the mirror full SHA-256 index. The ZIP container is newly assembled, not byte-identical to the government ZIP. SHA256SUMS.txt records the downloaded archive checksum. Documents and extracted text are indexed in the usaid-files folder. This is preservation, not a completed audit."
+          fi
+          gh release upload usaid-files-verified-repack /tmp/usaid-import/usaid-files.zip /tmp/usaid-import/SHA256SUMS.txt
+      - name: Commit document mirror
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add usaid-files
+          if ! git diff --cached --quiet; then
+            git commit -m "Preserve USAID documents, extracted text, and source manifest"
+            git pull --rebase origin main
+            git push origin HEAD:main
+          fi
