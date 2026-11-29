@@ -2,13 +2,21 @@
 
 ChatGPT prepared this handoff so the user does not need to download or upload the archive on a phone.
 
-## Check transfer status first
+## Files are published
 
-The transfer workflow is https://github.com/revolutionary-refusal/audit/actions
+- [Document index and readable text](README.md)
+- [Complete ZIP: all 248 files](https://github.com/revolutionary-refusal/audit/releases/download/usaid-files-verified-repack/usaid-files.zip)
+- [ZIP checksum](https://github.com/revolutionary-refusal/audit/releases/download/usaid-files-verified-repack/SHA256SUMS.txt)
+- [Published-file manifest](manifest.json)
+- [Expected source inventory](expected-source-inventory.json)
 
-Do not assume files exist because this handoff exists. Confirm the release ZIP, source manifest, and document index have been published. If the transfer is still running or failed, report that accurately.
+The complete collection contains 242 PDFs, three XLSX spreadsheets, and three MP4 videos. All PDFs and spreadsheets are also individually available in this folder. The videos are in the ZIP.
 
-Once published, start with README.md and manifest.json in this directory. The source archive's central directory lists 248 files: 242 PDFs, three XLSX spreadsheets, and three MP4 videos. Reconcile those counts against the actual retrieved archive. The original ZIP belongs in the repository release; individual documents and mechanically extracted PDF text belong here.
+This is a verified repack, not the original government ZIP container. The files were downloaded from the independent usaidfiles.com archive and its public Drive mirrors after the government download repeatedly failed. Every file was checked against its name, size, and CRC32 in the central directory retrieved directly from the official USAID ZIP, plus the independent mirror's full SHA-256 index. The mirror SHA-256 values also match the hash prefixes in the official filenames.
+
+ZIP SHA-256: 6ab5eb16f303ebd23ebdac3b5b855fd82573f3d188a5dafd95829557b60ea129
+
+The ZIP checksum also matches GitHub's uploaded-asset digest. PDF text is mechanically extracted: 36 files produced little or no text and are flagged for OCR or inspection. Other files may also contain scanned pages or extraction errors. No substantive audit or video transcription has been performed.
 
 ## Assignment
 
