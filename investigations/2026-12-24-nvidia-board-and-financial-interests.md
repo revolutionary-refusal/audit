@@ -43,9 +43,16 @@ On 17 November, Nvidia’s chair said the board had no intention of bringing Jen
 
 Both firms filed on 16 November. To reproduce the total, sum column 4 in both tables for CUSIPs `67066G104` and `21873S108`. Values are in dollars. The filings describe managed holdings at quarter end. They leave personal ownership, hedges, November positions and gains from the decision unresolved.
 
+**President Trump**
+
+- [Newsweek’s review of the president’s latest financial disclosure](https://newsweek.com/trump-jensen-huang-reinstatement-scrutiny-12757470) found purchases of up to $380,000 in Nvidia shares in September 2026, weeks before Huang’s resignation.
+- The White House says independent financial institutions manage the president’s investments and that neither he nor his family directs individual trades.
+- Trump has said he believes his intervention was crucial to the reinstatement. [Fast Company](https://fastcompany.com/91648944/w_32)
+- Disclosure ranges leave exact holdings, any later trades and any gains from the decision unresolved. The underlying disclosure has not been reviewed here.
+
 ## Who connected the parties?
 
-[The Washington Post](https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/) reported that Goldman Sachs managing director John Underwood helped connect Vance and Huang. [The Financial Times](https://www.ft.com/content/82d3be02-8ac7-4acb-aefa-6e3722ee05cc) reported that Kress was excluded from discussions leading up to the board meeting. Both accounts rely on unnamed sources.
+[The Washington Post](https://www.washingtonpost.com/technology/2026/11/28/how-silicon-valley-got-triggered-saved-jensen-huang/) reported that Goldman Sachs managing director John Underwood helped connect Vance and Huang. [The Financial Times](https://www.ft.com/content/82d3be02-8ac7-4acb-aefa-6e3722ee05cc) reported that Kress was excluded from discussions leading up to the board meeting. Bloomberg reported the same on 23 November; its anchor Ed Ludlow wrote that Kress “was excluded from the process” and that the decision was made only on Sunday afternoon. [Account of Bloomberg’s reporting](https://fourweekmba.com/ai-nvidia-leaders-told-last-minute-of-huang-return-bloomberg/) These accounts rely on unnamed sources.
 
 Huang’s testimony confirms contact with Vance. It leaves the intermediary’s role unresolved. Separately, Goldman Sachs helped arrange [CoreWeave’s $8.5 billion GPU-backed financing facility](https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-Landmark-8-5-Billion-Financing-Facility-Achieving-First-Investment-Grade-Rated-GPU-backed-Financing/default.aspx). No public record reviewed here establishes that Goldman directed the outreach or that Underwood worked on that financing.
 
@@ -69,11 +76,15 @@ The filings leave each party’s position on specific provisions and any coordin
 
 ## Internal reporting and credit risk
 
-**9 December.** Nvidia disclosed that the outcomes of earlier hotline reports concerning a former executive failed to reach the appropriate personnel. The escalation policy lacked clear triggers. Nvidia withdrew reliance on earlier conclusions about control effectiveness and said the weaknesses had caused no identified financial misstatement. The filing gives no measure of an HR backlog. [Form 10-Q, Item 4, pages 38–39](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm)
+**4 and 9 December.** Nvidia first disclosed in a 4 December late-filing notice, and repeated in its 9 December 10-Q, that the outcomes of earlier hotline reports concerning a former executive failed to reach the appropriate personnel. The escalation policy lacked clear triggers. Nvidia withdrew reliance on earlier conclusions about control effectiveness and said the weaknesses had caused no identified financial misstatement. The filing gives no measure of an HR backlog. [Form 10-Q, Item 4, pages 38–39](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm) · [Coverage of the 4 December notice](https://www.calcalistech.com/ctechnews/article/ui0v0onwh)
+
+The company also said senior management failed to set “an appropriate tone at the top” and did not disclose relationships as its own code of conduct required. The filing does not identify the substance of the earlier hotline reports, who made them, or whether they concern matters now under investigation. [TNW coverage of the filing](https://thenextweb.com/news/nvidia-material-weaknesses-10-q-delay-puri-board-investigation)
 
 **22 December.** [S&P Global Ratings](https://spratings.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945) lowered Nvidia’s long-term issuer rating from AA to AA− with a negative outlook. It identified board independence and succession planning among the issues it would monitor, while describing Nvidia’s financial position as strong. [Reuters coverage](https://www.reuters.com/technology/sp-downgrades-nvidia-rating-aa--2026-12-22/)
 
 Huang also [described a new interim operating team](https://www.reuters.com/business/nvidia-ceo-huang-details-compliance-overhaul-rebuild-trust-curb-export-leaks-2026-12-22/). Kress’s November service establishes that Nvidia appointed an interim CEO. It leaves open how the later team would settle disagreements without Huang.
+
+Succession concerns predate the new team. S&P’s 25 November CreditWatch notice cited a lack of succession planning. [Coverage of the notice](https://www.kaohooninternational.com/markets/595525) The New York Times reported that Huang had resisted efforts over the years to set up a formal succession plan naming potential replacements. [Ynet account of the Times report](https://ynetnews.com/business/article/b1xytgb11xl)
 
 ## Records that could change the assessment
 
