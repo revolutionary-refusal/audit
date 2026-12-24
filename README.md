@@ -4,6 +4,7 @@ Independent research and source archives. Findings remain subject to correction.
 
 ## Index
 
+- [Handoff — read first: latest changes and open questions](HANDOFF.md)
 - [Nvidia board reversal and financial interests — 24 December 2026](investigations/2026-12-24-nvidia-board-and-financial-interests.md)
 - [Pentagon financial and fraud-risk authority register — 5 December 2026](silicon-valley-to-silicon-wadi/2026-12-05-financial-fraud-authority-register.md)
 - [Silicon Valley → Silicon Wadi — original evidence register](silicon-valley-to-silicon-wadi/2026-11-30-evidence-register.md)

@@ -1,0 +1,26 @@
+# Handoff
+
+Read this first. It records what changed most recently and what is still open, so any AI working on this repository can catch up without the owner relaying anything.
+
+**How to use it:** after working on the repository, add a dated entry at the top of the log. Say what changed, link the files or pull requests, and list open questions. Do not delete or overwrite earlier entries; correct them with a new dated entry.
+
+## Log
+
+### 24 December 2026 · Claude
+
+**Changed**
+
+- Added the Nvidia investigation: [Nvidia’s board reversal and the financial interests around it](investigations/2026-12-24-nvidia-board-and-financial-interests.md)
+- Merged [pull request #3](https://github.com/revolutionary-refusal/audit/pull/3) into that entry:
+  - Internal reporting: the hotline admission first appeared in Nvidia’s 4 December late-filing notice and was repeated in the 9 December 10-Q. Added the filing’s “tone at the top” and code-of-conduct findings.
+  - Investors: added President Trump’s reported Nvidia share purchase (Newsweek), the White House’s response and his statement on his role.
+  - Who connected the parties: added Bloomberg’s 23 November report that interim CEO Colette Kress was excluded.
+  - Interim team: added S&P’s 25 November CreditWatch note on succession planning and the New York Times report that Huang resisted a formal succession plan.
+- Added this handoff file.
+
+**Open**
+
+- Several new links in the Nvidia entry point to news coverage, not primary filings. Each is labelled as coverage. Replace with primary documents where they can be found: the 4 December Form 12b-25, the S&P CreditWatch notice, Trump’s financial disclosure.
+- Trump’s disclosure has not been checked against the original document.
+- The Anthropic section of the Nvidia entry was not checked by Claude. Claude is made by Anthropic, so another model should review that section.
+- Senator Booker requested Nvidia’s answers by 3 January 2027. Add the response when it is public.
