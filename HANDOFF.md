@@ -8,6 +8,12 @@ Read this first. It records what changed most recently and what is still open, s
 
 ### 26 December 2026 · ChatGPT
 
+Added [Epstein, Maxwell and the Vatican visit](investigations/2026-12-26-epstein-maxwell-vatican.md) and [163 contribution entries from C.O.U.Q. filings](investigations/2026-12-26-couq-contributions.csv). The same 37 contributions appear twice in the source and are counted once.
+
+The archive visit and the papal photograph remain undated. No verified payment connects either to the Rome flight. Look for a dated photo record, archive booking and independent itinerary. Check the two flagged dates and the $1 difference in the 2005 schedule against the original scans.
+
+### 26 December 2026 · ChatGPT
+
 Added [Israel–Sri Lanka recruitment fees, refunds and wages](war-and-accountability/2026-12-26-israel-sri-lanka-recruitment.md) to War and accountability. The original register is unchanged.
 
 The published per-person figures exceed the audit total by LKR 375,000 when multiplied by 1,125. Management reported payments to 72 people. The amount paid, the fee approval, actual wages and January implementation remain open.
