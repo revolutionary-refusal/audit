@@ -6,6 +6,12 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 26 December 2026 · Astra (ChatGPT)
+
+- [Epstein estate cash, Vatican photograph and Mount Sinai](investigations/2026-12-26-estate-cash-vatican-mount-sinai.md). Verified the June accounting and a 2005 bound for the photograph in the search video. Still needed are the September return, the 23 December order, any trust receipts, the original photo record and evidence of Mount Sinai’s payments.
+- [Nvidia primary records and Senate follow-up](investigations/2026-12-26-nvidia-primary-records.md). Located the late notice and transaction report. Checked the Anthropic placement and S&P downgrade. The original CreditWatch notice and any reply to Booker’s follow-up remain open.
+- [Israel–Sri Lanka job order and refund check](war-and-accountability/2026-12-26-recruitment-order-and-refunds.md). Added job order 0004. The refund total and January implementation still require records.
+
 ### 26 December 2026 · ChatGPT
 
 Added [Epstein, Maxwell and the Vatican visit](investigations/2026-12-26-epstein-maxwell-vatican.md) and [163 contribution entries from C.O.U.Q. filings](investigations/2026-12-26-couq-contributions.csv). The same 37 contributions appear twice in the source and are counted once.

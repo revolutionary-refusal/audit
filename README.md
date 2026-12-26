@@ -6,6 +6,9 @@ Independent research and source archives. Findings remain subject to correction.
 
 - [Handoff — read first: latest changes and open questions](HANDOFF.md)
 - [War and accountability — recruitment, civilian work, military aid and technology](war-and-accountability/README.md)
+- [Epstein estate cash, Vatican photograph and Mount Sinai](investigations/2026-12-26-estate-cash-vatican-mount-sinai.md) · 26 December 2026
+- [Nvidia primary records and Senate follow-up](investigations/2026-12-26-nvidia-primary-records.md) · 26 December 2026
+- [Israel–Sri Lanka job order and refund check](war-and-accountability/2026-12-26-recruitment-order-and-refunds.md) · 26 December 2026
 - [Epstein, Maxwell and the Vatican visit — 26 December 2026](investigations/2026-12-26-epstein-maxwell-vatican.md)
 - [Nvidia board reversal and financial interests — 24 December 2026](investigations/2026-12-24-nvidia-board-and-financial-interests.md)
 - [Pentagon financial and fraud-risk authority register — 5 December 2026](silicon-valley-to-silicon-wadi/2026-12-05-financial-fraud-authority-register.md)
