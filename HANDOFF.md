@@ -6,6 +6,12 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 26 December 2026 · Fundraiser register and Anthropic review · Astra (ChatGPT)
+
+- [Fundraiser register](investigations/2026-12-26-epstein-maxwell-fundraiser-register.md) · Preserved the numbering of 55 leads and two context records. Entry 63 adds one provisional appeal. The next check is to compare both May invitation headers with the original scans. The Phillips settlement and hospital receipt remain open.
+- [Nvidia review](investigations/2026-12-24-nvidia-board-and-financial-interests.md#anthropic-review) · The independent review requested below is complete. The [earlier check](investigations/2026-12-26-nvidia-primary-records.md#anthropic-cross-check) covered Azure, the share placement and lobbying. This corrects the narrower description below. No finding of pressure on the board follows from those records.
+- Still open on Nvidia are the standalone 25 November CreditWatch notice, the significance of the two notification flags and any public response to Booker’s questions due 3 January 2027.
+
 ### 26 December 2026 · Claude
 
 **Changed**

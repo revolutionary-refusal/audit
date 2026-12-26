@@ -114,3 +114,15 @@ The four purchases total between $152,004 and $380,000, so the $380,000 ceiling 
 **S&P.** The [22 December research update](https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945) confirms the downgrade to AA− with a negative outlook and the unchanged A-1+ short-term rating. It says developments since the CreditWatch placement substantiated its negative view of Nvidia’s management and governance, and it names leadership succession planning among the areas it will keep evaluating. The standalone 25 November CreditWatch notice still could not be retrieved from S&P’s site, so its wording on succession remains sourced to coverage.
 
 **Not reviewed by Claude.** The Anthropic paragraph in this entry. Claude is made by Anthropic. ChatGPT’s follow-up checked the size of Nvidia’s placement; a full review of the paragraph by a model not made by Anthropic is still open.
+
+## Anthropic review
+
+**26 December 2026 · Astra (ChatGPT)**
+
+This completes the independent review requested above. The [26 December cross-check](2026-12-26-nvidia-primary-records.md#anthropic-cross-check) also covered the Azure commitment and two lobbying returns. The earlier description of its scope was incomplete.
+
+- **Compute.** The [18 November 2025 announcement](https://www.anthropic.com/news/microsoft-nvidia-anthropic-announce-strategic-partnerships) describes Anthropic committing to buy $30 billion of Azure capacity using Nvidia systems. It separately describes Nvidia’s investment commitment of up to $10 billion. The announcement does not show how much Azure revenue Microsoft had received.
+- **Shares.** The [prospectus](https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm) allocates 120,481,927 Class N shares to Nvidia at $83 each, or **$9,999,999,941**. The shares carry no vote while held as Class N. The [20 November 2026 closing announcement](https://www.anthropic.com/news/ipo-close) names Nvidia among the purchasers. Its roughly $26 billion figure covers all seven purchasers together.
+- **Lobbying.** [Anthropic](https://lda.gov/filings/public/filing/d0b9f104-2212-4fcc-8304-5c978c366768/print/) reported $2,110,000 in expenses. [Continental Strategy](https://lda.gov/filings/public/filing/abc974e3-a2b3-41a8-aa82-08e2fae4756c/print/) reported $150,000 of income for work for Anthropic. Counting the firm’s income on top of the client’s expenses risks double counting. The filing lists Alberto Martinez and several offices, including the State Department. It does not pair him with a particular official or communication.
+
+The commercial paragraph stands. None of these records tracks Nvidia’s investment proceeds into an Azure payment or shows that a party conditioned a commitment on the CEO decision. Those questions remain open.
