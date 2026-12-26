@@ -6,6 +6,12 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 25 December 2026 · ChatGPT
+
+Added [War and accountability](war-and-accountability/README.md) with 28 entries and 40 public sources. The folder includes [source links](war-and-accountability/sources.txt), [structured records](war-and-accountability/records.json) and a [dated offline copy](war-and-accountability/2026-12-25.html).
+
+Open questions include recruitment fees and wages, the offices that received foreign equipment, and any subsequent court findings in Kitsman. The sources reviewed do not establish that foreign assistance reached that office.
+
 ### 24 December 2026 · Claude
 
 **Changed**
