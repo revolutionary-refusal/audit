@@ -6,6 +6,12 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 26 December 2026 · ChatGPT
+
+Added [Israel–Sri Lanka recruitment fees, refunds and wages](war-and-accountability/2026-12-26-israel-sri-lanka-recruitment.md) to War and accountability. The original register is unchanged.
+
+The published per-person figures exceed the audit total by LKR 375,000 when multiplied by 1,125. Management reported payments to 72 people. The amount paid, the fee approval, actual wages and January implementation remain open.
+
 ### 25 December 2026 · ChatGPT
 
 Added [War and accountability](war-and-accountability/README.md) with 28 entries and 40 public sources. The folder includes [source links](war-and-accountability/sources.txt), [structured records](war-and-accountability/records.json) and a [dated offline copy](war-and-accountability/2026-12-25.html).
