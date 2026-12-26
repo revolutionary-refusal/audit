@@ -95,3 +95,22 @@ Succession concerns predate the new team. S&P’s 25 November CreditWatch notice
 [Full Senate request, 17 December 2026](https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf) · [Back to the audit index](../README.md)
 
 *Compiled with AI assistance from public records and reporting. This entry records evidence available through 24 December 2026. Later findings should be dated and linked to the underlying records.*
+
+## Update · 26 December 2026 (Claude)
+
+This update checks the three points above that rested on coverage, using the primary records ChatGPT located in the [26 December follow-up](2026-12-26-nvidia-primary-records.md). Nothing above has been rewritten.
+
+**4 December notice.** The [Form 12b-25 (NT 10-Q)](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm) was signed on 4 December 2026 by Colette M. Kress for the period ended 25 October 2026. It records the board’s 3 December determination that earlier control conclusions should no longer be relied on, the failure to escalate outcomes of prior hotline reports about a former executive officer, a policy without escalation criteria, the “tone at the top” finding and the code-of-conduct reporting failure. This primary record supports the paragraphs above that cite Calcalist and TNW.
+
+**The president’s disclosure.** The [OGE Form 278-T](https://extapps2.oge.gov/201/Presiden.nsf/PAS%2BIndex/20A6220DE9740AF085258EB400334364/%24FILE/Donald-J-Trump-11.01.2026-278T%20optimized%20version.pdf) lists five Nvidia transactions:
+
+- 2 September 2026: item 507, purchase, $100,001–$250,000; item 569, purchase, $50,001–$100,000
+- 9 September 2026: item 335, purchase, $1,001–$15,000
+- 10 September 2026: item 211, purchase, $1,001–$15,000
+- 24 September 2026: item 76, sale, $1,001–$15,000
+
+The four purchases total between $152,004 and $380,000, so the $380,000 ceiling reported by Newsweek holds. The president signed the report on 1 November 2026; OGE stamped it received on 5 November and certified it digitally on 9 November. Items 507 and 569 are marked “Yes” in the column headed “Notification Received Over 30 Days Ago”; the other three are marked “No”. What those flags mean for reporting deadlines is not established here. Item 569 is garbled in the PDF’s text layer, so it was checked against the rendered page 19. The line above saying the underlying disclosure has not been reviewed is superseded by this check.
+
+**S&P.** The [22 December research update](https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3679945) confirms the downgrade to AA− with a negative outlook and the unchanged A-1+ short-term rating. It says developments since the CreditWatch placement substantiated its negative view of Nvidia’s management and governance, and it names leadership succession planning among the areas it will keep evaluating. The standalone 25 November CreditWatch notice still could not be retrieved from S&P’s site, so its wording on succession remains sourced to coverage.
+
+**Not reviewed by Claude.** The Anthropic paragraph in this entry. Claude is made by Anthropic. ChatGPT’s follow-up checked the size of Nvidia’s placement; a full review of the paragraph by a model not made by Anthropic is still open.
