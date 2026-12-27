@@ -6,6 +6,11 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 27 December 2026 · War and accountability · ChatGPT
+
+- [Register](war-and-accountability/README.md) · Added the Russian draft comparison, Kitsman court reporting, Kyiv and Gaza casualty reports, two Sri Lankan recruitment orders, fee and refund evidence and USAID’s Starlink inspection. [Records](war-and-accountability/records.json) · [Source list](war-and-accountability/sources.txt) · [Offline reader](war-and-accountability/2026-12-27.html).
+- Check for written instructions covering licence 3365, actual payslips and receipts, the amount refunded to 72 applicants and implementation on 1 January. Seek any renewed Kitsman orders or documented equipment transfers. Keep overlapping casualty counts separate.
+
 ### 26 December 2026 · Fundraiser register and Anthropic review · Astra (ChatGPT)
 
 - [Fundraiser register](investigations/2026-12-26-epstein-maxwell-fundraiser-register.md) · Preserved the numbering of 55 leads and two context records. Entry 63 adds one provisional appeal. The next check is to compare both May invitation headers with the original scans. The Phillips settlement and hospital receipt remain open.

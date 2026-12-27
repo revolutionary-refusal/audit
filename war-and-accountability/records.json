@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-27",
   "entries": [
     {
       "section": "Who fills the jobs left vacant?",
@@ -80,6 +80,90 @@
     },
     {
       "section": "Who fills the jobs left vacant?",
+      "subject": "Sri Lanka and Israel · Recruitment restrictions",
+      "date": "29–30 October 2026",
+      "evidence": "Directive and announced change",
+      "account": "Sri Lanka’s Bureau of Foreign Employment (SLBFE) directed licensed agencies to stop collecting fees and deposits for Israeli construction and other covered jobs pending clarification. Sri Lanka announced government-only recruitment from 1 January 2027. Implementation remains to be checked.",
+      "sources": [
+        {
+          "title": "SLBFE · Circular 11/2026",
+          "url": "https://applications.slbfe.lk/magazine/circular/06582.pdf"
+        },
+        {
+          "title": "Sri Lankan government · transition",
+          "url": "https://www.news.lk/current-affairs/israel-to-recruit-sri-lankan-workers-only-through-government-to-government-programme-from-2027"
+        }
+      ]
+    },
+    {
+      "section": "Who fills the jobs left vacant?",
+      "subject": "Sri Lanka and Israel · Construction orders",
+      "date": "18 December 2026",
+      "evidence": "Register checked 27 December",
+      "account": "Sri Lanka’s register showed 200 approved vacancies for Trans Overseas Consultants (licence 3365) on 27 December. Order 0007 had 36 registrations for departure and 0008 had 40, leaving 124 vacancies. Registration does not confirm travel. Order AL/3365/0007/26 lists NIS 6,444 minimum pay and a local agency ceiling of LKR 1,035,274.",
+      "sources": [
+        {
+          "title": "SLBFE · rolling register",
+          "url": "https://applications.slbfe.lk/feb/feo/newjob/actjobsjsearchdisplay.asp?aprvno=Israel&cn=077&period=2+weeks&timeperiod=14"
+        },
+        {
+          "title": "0007 · carpentry",
+          "url": "https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0007%2F26&jo_index=2026J405984"
+        },
+        {
+          "title": "0007 · plastering",
+          "url": "https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0007%2F26&jo_index=2026J405985"
+        },
+        {
+          "title": "0007 · tiling",
+          "url": "https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0007%2F26&jo_index=2026J405983"
+        },
+        {
+          "title": "0007 · steel fixing",
+          "url": "https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0007%2F26&jo_index=2026J405981"
+        }
+      ]
+    },
+    {
+      "section": "Who fills the jobs left vacant?",
+      "subject": "Sri Lanka and Israel · Pay and deductions",
+      "date": "18 December 2026",
+      "evidence": "Posted terms",
+      "account": "Order AL/3365/0008/26 lists the same NIS 6,444 minimum and LKR 1,035,274 agency ceiling as 0007. It lists housing deductions varying by region, NIS 87 for medical insurance and no food or airfare. The listings do not establish authority to collect fees, payments, take-home pay or the Israeli employer’s identity.",
+      "sources": [
+        {
+          "title": "0008 · steel fixing",
+          "url": "https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0008%2F26&jo_index=2026J405990"
+        },
+        {
+          "title": "0008 · tiling",
+          "url": "https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0008%2F26&jo_index=2026J405991"
+        },
+        {
+          "title": "0008 · carpentry",
+          "url": "https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0008%2F26&jo_index=2026J405992"
+        },
+        {
+          "title": "0008 · plastering",
+          "url": "https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0008%2F26&jo_index=2026J405993"
+        }
+      ]
+    },
+    {
+      "section": "Who fills the jobs left vacant?",
+      "subject": "Sri Lanka and Israel · Construction refunds",
+      "date": "2024 audit reviewed 27 December 2026",
+      "evidence": "Audit discrepancy",
+      "account": "For 1,125 applicants, the auditor reported LKR 157,000 in excess fees each. That gives LKR 176,625,000, or LKR 375,000 above the published total of LKR 176,250,000. Management reported payments to 72 people. How much they received remains unresolved. This audit concerns the Bureau’s own collections.",
+      "sources": [
+        {
+          "title": "Auditor General · §1.6.2(b), pp. 9–10",
+          "url": "https://www.auditorgeneral.gov.lk/web/images/audit-reports/upload/2024/2-State_Corporations/2-XXXIII/Sri-Lanka-Bureau-of-Foreign-Employment-E.pdf#page=10"
+        }
+      ]
+    },
+    {
+      "section": "Who fills the jobs left vacant?",
       "subject": "Japan · Labour shortages before 2022",
       "date": "April 2019",
       "evidence": "Comparison",
@@ -106,6 +190,23 @@
     },
     {
       "section": "Recruitment and the right to refuse",
+      "subject": "Ukraine · Kitsman pretrial decisions",
+      "date": "Reviewed 27 December 2026",
+      "evidence": "Court reporting and investigator statement",
+      "account": "Suspilne reported that an appeals court upheld house arrest for the recruitment office chief and detention for two others. Those orders ran to 21 and 19 December respectively. Separately, investigators confirmed one unnamed suspect’s release on bail. The reports leave current custody, guilt and any foreign funding link unresolved.",
+      "sources": [
+        {
+          "title": "Suspilne · appeals",
+          "url": "https://suspilne.media/chernivtsi/1451417-nacalnik-kicmanskogo-tck-ta-dvoe-vijskovih-akih-pidozruut-u-katuvanni-prograli-apelaciu-sodo-zapobiznih-zahodiv/"
+        },
+        {
+          "title": "Suspilne · bail",
+          "url": "https://suspilne.media/chernivtsi/1455514-odin-iz-pidozruvanih-u-spravi-kicmanskogo-tck-sodo-katuvanna-ta-vimaganna-grosej-vijsov-iz-sizo-pid-zastavu/"
+        }
+      ]
+    },
+    {
+      "section": "Recruitment and the right to refuse",
       "subject": "Ukraine · Recruitment complaints",
       "date": "10 February 2026",
       "evidence": "Oversight finding",
@@ -127,6 +228,23 @@
         {
           "title": "Decree 995 · Russian text",
           "url": "https://www.consultant.ru/document/cons_doc_LAW_552758/"
+        }
+      ]
+    },
+    {
+      "section": "Recruitment and the right to refuse",
+      "subject": "Russia · Change in annual intake",
+      "date": "2026–2027",
+      "evidence": "Comparison of decrees",
+      "account": "Decree 998 set a 2026 target of 261,000. Decree 995 raised the 2027 target by 25,000 to 286,000, an increase of 9.6%. Both cover the full year and the same 18–30 age range. Neither order explains the increase or gives actual inductions.",
+      "sources": [
+        {
+          "title": "Decree 998 · 2026",
+          "url": "https://www.consultant.ru/document/cons_doc_LAW_523384/"
+        },
+        {
+          "title": "ConsultantPlus · 2027 order",
+          "url": "https://www.consultant.ru/law/hotdocs/96832.html"
         }
       ]
     },
@@ -188,6 +306,19 @@
     },
     {
       "section": "Detention, civilian harm and mediation",
+      "subject": "Russia and Ukraine · Kyiv water outages",
+      "date": "25–26 December 2026",
+      "evidence": "Emergency reports and military claim",
+      "account": "After Russian missile strikes, Ukrainian emergency services reported one death and 13 people hospitalized in Kyiv. The mayor reported water cuts on the left bank and parts of the right bank. Russia’s defence ministry said it struck a heat and power plant that supplied the military. The report does not independently verify that use.",
+      "sources": [
+        {
+          "title": "AP · Kyiv",
+          "url": "https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0"
+        }
+      ]
+    },
+    {
+      "section": "Detention, civilian harm and mediation",
       "subject": "Israel, Gaza and Hamas · Aid and hostages",
       "date": "21 May 2025",
       "evidence": "UN reporting",
@@ -196,6 +327,27 @@
         {
           "title": "UN OCHA · Gaza update 290",
           "url": "https://www.ochaopt.org/content/humanitarian-situation-update-290-gaza-strip"
+        }
+      ]
+    },
+    {
+      "section": "Detention, civilian harm and mediation",
+      "subject": "Israel and Palestine · Deaths in Gaza",
+      "date": "26–27 December 2026",
+      "evidence": "Overlapping reports",
+      "account": "On 26 December, Gaza Civil Defense reported nine deaths in Israeli strikes, including a child. The Health Ministry counted at least ten deaths from Israeli fire more broadly. The counts overlap. Israel said it targeted militants. On 27 December, WAFA reported a child killed in Gaza City and a person who died of earlier wounds in Khan Younis.",
+      "sources": [
+        {
+          "title": "Reuters · strikes",
+          "url": "https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/"
+        },
+        {
+          "title": "AP · broader count",
+          "url": "https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a"
+        },
+        {
+          "title": "WAFA · 27 December",
+          "url": "https://english.wafa.ps/Pages/Details/178143"
         }
       ]
     },
@@ -316,6 +468,19 @@
         {
           "title": "SpaceX briefing · PDF",
           "url": "https://content.spacex.com/cms-assets/assets/2026_Ukraine_Space_X_Briefing_509b51b920.pdf"
+        }
+      ]
+    },
+    {
+      "section": "Companies, finance and technology",
+      "subject": "USAID and SpaceX · Who tracked the terminals?",
+      "date": "11 August 2025",
+      "evidence": "Inspector General finding",
+      "account": "USAID delivered 5,175 Starlink terminals to Ukraine. It bought 1,508 and SpaceX donated 3,667. Inspectors found that USAID omitted proposed safeguards from the final transfer terms and did not track use after delivery. That gap leaves misuse unproven. This inspection covered USAID’s transfers separately from Pentagon deliveries.",
+      "sources": [
+        {
+          "title": "USAID OIG · E-121-25-003-M",
+          "url": "https://oig.usaid.gov/node/7845"
         }
       ]
     },

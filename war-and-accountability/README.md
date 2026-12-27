@@ -1,10 +1,12 @@
 # War and accountability
 
-**25 December 2026 · 28 entries · 40 sources**
+**Reviewed 27 December 2026 · 37 entries · 61 sources**
+
+Russia raised its 2027 draft target by 25,000. Sri Lanka listed 76 registrations for 200 construction jobs in Israel. New reports cover deaths in Kyiv and Gaza, water outages in Kyiv and pretrial decisions in Kitsman.
 
 Military service can pull workers out of civilian jobs. Entry bans can shut out workers who already have those jobs. Both can leave employers recruiting abroad, while the costs fall on different families.
 
-[Copyable source list](sources.txt) · [Structured records](records.json) · [Offline reader](2026-12-25.html) (download and open in a browser)
+[Copyable source list](sources.txt) · [Structured records](records.json) · [Offline reader](2026-12-27.html) (download and open in a browser)
 
 **Follow the money.** Which employers lost staff to mobilization, who won the recruiting contracts, and what wages and fees did workers actually face?
 
@@ -52,6 +54,38 @@ Israel’s foreign worker call centre reported arrivals of 6,664 workers from In
 
 [Israeli call centre report · PDF p. 3](https://www.gov.il/BlobFolder/reports/bil_summary2_2024/he/foreign_bilte_summary_2024-en.pdf#page=3)
 
+### Sri Lanka and Israel · Recruitment restrictions
+
+**Directive and announced change** · 29–30 October 2026
+
+Sri Lanka’s Bureau of Foreign Employment (SLBFE) directed licensed agencies to stop collecting fees and deposits for Israeli construction and other covered jobs pending clarification. Sri Lanka announced government-only recruitment from 1 January 2027. Implementation remains to be checked.
+
+[SLBFE · Circular 11/2026](https://applications.slbfe.lk/magazine/circular/06582.pdf) · [Sri Lankan government · transition](https://www.news.lk/current-affairs/israel-to-recruit-sri-lankan-workers-only-through-government-to-government-programme-from-2027)
+
+### Sri Lanka and Israel · Construction orders
+
+**Register checked 27 December** · 18 December 2026
+
+Sri Lanka’s register showed 200 approved vacancies for Trans Overseas Consultants (licence 3365) on 27 December. Order 0007 had 36 registrations for departure and 0008 had 40, leaving 124 vacancies. Registration does not confirm travel. Order AL/3365/0007/26 lists NIS 6,444 minimum pay and a local agency ceiling of LKR 1,035,274.
+
+[SLBFE · rolling register](https://applications.slbfe.lk/feb/feo/newjob/actjobsjsearchdisplay.asp?aprvno=Israel&cn=077&period=2+weeks&timeperiod=14) · [0007 · carpentry](https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0007%2F26&jo_index=2026J405984) · [0007 · plastering](https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0007%2F26&jo_index=2026J405985) · [0007 · tiling](https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0007%2F26&jo_index=2026J405983) · [0007 · steel fixing](https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0007%2F26&jo_index=2026J405981)
+
+### Sri Lanka and Israel · Pay and deductions
+
+**Posted terms** · 18 December 2026
+
+Order AL/3365/0008/26 lists the same NIS 6,444 minimum and LKR 1,035,274 agency ceiling as 0007. It lists housing deductions varying by region, NIS 87 for medical insurance and no food or airfare. The listings do not establish authority to collect fees, payments, take-home pay or the Israeli employer’s identity.
+
+[0008 · steel fixing](https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0008%2F26&jo_index=2026J405990) · [0008 · tiling](https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0008%2F26&jo_index=2026J405991) · [0008 · carpentry](https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0008%2F26&jo_index=2026J405992) · [0008 · plastering](https://applications.slbfe.lk/feb/feo/jobmaxamt_view.asp?aprvno=AL%2F3365%2F0008%2F26&jo_index=2026J405993)
+
+### Sri Lanka and Israel · Construction refunds
+
+**Audit discrepancy** · 2024 audit reviewed 27 December 2026
+
+For 1,125 applicants, the auditor reported LKR 157,000 in excess fees each. That gives LKR 176,625,000, or LKR 375,000 above the published total of LKR 176,250,000. Management reported payments to 72 people. How much they received remains unresolved. This audit concerns the Bureau’s own collections.
+
+[Auditor General · §1.6.2(b), pp. 9–10](https://www.auditorgeneral.gov.lk/web/images/audit-reports/upload/2024/2-State_Corporations/2-XXXIII/Sri-Lanka-Bureau-of-Foreign-Employment-E.pdf#page=10)
+
 ### Japan · Labour shortages before 2022
 
 **Comparison** · April 2019
@@ -70,6 +104,14 @@ Ukraine’s State Bureau of Investigation detained five recruitment officials. I
 
 [State Bureau of Investigation](https://dbr.gov.ua/en/news/katuvannya-vikradennya-lyudej-ta-habarnictvo-na-bukovini-dbr-zatrimalo-pyatoh-posadovciv-tck)
 
+### Ukraine · Kitsman pretrial decisions
+
+**Court reporting and investigator statement** · Reviewed 27 December 2026
+
+Suspilne reported that an appeals court upheld house arrest for the recruitment office chief and detention for two others. Those orders ran to 21 and 19 December respectively. Separately, investigators confirmed one unnamed suspect’s release on bail. The reports leave current custody, guilt and any foreign funding link unresolved.
+
+[Suspilne · appeals](https://suspilne.media/chernivtsi/1451417-nacalnik-kicmanskogo-tck-ta-dvoe-vijskovih-akih-pidozruut-u-katuvanni-prograli-apelaciu-sodo-zapobiznih-zahodiv/) · [Suspilne · bail](https://suspilne.media/chernivtsi/1455514-odin-iz-pidozruvanih-u-spravi-kicmanskogo-tck-sodo-katuvanna-ta-vimaganna-grosej-vijsov-iz-sizo-pid-zastavu/)
+
 ### Ukraine · Recruitment complaints
 
 **Oversight finding** · 10 February 2026
@@ -85,6 +127,14 @@ The parliamentary ombudsman reported 6,127 complaints about recruitment staff in
 Decree 995 sets a 2027 intake of 286,000 eligible citizens outside the reserves. It also orders discharge for conscripts whose terms have expired. The quota alone cannot establish force growth or where recruits will serve.
 
 [Decree 995 · Russian text](https://www.consultant.ru/document/cons_doc_LAW_552758/)
+
+### Russia · Change in annual intake
+
+**Comparison of decrees** · 2026–2027
+
+Decree 998 set a 2026 target of 261,000. Decree 995 raised the 2027 target by 25,000 to 286,000, an increase of 9.6%. Both cover the full year and the same 18–30 age range. Neither order explains the increase or gives actual inductions.
+
+[Decree 998 · 2026](https://www.consultant.ru/document/cons_doc_LAW_523384/) · [ConsultantPlus · 2027 order](https://www.consultant.ru/law/hotdocs/96832.html)
 
 ### North Korea and Russia · Deployment
 
@@ -120,6 +170,14 @@ UN monitors reported torture in Russian custody. About half of 388 Russian POWs 
 
 [UN human rights monitors](https://ukraine.ohchr.org/en/International-Day-in-Support-of-Victims-of-Torture)
 
+### Russia and Ukraine · Kyiv water outages
+
+**Emergency reports and military claim** · 25–26 December 2026
+
+After Russian missile strikes, Ukrainian emergency services reported one death and 13 people hospitalized in Kyiv. The mayor reported water cuts on the left bank and parts of the right bank. Russia’s defence ministry said it struck a heat and power plant that supplied the military. The report does not independently verify that use.
+
+[AP · Kyiv](https://apnews.com/article/08ca5e9d0296462084e720b09efafcf0)
+
 ### Israel, Gaza and Hamas · Aid and hostages
 
 **UN reporting** · 21 May 2025
@@ -127,6 +185,14 @@ UN monitors reported torture in Russian custody. About half of 388 Russian POWs 
 UN humanitarian officials reported that Israeli authorities barred supplies entering Gaza from 2 March and allowed limited aid to resume on 18 May. On 19 May, international donors called for full aid access and for Hamas to release all remaining hostages.
 
 [UN OCHA · Gaza update 290](https://www.ochaopt.org/content/humanitarian-situation-update-290-gaza-strip)
+
+### Israel and Palestine · Deaths in Gaza
+
+**Overlapping reports** · 26–27 December 2026
+
+On 26 December, Gaza Civil Defense reported nine deaths in Israeli strikes, including a child. The Health Ministry counted at least ten deaths from Israeli fire more broadly. The counts overlap. Israel said it targeted militants. On 27 December, WAFA reported a child killed in Gaza City and a person who died of earlier wounds in Khan Younis.
+
+[Reuters · strikes](https://www.reuters.com/world/middle-east/israeli-strikes-gaza-kill-eight-people-palestinian-officials-say-2026-12-26/) · [AP · broader count](https://apnews.com/article/d7a6af6987eec5bfa5d93818ef3c0b5a) · [WAFA · 27 December](https://english.wafa.ps/Pages/Details/178143)
 
 ### Qatar, Ukraine and Russia · Family reunification
 
@@ -196,6 +262,14 @@ Reuters attributed a regional service interruption in 2022 to a decision by Musk
 
 [Reuters investigation](https://www.reuters.com/investigations/musk-ordered-shutdown-starlink-satellite-service-ukraine-retook-territory-russia-2025-07-25/) · [SpaceX briefing · PDF](https://content.spacex.com/cms-assets/assets/2026_Ukraine_Space_X_Briefing_509b51b920.pdf)
 
+### USAID and SpaceX · Who tracked the terminals?
+
+**Inspector General finding** · 11 August 2025
+
+USAID delivered 5,175 Starlink terminals to Ukraine. It bought 1,508 and SpaceX donated 3,667. Inspectors found that USAID omitted proposed safeguards from the final transfer terms and did not track use after delivery. That gap leaves misuse unproven. This inspection covered USAID’s transfers separately from Pentagon deliveries.
+
+[USAID OIG · E-121-25-003-M](https://oig.usaid.gov/node/7845)
+
 ### Palantir and Ukraine · Military AI
 
 **Programme launch** · 21 January 2026
@@ -246,8 +320,12 @@ Decree 152/2022 brought national news channels together in a common wartime broa
 
 [Decree 152/2022](https://president.gov.ua/documents/1522022-41761) · [European Commission · Ukraine 2026](https://publications.europa.eu/resource/cellar/ec7a2701-d869-11f1-8501-01aa75ed71a1.0001.03/DOC_1)
 
+## Related records
+
+[26 December · Recruitment fees and wages](2026-12-26-israel-sri-lanka-recruitment.md) · [Job orders and refunds](2026-12-26-recruitment-order-and-refunds.md) · [25 December reader](2026-12-25.html)
+
 ## Reading the evidence
 
-Dates refer to the event, report or period indicated in each entry. Official announcements establish what an institution said or signed. Follow payment records, delivery receipts and court outcomes separately. The links point to external publications. The offline reader preserves the summaries and links as of 25 December 2026.
+Dates refer to the event, report or period indicated in each entry. Official announcements establish what an institution said or signed. Follow payment records, delivery receipts and court outcomes separately. The links point to external publications. The offline reader preserves the summaries and links as of 27 December 2026.
 
 Compiled with ChatGPT assistance. Findings remain open to correction.
