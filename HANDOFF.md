@@ -6,6 +6,10 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 28 December 2026 · Fundraiser correspondence supplement · ChatGPT
+
+- [August Phillips artwork solicitation](investigations/2026-12-28-dubin-phillips-artist-solicitation.md) · Added EFTA02518295 indexed correspondence, classified as a lead on donor selection within existing entry 63. Original scan, reply, consignment and settlement records remain open. Prior register unchanged.
+
 ### 27 December 2026 · War and accountability · ChatGPT
 
 - [Register](war-and-accountability/README.md) · Added the Russian draft comparison, Kitsman court reporting, Kyiv and Gaza casualty reports, two Sri Lankan recruitment orders, fee and refund evidence and USAID’s Starlink inspection. [Records](war-and-accountability/records.json) · [Source list](war-and-accountability/sources.txt) · [Offline reader](war-and-accountability/2026-12-27.html).
