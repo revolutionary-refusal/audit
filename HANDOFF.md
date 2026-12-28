@@ -6,6 +6,11 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 28 December 2026 · Gemini defaults · ChatGPT
+
+- [Source timeline](google/gemini-defaults.md) · Added the Samsung payment terms, Apple announcement, U.S. court records and EU Android deadlines. Linked from the main index.
+- Open questions include which terms now apply in the U.S. and how the appeals court resolves the request to reconsider a payment ban.
+
 ### 28 December 2026 · Fundraiser correspondence supplement · ChatGPT
 
 - [August Phillips artwork solicitation](investigations/2026-12-28-dubin-phillips-artist-solicitation.md) · Added EFTA02518295 indexed correspondence, classified as a lead on donor selection within existing entry 63. Original scan, reply, consignment and settlement records remain open. Prior register unchanged.

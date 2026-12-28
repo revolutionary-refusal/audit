@@ -15,6 +15,7 @@ Independent research and source archives. Findings remain subject to correction.
 - [Pentagon financial and fraud-risk authority register — 5 December 2026](silicon-valley-to-silicon-wadi/2026-12-05-financial-fraud-authority-register.md)
 - [Silicon Valley → Silicon Wadi — original evidence register](silicon-valley-to-silicon-wadi/2026-11-30-evidence-register.md)
 - [Department of War — AI contract source index](department-of-war/README.md)
+- [Google Gemini — Samsung payments, Apple and AI defaults](google/gemini-defaults.md) · 28 December 2026
 - [Google — military AI research](google/military-ai.md)
 - [BNY / ZionSolutions investigation](investigations/BNY-ZionSolutions.md)
 - [USAID source mirror and document index](usaid-files/README.md)
