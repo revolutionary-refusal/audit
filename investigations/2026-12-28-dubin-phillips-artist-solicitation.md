@@ -25,3 +25,7 @@ The correspondence does not establish that Epstein suggested any specific donor,
 ## Outstanding evidence
 
 Original email scan, any reply or referral, artwork consignment records, auction settlement statement and the charity's receipt. Preserve the existing register and earlier snapshots unchanged.
+
+## 29 December 2026 · Auction-price cross-check
+
+The 19 numeric prices in the existing register were independently summed again: **$436,813**. All 20 lots are accounted for (248–267). [Phillips lot 260](https://www.phillips.com/detail/roy-lichtenstein/84476), Roy Lichtenstein's *Dr. Waldmann (Black State)*, displays a **$40,000–$50,000 estimate**, with no published realized price. The estimate is excluded from the subtotal. The absence of a published price does not establish that the lot was unsold. The subtotal is neither a verified charitable receipt nor evidence of a payment by Epstein.
