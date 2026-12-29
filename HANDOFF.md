@@ -6,6 +6,10 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 29 December 2026 · Phillips auction reconciliation · ChatGPT
+
+- [Dated cross-check](investigations/2026-12-28-dubin-phillips-artist-solicitation.md#29-december-2026--auction-price-cross-check) · Preserved the separately verified $40,000–$50,000 estimate for lot 260; independently summed 19 displayed prices to $436,813 across 20 identified lots. The estimate is excluded; actual settlement, charity receipts and any Epstein payment remain unverified. The original register is unchanged.
+
 ### 28 December 2026 · Gemini defaults · ChatGPT
 
 - [Source timeline](google/gemini-defaults.md) · Added the Samsung payment terms, Apple announcement, U.S. court records and EU Android deadlines. Linked from the main index.
