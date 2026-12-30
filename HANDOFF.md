@@ -6,6 +6,12 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 30 December 2026 · WEF and Soros Fund Management · ChatGPT
+
+- [Cross-check](investigations/2026-12-30-wef-soros.md) · Separated the WEF vote from Schwab’s attendance announcement and the reported SFM restructuring. Compared the nine OSF directors with three WEF rosters. No joint decision established.
+- [Supporting records](investigations/2026-12-30-wef-soros-records.md) · ECB diaries and summaries differ on one date and one participant. US filings and UK accounts distinguish appointment powers from voting rights.
+- [Open questions](investigations/2026-12-30-wef-soros.md#what-would-change-the-finding) · Verify the vote and any recusals, trust instrument, FPR Manager replacement rights and UK committee powers. Independent review remains open.
+
 ### 30 December 2026 · Ukraine call centres · ChatGPT
 
 - [Evidence register](war-and-accountability/2026-12-30-ukraine-call-centres.md) · Seven original court orders, employment practices, alleged official payments, cross-border losses and reporting channels. This investigation is separate from Kitsman. The existing snapshot and source files are unchanged.

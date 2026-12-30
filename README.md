@@ -5,6 +5,7 @@ Independent research and source archives. Findings remain subject to correction.
 ## Index
 
 - [Handoff — read first: latest changes and open questions](HANDOFF.md)
+- [Davos and Soros Fund Management · Succession, ECB meetings and control rights](investigations/2026-12-30-wef-soros.md) · 30 December 2026
 - [Ukraine · Fraudulent call centres, employment and cross-border losses](war-and-accountability/2026-12-30-ukraine-call-centres.md) · 30 December 2026
 - [Ukraine · Kitsman court orders and open questions](war-and-accountability/README.md#ukraine--kitsman) · 30 December 2026
 - [Cuba drone claims and the US strikes on Havana](war-and-accountability/2026-12-29-cuba-drone-claims.md) · 29 December 2026
