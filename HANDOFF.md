@@ -6,6 +6,12 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 30 December 2026 · Kitsman court orders · ChatGPT
+
+- [Register](war-and-accountability/README.md#ukraine--kitsman) · Added three appeal rulings and four December orders from investigation 62026240050001412. The December orders extend pretrial measures through 21 January 2027. Bail eligibility in one order does not establish release.
+- Updated [records](war-and-accountability/records.json), [sources](war-and-accountability/sources.txt) and the [offline reader](war-and-accountability/2026-12-30.html). Earlier snapshots remain intact.
+- [Review questions](war-and-accountability/README.md#independent-review-of-the-kitsman-records) · Check the October case-number discrepancy, any superseding orders and proof of bail payment or release. The foreign aid question remains open. This was an AI-assisted source check. Independent review is still open.
+
 ### 29 December 2026 · Cuba drone claims · ChatGPT
 
 - [Timeline and sources](war-and-accountability/2026-12-29-cuba-drone-claims.md) · Compared the reported 2025 Israeli briefing with the May Axios account, the July State Department report and the evidence released after the 28 December strikes. Added links in both indexes.

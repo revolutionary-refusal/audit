@@ -1,12 +1,12 @@
 # War and accountability
 
-**Reviewed 27 December 2026 · 37 entries · 61 sources**
+**Kitsman updated 30 December 2026 · 39 entries · 70 source links**
 
-Russia raised its 2027 draft target by 25,000. Sri Lanka listed 76 registrations for 200 construction jobs in Israel. New reports cover deaths in Kyiv and Gaza, water outages in Kyiv and pretrial decisions in Kitsman.
+Russia raised its 2027 draft target by 25,000. Sri Lanka listed 76 registrations for 200 construction jobs in Israel. Reports also cover deaths in Kyiv and Gaza and water outages in Kyiv. In Kitsman, four December orders extended pretrial restrictions through 21 January 2027. One allows bail of ₴266,240. Payment remains unverified.
 
 Military service can pull workers out of civilian jobs. Entry bans can shut out workers who already have those jobs. Both can leave employers recruiting abroad, while the costs fall on different families.
 
-[Copyable source list](sources.txt) · [Structured records](records.json) · [Offline reader](2026-12-27.html) (download and open in a browser)
+[Copyable source list](sources.txt) · [Structured records](records.json) · [Offline reader](2026-12-30.html) (download and open in a browser)
 
 **Follow the money.** Which employers lost staff to mobilization, who won the recruiting contracts, and what wages and fees did workers actually face?
 
@@ -100,17 +100,33 @@ Japan introduced a visa category for skilled foreign workers to address existing
 
 **Investigation** · 21 October 2026
 
-Ukraine’s State Bureau of Investigation detained five recruitment officials. Investigators reported forced street pickups and alleged abuse to secure agreement to mobilization. Two suspects faced torture allegations. The announcement records suspicions, with no verdict.
+Ukraine’s State Bureau of Investigation said on 30 October that it had detained five recruitment officials on 21 October. Investigators alleged that officials forcibly detained men on the street and abused them to obtain agreement to mobilization. Two of the five faced torture allegations. The announcement records suspicions, with no verdict.
 
-[State Bureau of Investigation](https://dbr.gov.ua/en/news/katuvannya-vikradennya-lyudej-ta-habarnictvo-na-bukovini-dbr-zatrimalo-pyatoh-posadovciv-tck)
+[State Bureau of Investigation](https://dbr.gov.ua/en/news/katuvannya-vikradennya-lyudej-ta-habarnictvo-na-bukovini-dbr-zatrimalo-pyatoh-posadovciv-tck) · [State Bureau of Investigation · Ukrainian original](https://dbr.gov.ua/news/katuvannya-vikradennya-lyudej-ta-habarnictvo-na-bukovini-dbr-zatrimalo-pyatoh-posadovciv-tck)
 
 ### Ukraine · Kitsman pretrial decisions
 
-**Court reporting and investigator statement** · Reviewed 27 December 2026
+**Appeal rulings and reporting** · October–November 2026
 
-Suspilne reported that an appeals court upheld house arrest for the recruitment office chief and detention for two others. Those orders ran to 21 and 19 December respectively. Separately, investigators confirmed one unnamed suspect’s release on bail. The reports leave current custody, guilt and any foreign funding link unresolved.
+The Chernivtsi Court of Appeal upheld round-the-clock house arrest for the recruitment office chief through 21 December and detention without bail for two other suspects through 19 December. Separately, a State Bureau of Investigation spokesperson told Suspilne that one unnamed suspect had been released on bail. The report does not identify which suspect. Later orders appear below.
 
-[Suspilne · appeals](https://suspilne.media/chernivtsi/1451417-nacalnik-kicmanskogo-tck-ta-dvoe-vijskovih-akih-pidozruut-u-katuvanni-prograli-apelaciu-sodo-zapobiznih-zahodiv/) · [Suspilne · bail](https://suspilne.media/chernivtsi/1455514-odin-iz-pidozruvanih-u-spravi-kicmanskogo-tck-sodo-katuvanna-ta-vimaganna-grosej-vijsov-iz-sizo-pid-zastavu/)
+[Suspilne · appeals](https://suspilne.media/chernivtsi/1451417-nacalnik-kicmanskogo-tck-ta-dvoe-vijskovih-akih-pidozruut-u-katuvanni-prograli-apelaciu-sodo-zapobiznih-zahodiv/) · [Suspilne · bail](https://suspilne.media/chernivtsi/1455514-odin-iz-pidozruvanih-u-spravi-kicmanskogo-tck-sodo-katuvanna-ta-vimaganna-grosej-vijsov-iz-sizo-pid-zastavu/) · [23 October · original order · 727/15002/26 · 140980299](https://reyestr.court.gov.ua/Review/140980299) · [6 November · house arrest · 141280151](https://reyestr.court.gov.ua/Review/141280151) · [29 October · detention · 141061939](https://reyestr.court.gov.ua/Review/141061939) · [30 October · detention · 141093873](https://reyestr.court.gov.ua/Review/141093873)
+
+### Ukraine · Kitsman detention and bail
+
+**District court orders** · 17 December 2026
+
+In investigation 62026240050001412, the Shevchenkivskyi District Court of Chernivtsi extended two detention orders through 21 January 2027. In case 727/17403/26 the court set no bail. In case 727/17404/26 it allowed bail of ₴266,240. Whether anyone paid that amount or secured release under this order remains unverified. The release reported in November predates this decision.
+
+[727/17403/26 · no bail · 142563402](https://reyestr.court.gov.ua/Review/142563402) · [727/17404/26 · bail permitted · 142520838](https://reyestr.court.gov.ua/Review/142520838)
+
+### Ukraine · Kitsman house arrest
+
+**District court orders** · 17–18 December 2026
+
+In the same investigation (62026240050001412), the court extended house arrest through 21 January 2027 in two separate cases. It ruled on 17 December in 727/17493/26 and on 18 December in 727/17492/26. The latter order describes a department chief and requires round-the-clock house arrest, with exceptions for authorized departures and air-raid shelter. It cites the October case as 727/1502/26, while the original order lists 727/15002/26. These pretrial orders do not determine guilt.
+
+[17 December · 727/17493/26 · 142563405](https://reyestr.court.gov.ua/Review/142563405) · [18 December · 727/17492/26 · 142563494](https://reyestr.court.gov.ua/Review/142563494)
 
 ### Ukraine · Recruitment complaints
 
@@ -320,7 +336,18 @@ Decree 152/2022 brought national news channels together in a common wartime broa
 
 [Decree 152/2022](https://president.gov.ua/documents/1522022-41761) · [European Commission · Ukraine 2026](https://publications.europa.eu/resource/cellar/ec7a2701-d869-11f1-8501-01aa75ed71a1.0001.03/DOC_1)
 
+## Independent review of the Kitsman records
+
+[Search the Ukrainian court register by investigation number](https://reyestr.court.gov.ua/?q=62026240050001412&sort=date_desc) · [Report a correction](https://github.com/revolutionary-refusal/audit/issues/new?title=Kitsman+source+review)
+
+Please cite the decision number, date and relevant passage in Ukrainian. Identify the statement you checked, any translation issue and the correction you propose. Keep personal details and witness material out of public comments.
+
+- **Case number to check.** The [23 October order](https://reyestr.court.gov.ua/Review/140980299) and the appeal list 727/15002/26. The 18 December order refers to 727/1502/26 in its account of the earlier decision. The numbers differ by one zero. The records share an investigation number, which alone cannot identify a suspect.
+- **Still open.** Did a later ruling change any restriction? Is there a public record of payment or release under the December bail order? No record cited here establishes that foreign equipment or funding reached this office.
+
 ## Related records
+
+[27 December reader before the Kitsman update](2026-12-27.html)
 
 [29 December · Cuba drone claims and the US strikes on Havana](2026-12-29-cuba-drone-claims.md)
 
@@ -328,6 +355,6 @@ Decree 152/2022 brought national news channels together in a common wartime broa
 
 ## Reading the evidence
 
-Dates refer to the event, report or period indicated in each entry. Official announcements establish what an institution said or signed. Follow payment records, delivery receipts and court outcomes separately. The links point to external publications. The offline reader preserves the summaries and links as of 27 December 2026.
+Dates refer to the event, report or period indicated in each entry. Official announcements establish what an institution said or signed. Follow payment records, delivery receipts and court outcomes separately. The links point to external publications. The offline reader preserves the summaries and links as of 30 December 2026. Only the Kitsman entries changed in this update.
 
 Compiled with ChatGPT assistance. Findings remain open to correction.

@@ -5,6 +5,7 @@ Independent research and source archives. Findings remain subject to correction.
 ## Index
 
 - [Handoff — read first: latest changes and open questions](HANDOFF.md)
+- [Ukraine · Kitsman court orders and open questions](war-and-accountability/README.md#ukraine--kitsman) · 30 December 2026
 - [Cuba drone claims and the US strikes on Havana](war-and-accountability/2026-12-29-cuba-drone-claims.md) · 29 December 2026
 - [War and accountability — recruitment, civilian work, military aid and technology](war-and-accountability/README.md)
 - [Epstein and Maxwell fundraising register](investigations/2026-12-26-epstein-maxwell-fundraiser-register.md) · 26 December 2026

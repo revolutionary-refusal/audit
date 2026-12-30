@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-27",
+  "as_of": "2026-12-30",
   "entries": [
     {
       "section": "Who fills the jobs left vacant?",
@@ -180,20 +180,24 @@
       "subject": "Ukraine · Kitsman",
       "date": "21 October 2026",
       "evidence": "Investigation",
-      "account": "Ukraine’s State Bureau of Investigation detained five recruitment officials. Investigators reported forced street pickups and alleged abuse to secure agreement to mobilization. Two suspects faced torture allegations. The announcement records suspicions, with no verdict.",
+      "account": "Ukraine’s State Bureau of Investigation said on 30 October that it had detained five recruitment officials on 21 October. Investigators alleged that officials forcibly detained men on the street and abused them to obtain agreement to mobilization. Two of the five faced torture allegations. The announcement records suspicions, with no verdict.",
       "sources": [
         {
           "title": "State Bureau of Investigation",
           "url": "https://dbr.gov.ua/en/news/katuvannya-vikradennya-lyudej-ta-habarnictvo-na-bukovini-dbr-zatrimalo-pyatoh-posadovciv-tck"
+        },
+        {
+          "title": "State Bureau of Investigation · Ukrainian original",
+          "url": "https://dbr.gov.ua/news/katuvannya-vikradennya-lyudej-ta-habarnictvo-na-bukovini-dbr-zatrimalo-pyatoh-posadovciv-tck"
         }
       ]
     },
     {
       "section": "Recruitment and the right to refuse",
       "subject": "Ukraine · Kitsman pretrial decisions",
-      "date": "Reviewed 27 December 2026",
-      "evidence": "Court reporting and investigator statement",
-      "account": "Suspilne reported that an appeals court upheld house arrest for the recruitment office chief and detention for two others. Those orders ran to 21 and 19 December respectively. Separately, investigators confirmed one unnamed suspect’s release on bail. The reports leave current custody, guilt and any foreign funding link unresolved.",
+      "date": "October–November 2026",
+      "evidence": "Appeal rulings and reporting",
+      "account": "The Chernivtsi Court of Appeal upheld round-the-clock house arrest for the recruitment office chief through 21 December and detention without bail for two other suspects through 19 December. Separately, a State Bureau of Investigation spokesperson told Suspilne that one unnamed suspect had been released on bail. The report does not identify which suspect. Later orders appear below.",
       "sources": [
         {
           "title": "Suspilne · appeals",
@@ -202,6 +206,56 @@
         {
           "title": "Suspilne · bail",
           "url": "https://suspilne.media/chernivtsi/1455514-odin-iz-pidozruvanih-u-spravi-kicmanskogo-tck-sodo-katuvanna-ta-vimaganna-grosej-vijsov-iz-sizo-pid-zastavu/"
+        },
+        {
+          "title": "23 October · original order · 727/15002/26 · 140980299",
+          "url": "https://reyestr.court.gov.ua/Review/140980299"
+        },
+        {
+          "title": "6 November · house arrest · 141280151",
+          "url": "https://reyestr.court.gov.ua/Review/141280151"
+        },
+        {
+          "title": "29 October · detention · 141061939",
+          "url": "https://reyestr.court.gov.ua/Review/141061939"
+        },
+        {
+          "title": "30 October · detention · 141093873",
+          "url": "https://reyestr.court.gov.ua/Review/141093873"
+        }
+      ]
+    },
+    {
+      "section": "Recruitment and the right to refuse",
+      "subject": "Ukraine · Kitsman detention and bail",
+      "date": "17 December 2026",
+      "evidence": "District court orders",
+      "account": "In investigation 62026240050001412, the Shevchenkivskyi District Court of Chernivtsi extended two detention orders through 21 January 2027. In case 727/17403/26 the court set no bail. In case 727/17404/26 it allowed bail of ₴266,240. Whether anyone paid that amount or secured release under this order remains unverified. The release reported in November predates this decision.",
+      "sources": [
+        {
+          "title": "727/17403/26 · no bail · 142563402",
+          "url": "https://reyestr.court.gov.ua/Review/142563402"
+        },
+        {
+          "title": "727/17404/26 · bail permitted · 142520838",
+          "url": "https://reyestr.court.gov.ua/Review/142520838"
+        }
+      ]
+    },
+    {
+      "section": "Recruitment and the right to refuse",
+      "subject": "Ukraine · Kitsman house arrest",
+      "date": "17–18 December 2026",
+      "evidence": "District court orders",
+      "account": "In the same investigation (62026240050001412), the court extended house arrest through 21 January 2027 in two separate cases. It ruled on 17 December in 727/17493/26 and on 18 December in 727/17492/26. The latter order describes a department chief and requires round-the-clock house arrest, with exceptions for authorized departures and air-raid shelter. It cites the October case as 727/1502/26, while the original order lists 727/15002/26. These pretrial orders do not determine guilt.",
+      "sources": [
+        {
+          "title": "17 December · 727/17493/26 · 142563405",
+          "url": "https://reyestr.court.gov.ua/Review/142563405"
+        },
+        {
+          "title": "18 December · 727/17492/26 · 142563494",
+          "url": "https://reyestr.court.gov.ua/Review/142563494"
         }
       ]
     },
