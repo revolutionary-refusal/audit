@@ -6,6 +6,12 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 30 December 2026 · Ukraine call centres · ChatGPT
+
+- [Evidence register](war-and-accountability/2026-12-30-ukraine-call-centres.md) · Seven original court orders, employment practices, alleged official payments, cross-border losses and reporting channels. This investigation is separate from Kitsman. The existing snapshot and source files are unchanged.
+- [Money reconciliation](war-and-accountability/2026-12-30-ukraine-call-centres.md#money-reconciliation) · The two withdrawal figures reproduce UAH 159,385,774. They cannot be counted again as victim losses.
+- [Review questions](war-and-accountability/2026-12-30-ukraine-call-centres.md#independent-review) · Verify whether JIT 93809 covers Operation Trade or the Bavarian reports. Check the Carthage registration dates, final recipients and underlying payroll records. Independent review remains open.
+
 ### 30 December 2026 · Kitsman court orders · ChatGPT
 
 - [Register](war-and-accountability/README.md#ukraine--kitsman) · Added three appeal rulings and four December orders from investigation 62026240050001412. The December orders extend pretrial measures through 21 January 2027. Bail eligibility in one order does not establish release.

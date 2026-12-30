@@ -347,6 +347,8 @@ Please cite the decision number, date and relevant passage in Ukrainian. Identif
 
 ## Related records
 
+[30 December · Ukraine call-centre evidence register](2026-12-30-ukraine-call-centres.md) · Separate investigation with its own sources, outside the 39-entry snapshot.
+
 [27 December reader before the Kitsman update](2026-12-27.html)
 
 [29 December · Cuba drone claims and the US strikes on Havana](2026-12-29-cuba-drone-claims.md)
