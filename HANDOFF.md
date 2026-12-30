@@ -6,6 +6,11 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 30 December 2026 · Epstein’s Yahoo correspondence · ChatGPT
+
+- [Defense emails and DOJ review](investigations/2026-12-30-epstein-yahoo-defense-emails.md) · Compared the May–June 2008 messages with the federal review and the 2002 limits of the estate’s 2020 discovery response.
+- [Open records question](investigations/2026-12-30-epstein-yahoo-defense-emails.md#what-remains-open) · Identify any later discovery obligations covering 2007–08 and distinguish a mailbox collection from copies in other accounts.
+
 ### 30 December 2026 · WEF and Soros Fund Management · ChatGPT
 
 - [Cross-check](investigations/2026-12-30-wef-soros.md) · Separated the WEF vote from Schwab’s attendance announcement and the reported SFM restructuring. Compared the nine OSF directors with three WEF rosters. No joint decision established.
