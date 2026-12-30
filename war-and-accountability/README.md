@@ -322,6 +322,8 @@ Decree 152/2022 brought national news channels together in a common wartime broa
 
 ## Related records
 
+[29 December · Cuba drone claims and the US strikes on Havana](2026-12-29-cuba-drone-claims.md)
+
 [26 December · Recruitment fees and wages](2026-12-26-israel-sri-lanka-recruitment.md) · [Job orders and refunds](2026-12-26-recruitment-order-and-refunds.md) · [25 December reader](2026-12-25.html)
 
 ## Reading the evidence

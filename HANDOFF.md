@@ -6,6 +6,11 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 29 December 2026 · Cuba drone claims · ChatGPT
+
+- [Timeline and sources](war-and-accountability/2026-12-29-cuba-drone-claims.md) · Compared the reported 2025 Israeli briefing with the May Axios account, the July State Department report and the evidence released after the 28 December strikes. Added links in both indexes.
+- Open questions include whether the July assessment had independent sourcing, whether Iran delivered drones and what evidence informed the decision to strike.
+
 ### 29 December 2026 · Phillips auction reconciliation · ChatGPT
 
 - [Dated cross-check](investigations/2026-12-28-dubin-phillips-artist-solicitation.md#29-december-2026--auction-price-cross-check) · Preserved the separately verified $40,000–$50,000 estimate for lot 260; independently summed 19 displayed prices to $436,813 across 20 identified lots. The estimate is excluded; actual settlement, charity receipts and any Epstein payment remain unverified. The original register is unchanged.
