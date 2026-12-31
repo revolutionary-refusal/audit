@@ -5,6 +5,7 @@ Independent research and source archives. Findings remain subject to correction.
 ## Index
 
 - [Handoff — read first: latest changes and open questions](HANDOFF.md)
+- [F-35 · More than $200 million in delivery incentives redirected](war-and-accountability/2026-12-31-f35-delivery-incentives.md) · 31 December 2026
 - [Nvidia · Deadlines for five presidential stock disclosures](investigations/2026-12-31-nvidia-disclosure-deadlines.md) · 31 December 2026
 - [Epstein · Two Yahoo addresses and the 2008 plea negotiations](investigations/2026-12-30-epstein-yahoo-defense-emails.md) · 30 December 2026
 - [Davos and Soros Fund Management · Succession, ECB meetings and control rights](investigations/2026-12-30-wef-soros.md) · 30 December 2026

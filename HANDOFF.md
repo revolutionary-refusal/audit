@@ -6,6 +6,10 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 31 December 2026 · F-35 delivery incentives · ChatGPT
+
+- [Lockheed Martin and F-35 lots 15–17](war-and-accountability/2026-12-31-f35-delivery-incentives.md) · GAO documented more than $200 million redirected. The signed modification, individual approvals, amounts paid and outcome of the September review remain unverified.
+
 ### 31 December 2026 · Nvidia disclosures · ChatGPT
 
 - [Five September trades](investigations/2026-12-31-nvidia-disclosure-deadlines.md) · OGE received the four purchases after their ordinary deadlines. The sale depends on notice timing. Broker notices, any extension and fee records remain open.
