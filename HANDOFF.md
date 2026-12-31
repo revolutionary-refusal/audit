@@ -6,6 +6,11 @@ Read this first. It records what changed most recently and what is still open, s
 
 ## Log
 
+### 31 December 2026 · Nvidia disclosures · ChatGPT
+
+- [Five September trades](investigations/2026-12-31-nvidia-disclosure-deadlines.md) · OGE received the four purchases after their ordinary deadlines. The sale depends on notice timing. Broker notices, any extension and fee records remain open.
+- [Booker’s 17 December follow-up](https://www.booker.senate.gov/imo/media/doc/12172026_sen_bookers_reply_to_121626_response_to_112526preserverationrequestfinal.pdf) · No public answer located by 31 December. The 16 December reply concerned the earlier request. Answers requested by 3 January 2027.
+
 ### 30 December 2026 · Epstein’s Yahoo correspondence · ChatGPT
 
 - [Defense emails and DOJ review](investigations/2026-12-30-epstein-yahoo-defense-emails.md) · Compared the May–June 2008 messages with the federal review and the 2002 limits of the estate’s 2020 discovery response.
